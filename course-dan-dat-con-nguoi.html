@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Dẫn Dắt Con Người Bằng Nội Tâm · FLOW LEADER™</title>
+<meta name="description" content="Khoá học 2 — Dẫn dắt con người bằng Nội tâm.">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J7VEM7L844"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J7VEM7L844');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ════════════ BẢNG MÀU — giống index.html ════════════ */
+:root{
+  --sky-50:#f5fbff;
+  --sky-100:#e8f4fb;
+  --sky-200:#d3eaf7;
+  --sky-300:#b3daf0;
+  --sea-400:#7dbde0;
+  --sea-500:#4a9fd0;
+  --sea-600:#2f80b5;
+  --ink:#1d3a55;
+  --ink-soft:#4d6680;
+  --ink-mute:#7f93a8;
+  --gold:#e3b23c;
+  --gold-soft:#f6dc8e;
+  --gold-glow:rgba(240,196,80,.55);
+  --paper:#fffdf8;
+  --ok:#3aa874;
+  --ok-soft:#e5f6ed;
+  --serif:'Lora', Georgia, serif;
+  --sans:'Be Vietnam Pro', system-ui, sans-serif;
+  --hand:'Dancing Script', cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:var(--sans);font-weight:400;
+  color:var(--ink-soft);background:var(--sky-50);
+  line-height:1.7;font-size:16px;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:var(--sea-600)}
+button{font:inherit;color:inherit}
+
+/* ════════════ HERO (thu nhỏ từ index.html) ════════════ */
+.hero{
+  position:relative;overflow:hidden;
+  padding:42px 22px 92px;text-align:center;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(255,255,255,.9), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 30%, rgba(246,220,142,.35), transparent 70%),
+    linear-gradient(180deg,#f7fcff 0%,#e3f2fb 55%,#cde7f6 100%);
+}
+.hero__inner{position:relative;z-index:3;max-width:900px;margin:0 auto}
+.brand{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;
+  font-family:var(--serif);font-weight:700;font-size:12px;letter-spacing:.16em;color:#b5851a;
+}
+.brand__mark{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+  color:#fff;font-size:14px;letter-spacing:0;
+  box-shadow:0 0 14px var(--gold-glow);
+}
+.hero__tag{
+  font-family:var(--hand);font-size:clamp(1.4rem,3vw,1.8rem);color:var(--sea-600);
+  margin-bottom:6px;opacity:0;animation:rise 1s .1s ease forwards;
+}
+.hero__title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(1.45rem,3.2vw,2.2rem);line-height:1.3;color:var(--ink);
+  letter-spacing:-.01em;opacity:0;animation:rise 1s .3s ease forwards;
+}
+.nw{white-space:nowrap}
+.shimmer{
+  font-style:italic;font-weight:600;
+  background:linear-gradient(100deg,#b07c10 0%,#d6a536 30%,#ecc65e 45%,#c99420 60%,#a8740c 100%);
+  background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 5s linear infinite;
+}
+.hero__sub{
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.02rem,2.2vw,1.2rem);
+  color:var(--ink-soft);margin-top:12px;opacity:0;animation:rise 1s .5s ease forwards;
+}
+.progress{
+  display:inline-flex;align-items:center;gap:14px;margin-top:22px;
+  background:rgba(255,255,255,.75);border:1px solid var(--sky-200);
+  border-radius:999px;padding:8px 18px 8px 10px;
+  box-shadow:0 10px 30px -18px rgba(47,128,181,.5);
+  opacity:0;animation:rise 1s .7s ease forwards;
+}
+.progress__ring{width:42px;height:42px;flex:none}
+.progress__ring circle{fill:none;stroke-width:4}
+.progress__ring .bg{stroke:var(--sky-200)}
+.progress__ring .fg{stroke:var(--gold);stroke-linecap:round;transition:stroke-dashoffset .6s ease;transform:rotate(-90deg);transform-origin:center}
+.progress__txt{text-align:left;line-height:1.35}
+.progress__txt b{display:block;font-family:var(--serif);color:var(--ink);font-size:1rem}
+.progress__txt span{font-size:.82rem;color:var(--ink-mute)}
+
+.waves{position:absolute;left:0;right:0;bottom:-2px;height:110px;z-index:2;pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.waves .w1{animation:drift 22s linear infinite;opacity:.45}
+.waves .w2{animation:drift 15s linear infinite reverse;opacity:.6;height:80%}
+.waves .w3{animation:drift 30s linear infinite;height:58%}
+.sparkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.spk{
+  position:absolute;width:14px;height:14px;
+  background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  filter:drop-shadow(0 0 6px var(--gold-glow));
+  animation:twinkle 3.5s ease-in-out infinite;
+}
+
+/* ════════════ BỐ CỤC ════════════ */
+.wrap{background:linear-gradient(180deg,var(--sky-100) 0,var(--sky-50) 520px)}
+.layout{
+  max-width:1280px;margin:0 auto;padding:10px 18px 70px;
+  display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start;
+}
+
+/* ── DANH SÁCH BÀI ── */
+.side{
+  position:sticky;top:16px;
+  background:#fff;border:1px solid var(--sky-200);
+  border-radius:30px;
+  box-shadow:0 20px 50px -34px rgba(47,128,181,.55);
+  overflow:hidden;
+}
+.side__head{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:18px 22px 14px;border-bottom:1px dashed var(--sky-200);
+}
+.side__head h2{font-family:var(--serif);font-size:1.08rem;color:var(--ink);font-weight:700}
+.side__head span{font-family:var(--hand);font-size:1.2rem;color:#b5851a}
+.side__toggle{display:none;background:none;border:0;cursor:pointer;color:var(--sea-600)}
+.side__toggle svg{transition:transform .25s}
+.side.is-collapsed .side__toggle svg{transform:rotate(-90deg)}
+.side__scroll{max-height:calc(100vh - 110px);overflow-y:auto;padding:10px 10px 14px}
+
+.week{border-radius:22px;margin-bottom:6px}
+.week.is-open{background:var(--sky-50)}
+.week__btn{
+  width:100%;display:flex;align-items:center;gap:12px;
+  padding:12px 12px;background:none;border:0;cursor:pointer;text-align:left;border-radius:22px;
+}
+.week__btn:hover{background:var(--sky-100)}
+.week__no{
+  flex:none;width:40px;height:40px;border-radius:50%;
+  display:grid;place-items:center;line-height:1;
+  font-family:var(--serif);font-weight:700;font-size:1.05rem;color:#fff;
+  background:linear-gradient(135deg,var(--sea-400),var(--sea-600));
+}
+.week.is-done .week__no{
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+  box-shadow:0 0 0 4px rgba(246,220,142,.3);
+}
+.week__meta{flex:1;min-width:0}
+.week__label{font-family:var(--hand);font-size:1.08rem;color:var(--sea-600);line-height:1.1}
+.week__title{display:block;font-family:var(--serif);font-weight:600;font-size:.95rem;color:var(--ink);line-height:1.35}
+.week__count{flex:none;font-size:.76rem;color:var(--ink-mute);font-weight:500}
+.week.is-done .week__count{color:#b5851a}
+.week__chev{flex:none;color:var(--ink-mute);transition:transform .25s}
+.week.is-open .week__chev{transform:rotate(180deg)}
+.week__list{display:none;padding:0 8px 10px}
+.week.is-open .week__list{display:block}
+
+.les{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:9px 10px;border-radius:16px;border:1px solid transparent;
+  transition:background .15s,border-color .15s;
+}
+.les:hover{background:#fff}
+.les.is-active{background:#fff;border-color:var(--sea-400);box-shadow:0 6px 18px -12px rgba(47,128,181,.6)}
+.tick{
+  flex:none;width:24px;height:24px;margin-top:2px;border-radius:50%;
+  border:2px solid var(--sky-300);background:#fff;cursor:pointer;
+  display:grid;place-items:center;transition:all .2s;
+}
+.tick svg{width:13px;height:13px;opacity:0;transition:opacity .2s}
+.tick:hover{border-color:var(--ok)}
+.tick:hover svg{opacity:.35;color:var(--ok)}
+.les.is-done .tick{background:var(--ok);border-color:var(--ok);color:#fff}
+.les.is-done .tick svg{opacity:1;color:#fff}
+.les__go{flex:1;min-width:0;background:none;border:0;cursor:pointer;text-align:left;padding:0}
+.les__kind{display:block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-mute)}
+.les__kind.is-practice{color:#b5851a}
+.les__title{display:block;font-size:.9rem;line-height:1.45;color:var(--ink);font-weight:500}
+.les.is-active .les__title{font-weight:600}
+.les.is-done .les__title{color:var(--ink-soft)}
+
+/* ── SÂN KHẤU VIDEO ── */
+.stage{display:flex;flex-direction:column;gap:18px;min-width:0}
+.video-frame{
+  position:relative;background:#fff;padding:10px;
+  border-radius:26px;border:1px solid var(--sky-200);
+  box-shadow:0 30px 70px -36px rgba(47,128,181,.55);
+}
+.video-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0d2236}
+.video-wrap iframe,.video-wrap video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.poster{
+  position:absolute;inset:0;display:block;width:100%;height:100%;border:0;padding:0;cursor:pointer;overflow:hidden;
+  background:
+    radial-gradient(ellipse 55% 60% at 12% 15%, rgba(255,255,255,.95), transparent 70%),
+    radial-gradient(ellipse 45% 55% at 88% 20%, rgba(246,220,142,.45), transparent 70%),
+    linear-gradient(160deg,#f7fcff 0%,#e3f2fb 55%,#c6e3f4 100%);
+  text-align:left;container-type:inline-size;
+}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster__gen{position:absolute;left:6.5%;top:12%;right:6.5%}
+.poster__brand{font-family:var(--serif);font-weight:700;letter-spacing:.18em;color:#b5851a;font-size:1.6cqw}
+.poster__pills{display:flex;gap:1cqw;margin-top:4cqw}
+.poster__pills span{font-family:var(--hand);font-weight:700;font-size:2.6cqw;line-height:1;color:#fff;padding:.6cqw 1.9cqw .9cqw;border-radius:999px;background:linear-gradient(135deg,var(--sea-400),var(--sea-600))}
+.poster__pills span+span{background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 75%);color:#6b4a06}
+.poster__title{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:5.4cqw;line-height:1.15;margin-top:2.6cqw;max-width:62%;text-wrap:balance}
+.poster__week{font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:2.3cqw;margin-top:1.6cqw;max-width:60%}
+.poster__wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:22%}
+.poster__play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:clamp(58px,9cqw,96px);height:clamp(58px,9cqw,96px);border-radius:50%;
+  background:rgba(255,255,255,.92);display:grid;place-items:center;
+  box-shadow:0 0 0 10px rgba(255,255,255,.35),0 18px 40px -12px rgba(29,58,85,.45);
+  transition:transform .25s;
+}
+.poster__play svg{width:38%;height:38%;margin-left:6%;color:var(--sea-600)}
+.poster:hover .poster__play{transform:translate(-50%,-50%) scale(1.08)}
+.poster__gen ~ .poster__play{left:78%}
+
+.card{
+  background:var(--paper);border-radius:30px;
+  padding:26px clamp(20px,4vw,34px);
+  box-shadow:0 24px 60px -34px rgba(47,128,181,.45);
+  border:1px solid rgba(211,234,247,.8);
+}
+.lesson-head__crumb{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px;
+}
+.pill{
+  display:inline-block;font-family:var(--hand);font-size:1.1rem;color:#fff;line-height:1.2;
+  background:linear-gradient(135deg,var(--sea-400),var(--sea-600));
+  padding:3px 14px 5px;border-radius:999px;
+}
+.pill--gold{background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 75%);color:#6b4a06}
+.lesson-head__week{font-size:.86rem;color:var(--ink-mute)}
+.lesson-head h2{
+  font-family:var(--serif);font-weight:700;color:var(--ink);
+  font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.3;
+}
+.lesson-head__desc{margin-top:10px;font-size:.98rem}
+
+.workbook{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:20px;
+  padding:16px 18px;border-radius:22px;
+  background:linear-gradient(150deg,#fffaf0,#fff6e0);
+  border:1px dashed rgba(227,178,60,.6);
+}
+.workbook__ic{flex:none;width:44px;height:44px;border-radius:14px;background:#fff;display:grid;place-items:center;color:#b5851a;box-shadow:0 4px 12px -6px rgba(227,178,60,.6)}
+.workbook__txt{flex:1;min-width:180px;line-height:1.45}
+.workbook__txt b{display:block;font-family:var(--serif);color:var(--ink);font-size:1.02rem}
+.workbook__txt span{font-size:.85rem;color:var(--ink-mute)}
+.btn-wb{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  font-weight:600;font-size:.92rem;color:#6b4a06;
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 75%);
+  padding:10px 20px;border-radius:999px;
+  box-shadow:0 8px 20px -10px var(--gold-glow);transition:transform .2s;
+}
+.btn-wb:hover{transform:translateY(-2px)}
+
+.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:20px;border-top:1px dashed var(--sky-200)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  padding:11px 20px;border-radius:999px;font-size:.92rem;font-weight:500;
+  background:#fff;border:1.5px solid var(--sky-200);color:var(--ink);
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.btn:hover:not(:disabled){background:var(--sky-100);border-color:var(--sea-400)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn-done{
+  background:linear-gradient(135deg,var(--sea-500),var(--sea-600));color:#fff;border-color:transparent;
+  font-weight:600;box-shadow:0 10px 24px -12px rgba(47,128,181,.8);
+}
+.btn-done:hover:not(:disabled){background:linear-gradient(135deg,var(--sea-600),#256d9c);border-color:transparent;transform:translateY(-1px)}
+.btn-done.is-done{background:var(--ok-soft);color:var(--ok);border-color:#a8dcc0;box-shadow:none}
+.btn-done.is-done:hover:not(:disabled){background:#d6f0e2;border-color:#a8dcc0}
+.actions__nav{display:flex;gap:10px}
+
+.week-goal{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:20px 22px;border-radius:26px 50px 26px 50px / 36px 26px 36px 26px;
+  background:linear-gradient(120deg,var(--sky-100),#fff 85%);
+  border:1px solid var(--sky-200);
+}
+.week-goal__star{
+  flex:none;width:28px;height:28px;margin-top:4px;
+  background:radial-gradient(circle,#fff6cf 0%,var(--gold) 45%,transparent 72%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  animation:twinkle 3.5s ease-in-out infinite;
+}
+.week-goal__lead{font-family:var(--hand);font-size:1.25rem;color:var(--sea-600);line-height:1.2}
+.week-goal b{display:block;font-family:var(--serif);color:var(--ink);font-size:1.08rem;line-height:1.4;margin:2px 0 4px}
+.week-goal p{font-size:.95rem}
+
+/* toast hoàn thành */
+.toast{
+  position:fixed;left:50%;bottom:24px;z-index:50;
+  transform:translate(-50%,30px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;border-radius:999px;padding:12px 22px;
+  font-size:.92rem;box-shadow:0 14px 34px -12px rgba(29,58,85,.6);
+  transition:all .35s cubic-bezier(.2,.8,.2,1);
+  display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.toast i{font-style:normal;font-family:var(--hand);font-size:1.2rem;color:var(--gold-soft)}
+
+/* ════════════ FOOTER ════════════ */
+.foot{
+  text-align:center;padding:34px 22px 40px;
+  background:linear-gradient(180deg,var(--sky-50),var(--sky-200));
+}
+.foot__sign{font-family:var(--hand);font-size:1.7rem;color:var(--sea-600);line-height:1.2}
+.foot p{font-size:.95rem;margin-top:6px}
+.foot__copy{margin-top:10px !important;font-family:var(--serif);font-size:.74rem !important;letter-spacing:.14em;color:var(--ink-mute)}
+
+/* ════════════ RESPONSIVE ════════════ */
+@media (max-width:960px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:18px;padding:0 14px 50px}
+  .stage{grid-row:1}
+  .side{grid-row:2;position:static}
+  .side__scroll{max-height:none}
+  .side__toggle{display:block}
+  .side__head{cursor:pointer}
+  .side.is-collapsed .side__scroll{display:none}
+  .side.is-collapsed .side__head{border-bottom:0}
+  .video-frame{padding:6px;border-radius:20px}
+  .video-wrap{border-radius:15px}
+}
+@media (max-width:560px){
+  .hero{padding:30px 16px 80px}
+  .card{border-radius:24px}
+  .actions{flex-direction:column;align-items:stretch}
+  .actions .btn-done{justify-content:center}
+  .actions__nav{justify-content:space-between}
+  .week-goal{border-radius:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .hero__tag,.hero__title,.hero__sub,.progress{opacity:1}
+}
+
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<header class="hero">
+  <div class="sparkles" aria-hidden="true">
+    <span class="spk" style="top:18%;left:12%;animation-delay:.2s"></span>
+    <span class="spk" style="top:30%;left:86%;animation-delay:1.1s;width:18px;height:18px"></span>
+    <span class="spk" style="top:62%;left:7%;animation-delay:2s;width:10px;height:10px"></span>
+    <span class="spk" style="top:14%;left:70%;animation-delay:2.6s;width:10px;height:10px"></span>
+    <span class="spk" style="top:58%;left:92%;animation-delay:.7s"></span>
+  </div>
+  <div class="hero__inner">
+    <div class="brand"><span class="brand__mark">F</span>FLOW LEADER™</div>
+    <h1 class="hero__title">Dẫn dắt con người <span class="shimmer nw">bằng Nội tâm</span></h1>
+    <div class="progress" aria-live="polite">
+      <svg class="progress__ring" viewBox="0 0 44 44" aria-hidden="true">
+        <circle class="bg" cx="22" cy="22" r="18"/>
+        <circle class="fg" id="ringFg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"/>
+      </svg>
+      <div class="progress__txt">
+        <b id="progTitle">0/18 bài đã học</b>
+        <span id="progSub">6 tuần · 18 video</span>
+      </div>
+    </div>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 150" preserveAspectRatio="none"><path fill="#ffffff" d="M0 80 C 240 20 480 140 720 80 S 1200 20 1440 80 S 1920 140 2160 80 S 2640 20 2880 80 V150 H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 150" preserveAspectRatio="none"><path fill="#f5fbff" d="M0 90 C 300 40 420 140 720 90 S 1140 40 1440 90 S 1860 140 2160 90 S 2580 40 2880 90 V150 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 150" preserveAspectRatio="none"><path fill="#e8f4fb" d="M0 70 C 360 120 540 20 720 70 S 1080 120 1440 70 S 1800 20 2160 70 S 2520 120 2880 70 V150 H0Z"/></svg>
+  </div>
+</header>
+
+<!-- ═══════════ NỘI DUNG ═══════════ -->
+<div class="wrap">
+  <main class="layout">
+
+    <!-- DANH SÁCH BÀI -->
+    <aside class="side" id="side">
+      <div class="side__head" id="sideHead">
+        <h2>Lộ trình 6 tuần</h2>
+        <span id="sideCount">0/18</span>
+        <button class="side__toggle" id="sideToggle" aria-expanded="true" aria-label="Thu gọn danh sách">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="side__scroll" id="weekList"></div>
+    </aside>
+
+    <!-- VIDEO + THÔNG TIN -->
+    <section class="stage">
+      <div class="video-frame"><div class="video-wrap" id="videoWrap"></div></div>
+
+      <article class="card">
+        <div class="lesson-head">
+          <div class="lesson-head__crumb">
+            <span class="pill" id="pillWeek">Tuần 1</span>
+            <span class="pill pill--gold" id="pillKind">Video 1</span>
+          </div>
+          <h2 id="lessonTitle"></h2>
+          <p class="lesson-head__desc" id="lessonDesc"></p>
+        </div>
+
+        <div class="workbook" id="workbook">
+          <span class="workbook__ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/></svg>
+          </span>
+          <div class="workbook__txt">
+            <b id="wbTitle">Workbook tuần 1</b>
+            <span id="wbSub">Tài liệu đi kèm cho cả tuần — tải về và làm song song khi xem video</span>
+          </div>
+          <a class="btn-wb" id="wbLink" href="#" target="_blank" rel="noopener">
+            Mở Workbook
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-done" id="btnDone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span id="btnDoneTxt">Đánh dấu đã học xong</span>
+          </button>
+          <div class="actions__nav">
+            <button class="btn" id="btnPrev">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              Bài trước
+            </button>
+            <button class="btn" id="btnNext">
+              Bài tiếp
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <div class="week-goal">
+        <span class="week-goal__star" aria-hidden="true"></span>
+        <div>
+          <div class="week-goal__lead" id="goalLead">Mục tiêu của tuần 1</div>
+          <b id="goalTitle"></b>
+          <p id="goalText"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <p class="foot__sign">Sora luôn đồng hành cùng bạn</p>
+  <p>Cần hỗ trợ? Nhắn cho Sora qua <a href="https://www.facebook.com/profile.php?id=61575346547617" target="_blank" rel="noopener">Fanpage</a> nhé.</p>
+  <p class="foot__copy">FLOW LEADER™ · BY SORA FLOW</p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ══════════════════════════════════════════════════════════
+   CẤU HÌNH KHOÁ HỌC — chỉ cần sửa phần này
+   • video    : link YouTube / Vimeo / Google Drive / Loom / .mp4
+   • thumb    : (tuỳ chọn) ảnh bìa video — bấm vào ảnh mới phát video. Không có thì trang tự vẽ ảnh bìa
+   • workbook : link tài liệu của tuần — hiện dưới VIDEO 1 của mỗi tuần
+   • title / desc : có thể đổi tên bài cho khớp nội dung video
+   ══════════════════════════════════════════════════════════ */
+const WEEKS = [
+  {
+    title: "Tư duy nền tảng quan trọng nhất",
+    goal: "Tư duy nền tảng quan trọng nhất của khoá học này — dẫn dắt con người bắt đầu từ nội tâm vững vàng của chính bạn.",
+    workbook: "",
+    videos: [
+      { title: "Nội tâm vững vàng — nền tảng của mọi sự dẫn dắt", video: "", thumb: "assets/images/ddcn-w1-v1.jpg", desc: "" },
+      { title: "Dẫn dắt bằng ảnh hưởng, không phải bằng chức danh", video: "", thumb: "assets/images/ddcn-w1-v2.jpg", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 1", video: "", thumb: "assets/images/ddcn-w1-v3.jpg", desc: "" }
+    ]
+  },
+  {
+    title: "Trở thành đối tác tin cậy của sếp",
+    goal: "Hiểu đúng ý sếp, không bị giao việc quá đà, phản biện mà không mất lòng — dùng câu hỏi coaching với sếp để trở thành đối tác đáng tin cậy thay vì chỉ là người thực thi theo lệnh.",
+    workbook: "",
+    videos: [
+      { title: "Hiểu đúng ý sếp & không bị giao việc quá đà", video: "", desc: "" },
+      { title: "Câu hỏi coaching với sếp — phản biện mà không mất lòng", video: "", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 2", video: "", desc: "" }
+    ]
+  },
+  {
+    title: "Được sếp ghi nhận đúng năng lực",
+    goal: "Báo cáo hiệu quả để sếp ghi nhận đúng năng lực của bạn và team, kêu gọi được sự hỗ trợ của sếp để phát triển và thăng tiến.",
+    workbook: "",
+    videos: [
+      { title: "Báo cáo hiệu quả để sếp thấy đúng năng lực của bạn và team", video: "", desc: "" },
+      { title: "Kêu gọi sự hỗ trợ của sếp để phát triển, thăng tiến", video: "", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 3", video: "", desc: "" }
+    ]
+  },
+  {
+    title: "Nhân sự làm đúng ý, không phải sửa nhiều",
+    goal: "Giao việc và phản hồi hiệu quả để nhân sự làm đúng ý mình, không mắc lại lỗi cũ và tiến bộ lên trong quá trình làm việc.",
+    workbook: "",
+    videos: [
+      { title: "Giao việc để nhân sự làm đúng ý ngay từ đầu", video: "", desc: "" },
+      { title: "Phản hồi hiệu quả — nhân sự không mắc lại lỗi cũ và tiến bộ lên", video: "", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 4", video: "", desc: "" }
+    ]
+  },
+  {
+    title: "Lời nói có giá trị khi phối hợp",
+    goal: "Lời nói của bạn có giá trị, giải quyết được mâu thuẫn giữa các phòng ban, đối tác — không bị chồng chéo, không phải nhận việc ngoài chuyên môn, phối hợp hiệu quả với đối tác.",
+    workbook: "",
+    videos: [
+      { title: "Giải quyết mâu thuẫn giữa các phòng ban — không chồng chéo, không nhận việc ngoài chuyên môn", video: "", desc: "" },
+      { title: "Phối hợp hiệu quả với đối tác", video: "", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 5", video: "", desc: "" }
+    ]
+  },
+  {
+    title: "Thu phục lòng người",
+    goal: "Giải quyết các mâu thuẫn khó nói — không phải tránh né, không còn overthinking tua đi tua lại các cuộc nói chuyện, thu phục được lòng nhân sự, kể cả nhân sự cũ, nhân sự lớn tuổi hơn chưa phục.",
+    workbook: "",
+    videos: [
+      { title: "Giải quyết mâu thuẫn khó nói — không tránh né, không overthinking", video: "", desc: "" },
+      { title: "Thu phục lòng nhân sự — kể cả nhân sự cũ, nhân sự lớn tuổi hơn chưa phục", video: "", desc: "" },
+      { title: "Hướng dẫn thực hành tuần 6", video: "", desc: "" }
+    ]
+  }
+];
+
+/* ─────────── DỮ LIỆU PHẲNG ─────────── */
+const LESSONS = [];
+WEEKS.forEach((w, wi) => w.videos.forEach((v, vi) => LESSONS.push(Object.assign({}, v, {
+  id: 'w' + (wi + 1) + '-v' + (vi + 1), week: wi, idx: vi, practice: vi === 2
+}))));
+const TOTAL = LESSONS.length;
+
+/* ─────────── TRẠNG THÁI (lưu trên trình duyệt) ─────────── */
+const LS_DONE = 'ddcn_done', LS_LAST = 'ddcn_last';
+let done = new Set();
+let current = 0;
+try { done = new Set(JSON.parse(localStorage.getItem(LS_DONE) || '[]')); } catch (e) {}
+try {
+  const l = parseInt(localStorage.getItem(LS_LAST), 10);
+  if (!isNaN(l) && l >= 0 && l < TOTAL) current = l;
+} catch (e) {}
+function saveDone() { try { localStorage.setItem(LS_DONE, JSON.stringify([...done])); } catch (e) {} }
+
+/* Link trực tiếp: ...#tuan-2-video-1 */
+function fromHash() {
+  const m = /^#tuan-(\d+)-video-(\d+)$/.exec(location.hash);
+  if (!m) return -1;
+  const i = LESSONS.findIndex(l => l.week === +m[1] - 1 && l.idx === +m[2] - 1);
+  return i;
+}
+if (fromHash() >= 0) current = fromHash();
+let openWeeks = new Set([LESSONS[current].week]);
+
+/* ─────────── HELPERS ─────────── */
+function toEmbed(url) {
+  if (!url) return null;
+  url = url.trim(); let m;
+  if ((m = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/))) return { type: 'iframe', src: 'https://www.youtube.com/embed/' + m[1] + '?rel=0&modestbranding=1' };
+  if ((m = url.match(/vimeo\.com\/(?:video\/)?(\d+)/))) return { type: 'iframe', src: 'https://player.vimeo.com/video/' + m[1] };
+  if ((m = url.match(/drive\.google\.com\/file\/d\/([\w-]+)/))) return { type: 'iframe', src: 'https://drive.google.com/file/d/' + m[1] + '/preview' };
+  if ((m = url.match(/loom\.com\/share\/([\w-]+)/))) return { type: 'iframe', src: 'https://www.loom.com/embed/' + m[1] };
+  if (/\.(mp4|webm|ogg|mov|m4v)(\?.*)?$/i.test(url)) return { type: 'video', src: url };
+  return { type: 'iframe', src: url };
+}
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function kindLabel(l) { return l.practice ? 'Thực hành' : 'Video ' + (l.idx + 1); }
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CHEV = '<svg class="week__chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>';
+function track(name, extra) {
+  if (typeof gtag !== 'function') return;
+  const l = LESSONS[current];
+  gtag('event', name, Object.assign({ week: l.week + 1, video: l.idx + 1, lesson_title: l.title }, extra || {}));
+}
+
+/* ─────────── DANH SÁCH ─────────── */
+const weekList = document.getElementById('weekList');
+function renderList() {
+  weekList.innerHTML = '';
+  WEEKS.forEach((w, wi) => {
+    const items = LESSONS.filter(l => l.week === wi);
+    const n = items.filter(l => done.has(l.id)).length;
+    const box = document.createElement('div');
+    box.className = 'week' + (openWeeks.has(wi) ? ' is-open' : '') + (n === items.length ? ' is-done' : '');
+    box.innerHTML =
+      '<button class="week__btn" aria-expanded="' + openWeeks.has(wi) + '">' +
+        '<span class="week__no">' + (n === items.length ? '★' : wi + 1) + '</span>' +
+        '<span class="week__meta"><span class="week__label">Tuần ' + (wi + 1) + '</span>' +
+        '<span class="week__title">' + esc(w.title) + '</span></span>' +
+        '<span class="week__count">' + n + '/' + items.length + '</span>' + CHEV +
+      '</button><div class="week__list"></div>';
+    box.querySelector('.week__btn').addEventListener('click', () => {
+      openWeeks.has(wi) ? openWeeks.delete(wi) : openWeeks.add(wi);
+      renderList();
+    });
+    const list = box.querySelector('.week__list');
+    items.forEach(l => {
+      const gi = LESSONS.indexOf(l);
+      const row = document.createElement('div');
+      row.className = 'les' + (gi === current ? ' is-active' : '') + (done.has(l.id) ? ' is-done' : '');
+      row.innerHTML =
+        '<button class="tick" aria-label="' + (done.has(l.id) ? 'Bỏ đánh dấu đã học' : 'Đánh dấu đã học') + '">' + CHECK + '</button>' +
+        '<button class="les__go"><span class="les__kind' + (l.practice ? ' is-practice' : '') + '">' + kindLabel(l) + '</span>' +
+        '<span class="les__title">' + esc(l.title) + '</span></button>';
+      row.querySelector('.tick').addEventListener('click', () => toggleDone(gi));
+      row.querySelector('.les__go').addEventListener('click', () => go(gi));
+      list.appendChild(row);
+    });
+    weekList.appendChild(box);
+  });
+}
+
+/* ─────────── VIDEO + THÔNG TIN ─────────── */
+const $ = id => document.getElementById(id);
+function renderStage() {
+  const l = LESSONS[current], w = WEEKS[l.week];
+  renderVideo(l, w, false);
+
+  $('pillWeek').textContent = 'Tuần ' + (l.week + 1);
+  $('pillKind').textContent = kindLabel(l);
+  $('lessonTitle').textContent = l.title;
+  $('lessonDesc').textContent = l.desc || '';
+  $('lessonDesc').style.display = l.desc ? '' : 'none';
+
+  // Workbook: chỉ dưới video 1 của mỗi tuần
+  const wb = $('workbook');
+  if (l.idx === 0) {
+    wb.style.display = '';
+    $('wbTitle').textContent = 'Workbook tuần ' + (l.week + 1) + ' · ' + w.title;
+    const link = (w.workbook || '').trim();
+    const a = $('wbLink');
+    a.href = link || '#';
+  } else wb.style.display = 'none';
+
+  const isDone = done.has(l.id);
+  $('btnDone').classList.toggle('is-done', isDone);
+  $('btnDoneTxt').textContent = isDone ? 'Đã học xong' : (current < TOTAL - 1 ? 'Đã học xong · Sang bài tiếp' : 'Đánh dấu đã học xong');
+  $('btnPrev').disabled = current === 0;
+  $('btnNext').disabled = current === TOTAL - 1;
+
+  $('goalLead').textContent = 'Mục tiêu của tuần ' + (l.week + 1);
+  $('goalTitle').textContent = w.title;
+  $('goalText').textContent = w.goal;
+}
+
+const PLAY = '<span class="poster__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4v16l14-8z"/></svg></span>';
+function renderVideo(l, w, autoplay) {
+  const vw = $('videoWrap');
+  const emb = toEmbed(l.video);
+  if (emb && (autoplay || !l.thumb)) {
+    if (emb.type === 'video') vw.innerHTML = '<video controls playsinline' + (autoplay ? ' autoplay' : '') + ' src="' + esc(emb.src) + '"></video>';
+    else vw.innerHTML = '<iframe src="' + esc(emb.src + (autoplay ? (emb.src.includes('?') ? '&' : '?') + 'autoplay=1' : '')) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    return;
+  }
+  const inner = l.thumb
+    ? '<img src="' + esc(l.thumb) + '" alt="' + esc(l.title) + '">'
+    : '<span class="poster__gen"><span class="poster__brand">FLOW LEADER™</span>' +
+        '<span class="poster__pills"><span>Tuần ' + (l.week + 1) + '</span><span>' + kindLabel(l) + '</span></span>' +
+        '<span class="poster__title" style="display:block">' + esc(l.title) + '</span>' +
+        '<span class="poster__week" style="display:block">' + esc(w.title) + '</span></span>' +
+      '<svg class="poster__wave" viewBox="0 0 1280 160" preserveAspectRatio="none"><path fill="#ffffff" opacity=".45" d="M0 80 C 200 20 420 140 640 80 S 1080 20 1280 80 V160 H0Z"/><path fill="#e8f4fb" d="M0 110 C 320 150 480 70 640 110 S 960 150 1280 110 V160 H0Z"/></svg>';
+  vw.innerHTML = '<button class="poster" aria-label="Phát video: ' + esc(l.title) + '">' + inner + PLAY + '</button>';
+  vw.querySelector('.poster').addEventListener('click', () => {
+    if (toEmbed(l.video)) { renderVideo(l, w, true); track('play_video'); }
+  });
+}
+
+function renderProgress() {
+  const n = LESSONS.filter(l => done.has(l.id)).length;
+  $('progTitle').textContent = n + '/' + TOTAL + ' bài đã học';
+  $('progSub').textContent = n === TOTAL ? 'Chúc mừng bạn đã hoàn thành khoá học!' : '6 tuần · 18 video · ' + Math.round(n / TOTAL * 100) + '% hoàn thành';
+  $('sideCount').textContent = n + '/' + TOTAL;
+  $('ringFg').style.strokeDashoffset = 113.1 * (1 - n / TOTAL);
+}
+function renderAll() { renderList(); renderStage(); renderProgress(); }
+
+/* ─────────── HÀNH ĐỘNG ─────────── */
+function go(i, scroll) {
+  if (i < 0 || i >= TOTAL) return;
+  current = i;
+  openWeeks.add(LESSONS[i].week);
+  try { localStorage.setItem(LS_LAST, String(i)); } catch (e) {}
+  try { history.replaceState(null, '', '#tuan-' + (LESSONS[i].week + 1) + '-video-' + (LESSONS[i].idx + 1)); } catch (e) {}
+  renderAll();
+  if (scroll !== false) document.querySelector('.video-frame').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  track('view_lesson');
+}
+
+let toastTimer;
+function toast(html) {
+  const t = $('toast'); t.innerHTML = html; t.classList.add('is-on');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('is-on'), 2600);
+}
+
+function toggleDone(i) {
+  const l = LESSONS[i];
+  if (done.has(l.id)) { done.delete(l.id); saveDone(); renderAll(); return; }
+  done.add(l.id); saveDone();
+  track('complete_lesson', { week: l.week + 1, video: l.idx + 1 });
+  const weekDone = LESSONS.filter(x => x.week === l.week).every(x => done.has(x.id));
+  if (done.size >= TOTAL && LESSONS.every(x => done.has(x.id))) toast('<i>Tuyệt vời!</i> Bạn đã hoàn thành toàn bộ khoá học');
+  else if (weekDone) toast('<i>Xuất sắc!</i> Bạn đã hoàn thành tuần ' + (l.week + 1));
+  else toast('<i>Đã lưu</i> Bài học được đánh dấu hoàn thành');
+  renderAll();
+}
+
+$('btnDone').addEventListener('click', () => {
+  const l = LESSONS[current];
+  if (done.has(l.id)) { toggleDone(current); return; }
+  toggleDone(current);
+  if (current < TOTAL - 1) setTimeout(() => go(current + 1), 450);
+});
+$('btnPrev').addEventListener('click', () => go(current - 1));
+$('btnNext').addEventListener('click', () => go(current + 1));
+$('wbLink').addEventListener('click', e => {
+  if (e.currentTarget.getAttribute('href') === '#') { e.preventDefault(); return; }
+  track('click_workbook', { link_url: e.currentTarget.href });
+});
+
+/* Thu gọn danh sách trên mobile */
+const side = $('side');
+$('sideHead').addEventListener('click', () => {
+  if (window.innerWidth > 960) return;
+  const c = side.classList.toggle('is-collapsed');
+  $('sideToggle').setAttribute('aria-expanded', String(!c));
+});
+
+window.addEventListener('hashchange', () => { const n = fromHash(); if (n >= 0 && n !== current) go(n); });
+
+/* ─────────── KHỞI TẠO ─────────── */
+renderAll();
+</script>
+</body>
+</html>
