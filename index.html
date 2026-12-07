@@ -108,7 +108,8 @@ a{color:var(--sea-600)}
   opacity:0;animation:rise 1.2s .8s ease forwards;
 }
 .hero__title .shimmer{display:inline-block;margin-top:.12em}
-@media (min-width:641px){.hero__title .shimmer{white-space:nowrap}}
+.br-d{display:none}
+@media (min-width:641px){.hero__title .shimmer{white-space:nowrap}.br-d{display:inline}}
 .hero__pre .soft::after{ /* gợn sóng vàng dưới chữ */
   content:"";position:absolute;left:-2%;right:-2%;bottom:-.12em;height:.32em;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 20 1, 40 13, 60 6 S 100 1, 118 7' fill='none' stroke='%23e3b23c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;
@@ -753,6 +754,7 @@ a{color:var(--sea-600)}
   .hero__scroll{margin-top:22px}
   .hero__pre{margin-bottom:16px}
   .br-m{display:inline}
+  .hero__title .shimmer{margin-top:.4em}
   .letter{margin-top:-56px}
   .letter{padding:78px 22px 60px;border-radius:28px}
   .river{margin:34px -6px;padding:36px 18px 34px}
@@ -797,7 +799,7 @@ a{color:var(--sea-600)}
       vất vả, kiệt sức, stress
     </p>
     <h1 class="hero__title">
-      Bạn hoàn toàn có thể làm Team Lead<br>
+      Bạn hoàn toàn có thể <br class="br-d">làm Team Lead<br>
       <span class="shimmer">dễ dàng, hiệu quả, và đầy sức sống</span>
     </h1>
     <a href="#thu" class="hero__scroll">
