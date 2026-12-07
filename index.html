@@ -1,22 +1,11 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Workshop Flow Leader™ - Team Lead Hiệu Quả</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lá thư gửi Team Lead — Dòng chảy Nội tâm cùng Sora</title>
+<meta name="description" content="Làm Team Lead không cần phải vất vả, kiệt sức, stress. Một lá thư từ Sora gửi bạn.">
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.flowleader.vn/ws">
-  <meta property="og:title" content="Workshop Flow Leader™ - Team Lead Hiệu Quả">
-  <meta property="og:description" content="Cách trở thành Team Lead truyền cảm hứng, đội nhóm đồng lòng, cấp trên tin tưởng.">
-  <meta property="og:image" content="https://www.flowleader.vn/assets/images/Section%201.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Workshop Flow Leader™ - Team Lead Hiệu Quả">
-  <meta name="twitter:description" content="Cách trở thành Team Lead truyền cảm hứng, đội nhóm đồng lòng, cấp trên tin tưởng.">
-  <meta name="twitter:image" content="https://www.flowleader.vn/assets/images/Section%201.jpg">
-
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -31,1221 +20,1426 @@ fbq('init', '1532532048582130');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1532532048582130&ev=PageView&noscript=1"
-/></noscript>
+src="https://www.facebook.com/tr?id=1532532048582130&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel Code -->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J7VEM7L844"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-J7VEM7L844');
-</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+
 <style>
-  /* ── Hero headline/sub trải rộng hơn trên desktop (Section 1) ── */
-  @media (min-width: 769px) {
-    .hero__headline--wide {
-      position: relative;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 78vw;
-      max-width: 1080px;
-    }
-    .hero__sub--wide {
-      position: relative;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 780px;
-      max-width: 88vw;
-    }
-  }
-  /* ── FAQ accordion (light background) ── */
-  .faq-item { border-bottom: 1px solid rgba(0,0,0,.1); }
-  .faq-item summary {
-    list-style: none;
-    cursor: pointer;
-    padding: 20px 0;
-    font-weight: 600;
-    font-size: 1rem;
-    color: #1a1a2e;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-  }
-  .faq-item summary::-webkit-details-marker { display:none; }
-  .faq-item summary::after {
-    content: "+";
-    font-size: 1.4rem;
-    color: #8B6914;
-    flex-shrink: 0;
-    line-height: 1;
-  }
-  .faq-item[open] summary::after { content: "−"; }
-  .faq-item__body {
-    padding: 0 0 20px;
-    color: #555;
-    line-height: 1.7;
-  }
-  /* ── Testimonial image grid ── */
-  .testi-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    max-width: 840px;
-    margin: 0 auto;
-  }
-  .testi-grid img {
-    width: 100%;
-    border-radius: 12px;
-    display: block;
-  }
-  @media (max-width: 600px) {
-    .testi-grid { grid-template-columns: 1fr; }
-  }
-  /* ── What you get list (dark background) ── */
-  .get-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .get-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: rgba(255,255,255,.9);
-  }
-  .get-list li svg { flex-shrink: 0; margin-top: 3px; }
-  /* ── What you get box ── */
-  .get-box {
-    background: rgba(255,255,255,.07);
-    border: 1.5px solid #E2C27A;
-    border-radius: 14px;
-    padding: 32px;
-    margin: 0 auto 40px;
-    max-width: 480px;
-  }
-  .get-price-row {
-    border-top: 1px solid rgba(226,194,122,.3);
-    margin-top: 24px;
-    padding-top: 24px;
-    text-align: center;
-  }
-  .get-price-row .old-price {
-    font-size: 0.95rem;
-    color: rgba(255,255,255,.45);
-    text-decoration: line-through;
-    margin: 0 0 4px;
-  }
-  .get-price-row .new-price {
-    font-size: 2.4rem;
-    font-weight: 700;
-    color: #E2C27A;
-    margin: 0 0 8px;
-    line-height: 1.2;
-  }
-  .get-price-row .price-caption {
-    font-size: 0.9rem;
-    color: rgba(255,255,255,.6);
-    margin: 0;
-    font-style: italic;
-  }
-  /* ── Guarantee box ── */
-  .guarantee-box {
-    background: rgba(226,194,122,.08);
-    border: 1.5px solid rgba(226,194,122,.35);
-    border-radius: 14px;
-    padding: 40px 36px;
-    max-width: 720px;
-    margin: 0 auto 48px;
-    text-align: center;
-  }
-  .guarantee-box p { color: rgba(255,255,255,.82); line-height: 1.75; margin: 0 0 16px; }
-  .guarantee-box p:last-child { margin: 0; }
-  /* ── Two paths ── */
-  .paths-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    margin: 40px 0;
-  }
-  .path-card {
-    border-radius: 14px;
-    padding: 28px;
-    line-height: 1.7;
-    font-size: 0.97rem;
-  }
-  .path-card--bad {
-    background: rgba(255,255,255,.05);
-    border: 1.5px solid rgba(255,255,255,.15);
-    color: rgba(255,255,255,.65);
-  }
-  .path-card--good {
-    background: rgba(2,77,194,.2);
-    border: 1.5px solid rgba(2,77,194,.6);
-    color: rgba(255,255,255,.9);
-  }
-  .path-card__label {
-    font-weight: 700;
-    font-size: 0.82rem;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    margin: 0 0 10px;
-  }
-  .path-card--bad .path-card__label { color: rgba(255,255,255,.35); }
-  .path-card--good .path-card__label { color: #7eb3ff; }
-  .ps-note {
-    font-size: 0.9rem;
-    color: rgba(255,255,255,.65);
-    font-style: italic;
-    margin: 8px auto 0;
-    max-width: 680px;
-    line-height: 1.7;
-    text-align: center;
-  }
-  @media (max-width: 640px) {
-    .paths-grid { grid-template-columns: 1fr; }
-    .get-box { padding: 24px 20px; }
-    .guarantee-box { padding: 28px 20px; }
-  }
-  /* ── Sora signature ── */
-  .about-sig-solo {
-    font-family: 'Great Vibes', cursive;
-    font-size: 2rem;
-    color: #8B6914;
-    margin-top: 20px;
-    display: block;
-  }
-  /* ── Seats badge ── */
-  .seats-badge {
-    display: inline-block;
-    background: rgba(226,194,122,.15);
-    border: 1px solid rgba(226,194,122,.45);
-    color: #E2C27A;
-    font-size: 0.85rem;
-    font-weight: 700;
-    padding: 4px 16px;
-    border-radius: 999px;
-    letter-spacing: .06em;
-  }
-  /* ── S1 Section1b image ── */
-  .s1b-img { max-width:580px; margin:0 auto; padding:0 16px 44px; line-height:0; }
-  .s1b-img img { width:100%; display:block; border-radius:16px; }
+/* ════════════════════════════════════════════
+   BẢNG MÀU — xanh biển nhạt, dịu dàng + vàng lấp lánh
+   ════════════════════════════════════════════ */
+:root{
+  --sky-50:#f5fbff;
+  --sky-100:#e8f4fb;
+  --sky-200:#d3eaf7;
+  --sky-300:#b3daf0;
+  --sea-400:#7dbde0;
+  --sea-500:#4a9fd0;
+  --sea-600:#2f80b5;
+  --ink:#1d3a55;        /* chữ đậm, câu quan trọng */
+  --ink-soft:#4d6680;   /* chữ thân bài */
+  --ink-mute:#7f93a8;
+  --gold:#e3b23c;
+  --gold-soft:#f6dc8e;
+  --gold-glow:rgba(240,196,80,.55);
+  --paper:#fffdf8;
+  --serif:'Lora', Georgia, serif;
+  --sans:'Be Vietnam Pro', system-ui, sans-serif;
+  --hand:'Dancing Script', cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:var(--sans);
+  font-weight:400;
+  color:var(--ink-soft);
+  background:var(--sky-50);
+  line-height:1.85;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:var(--sea-600)}
+
+/* ════════════ HERO ════════════ */
+.hero{
+  position:relative;
+  min-height:78vh;min-height:78svh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+  padding:80px 22px 120px;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(255,255,255,.9), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 30%, rgba(246,220,142,.35), transparent 70%),
+    linear-gradient(180deg, #f7fcff 0%, #e3f2fb 55%, #cde7f6 100%);
+  overflow:hidden;
+}
+.hero__inner{position:relative;z-index:3;max-width:1080px}
+.hero__greeting{
+  font-family:var(--hand);
+  font-size:clamp(1.5rem,3.4vw,2.1rem);
+  color:var(--sea-600);
+  margin-bottom:18px;
+  opacity:0;animation:rise 1.2s .2s ease forwards;
+}
+.hero__pre{
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(1.3rem,3vw,1.85rem);
+  line-height:1.5;
+  color:var(--ink-soft);
+  margin-bottom:22px;
+  opacity:0;animation:rise 1.2s .45s ease forwards;
+}
+.hero__pre .soft{position:relative;white-space:nowrap;display:inline-block;color:var(--ink);font-weight:600}
+.br-m{display:none}
+.hero__title{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(2.2rem,5.2vw,4rem);
+  line-height:1.2;
+  color:var(--ink);
+  letter-spacing:-.01em;
+  max-width:1060px;margin:0 auto;
+  opacity:0;animation:rise 1.2s .8s ease forwards;
+}
+.hero__title .shimmer{display:inline-block;margin-top:.12em}
+@media (min-width:641px){.hero__title .shimmer{white-space:nowrap}}
+.hero__pre .soft::after{ /* gợn sóng vàng dưới chữ */
+  content:"";position:absolute;left:-2%;right:-2%;bottom:-.12em;height:.32em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 20 1, 40 13, 60 6 S 100 1, 118 7' fill='none' stroke='%23e3b23c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;
+}
+.shimmer{
+  font-style:italic;font-weight:600;
+  background:linear-gradient(100deg,#b07c10 0%,#d6a536 30%,#ecc65e 45%,#c99420 60%,#a8740c 100%);
+  background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 5s linear infinite;
+}
+.hero__scroll{
+  display:inline-flex;flex-direction:column;align-items:center;gap:6px;
+  margin-top:30px;
+  font-family:var(--hand);font-size:1.35rem;color:var(--sea-600);
+  text-decoration:none;
+  opacity:0;animation:rise 1.2s 1.4s ease forwards;
+}
+.hero__scroll svg{animation:bob 2.4s ease-in-out infinite}
+
+/* sóng chuyển động */
+.waves{position:absolute;left:0;right:0;bottom:-2px;height:150px;z-index:2;pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.waves .w1{animation:drift 22s linear infinite;opacity:.45}
+.waves .w2{animation:drift 15s linear infinite reverse;opacity:.6;height:80%}
+.waves .w3{animation:drift 30s linear infinite;height:58%}
+
+/* lấp lánh */
+.sparkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.spk{
+  position:absolute;width:14px;height:14px;
+  background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  filter:drop-shadow(0 0 6px var(--gold-glow));
+  animation:twinkle 3.5s ease-in-out infinite;
+}
+
+/* ════════════ LÁ THƯ ════════════ */
+.letter-wrap{position:relative;overflow:hidden;padding:0 18px 80px;background:linear-gradient(180deg,#cde7f6 0px,var(--sky-100) 260px,var(--sky-50) 900px)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:0}
+.letter{
+  position:relative;z-index:1;
+  max-width:760px;margin:-70px auto 0;
+  background:var(--paper);
+  border-radius:38px 38px 46px 46px / 30px 30px 40px 40px;
+  padding:104px clamp(22px,6vw,76px) 80px;
+  box-shadow:0 30px 80px -30px rgba(47,128,181,.35), 0 2px 0 rgba(255,255,255,.8) inset;
+}
+.letter::before{ /* viền gợn sóng mờ trên đầu thư */
+  content:"";position:absolute;top:44px;left:50%;transform:translateX(-50%);
+  width:120px;height:14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 7 q 9 -7 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0' fill='none' stroke='%237dbde0' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;
+}
+
+.letter p{margin:0 0 1.15em}
+.letter strong{color:var(--ink);font-weight:600}
+
+/* ── CẤP ĐỘ NHẤN MẠNH — để đọc lướt vẫn nắm được ý ── */
+/* 1. Câu chủ chốt: to, serif, màu đậm, có gợn vàng */
+.key{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(1.45rem,3.4vw,1.95rem);
+  line-height:1.4;
+  color:var(--ink);
+  margin:1.4em 0 1em !important;
+  position:relative;
+}
+.key--center{text-align:center}
+.key em{font-style:italic;color:var(--sea-600)}
+.key .gold{color:#c28f1c;font-style:italic}
+/* 2. Câu ngắn, đứng một mình, chữ tay */
+.whisper{
+  font-family:var(--hand);
+  font-size:clamp(1.7rem,4vw,2.3rem);
+  color:var(--sea-600);
+  line-height:1.3;
+  margin:.6em 0 1em !important;
+}
+.whisper--center{text-align:center}
+/* 3. Bút dạ quang trong câu */
+.mark{
+  color:var(--ink);font-weight:500;
+  background:linear-gradient(180deg,transparent 58%,rgba(246,220,142,.75) 58%,rgba(246,220,142,.75) 92%,transparent 92%);
+  padding:0 .12em;
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+.mark--blue{background:linear-gradient(180deg,transparent 58%,rgba(179,218,240,.85) 58%,rgba(179,218,240,.85) 92%,transparent 92%)}
+
+/* Tiêu đề phần — như một câu hỏi trong thư */
+.ask{
+  font-family:var(--serif);
+  font-style:italic;font-weight:500;
+  font-size:clamp(1.3rem,3vw,1.6rem);
+  color:var(--sea-600);
+  margin:0 0 .8em !important;
+  line-height:1.45;
+}
+
+/* đường cong phân cách */
+.divider{display:flex;justify-content:center;margin:64px 0 56px}
+.divider svg{width:min(320px,80%);height:34px;overflow:visible}
+.divider .star{animation:twinkle 3s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+
+/* ── ẢNH DÁN VÀO THƯ ── */
+.snap{
+  position:relative;
+  margin:46px auto 50px;
+  width:min(100%,520px);
+  background:#fff;
+  padding:12px 12px 16px;
+  border-radius:6px;
+  box-shadow:0 18px 40px -18px rgba(29,58,85,.35),0 2px 6px rgba(29,58,85,.06);
+  transition:transform .6s cubic-bezier(.2,.8,.2,1);
+}
+.snap--l{transform:rotate(-2.2deg)}
+.snap--r{transform:rotate(1.8deg)}
+.snap--wide{width:100%}
+.snap--small{width:min(100%,360px)}
+.snap:hover{transform:rotate(0) scale(1.015)}
+.snap::before{ /* băng dính */
+  content:"";position:absolute;top:-13px;left:50%;
+  width:110px;height:28px;transform:translateX(-50%) rotate(-3deg);
+  background:rgba(179,218,240,.65);
+  border-left:2px dashed rgba(255,255,255,.7);border-right:2px dashed rgba(255,255,255,.7);
+  backdrop-filter:blur(2px);
+}
+.snap--r::before{background:rgba(246,220,142,.6);transform:translateX(-50%) rotate(4deg)}
+.snap__img{
+  position:relative;aspect-ratio:4/3;border-radius:3px;overflow:hidden;
+  background:
+    repeating-linear-gradient(135deg,rgba(125,189,224,.08) 0 12px,transparent 12px 24px),
+    linear-gradient(160deg,var(--sky-100),var(--sky-200));
+}
+.snap--wide .snap__img{aspect-ratio:16/9}
+.snap__img.snap--tall{aspect-ratio:4/5}
+.snap__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.snap__ph{
+  position:absolute;inset:14px;z-index:1;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  border:2px dashed rgba(47,128,181,.3);border-radius:4px;
+  text-align:center;padding:16px;
+  font-size:.82rem;line-height:1.5;color:var(--sea-600);
+}
+.snap__ph b{font-family:var(--hand);font-size:1.35rem;font-weight:600}
+.snap figcaption{
+  font-family:var(--hand);font-size:1.3rem;color:var(--ink-soft);
+  text-align:center;margin-top:10px;line-height:1.3;
+}
+
+/* ── HAI VIỆC ── */
+.two{display:grid;gap:18px;margin:28px 0 30px;counter-reset:two}
+.two__item{
+  position:relative;
+  display:flex;align-items:center;gap:20px;
+  padding:22px 26px;
+  border-radius:28px 60px 28px 60px / 40px 28px 40px 28px;
+  background:linear-gradient(120deg,var(--sky-100),#fff 85%);
+  border:1px solid var(--sky-200);
+}
+.two__item:nth-child(2){border-radius:60px 28px 60px 28px / 28px 40px 28px 40px;background:linear-gradient(240deg,var(--sky-100),#fff 85%)}
+.two__num{
+  flex:none;width:58px;height:58px;border-radius:50%;
+  display:grid;place-items:center;
+  font-family:var(--serif);font-size:1.7rem;font-weight:700;color:#fff;
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+  box-shadow:0 0 0 6px rgba(246,220,142,.3),0 0 24px var(--gold-glow);
+}
+.two__text{font-family:var(--serif);font-size:clamp(1.2rem,2.8vw,1.45rem);font-weight:600;color:var(--ink);line-height:1.4}
+
+/* ── DÒNG CHẢY NỘI TÂM ── */
+.river{
+  position:relative;margin:40px -10px;
+  padding:44px 28px 40px;
+  border-radius:50px 50px 50px 50px / 70px 70px 40px 40px;
+  background:linear-gradient(160deg,#e9f5fc 0%,#d6ecf8 60%,#cbe6f5 100%);
+  overflow:hidden;text-align:center;
+}
+.river svg.flow{position:absolute;left:0;right:0;bottom:0;width:100%;height:70px;opacity:.7}
+.river__name{
+  position:relative;
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(2rem,6vw,3rem);line-height:1.2;
+  margin:6px 0 4px;
+}
+.river__lead{font-family:var(--hand);font-size:1.5rem;color:var(--sea-600)}
+.river__cmp{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;grid-auto-flow:column;gap:14px;margin-top:24px;position:relative;z-index:1;text-align:left}
+.river__cmp > div{background:rgba(255,255,255,.7);border-radius:22px;padding:16px 18px;font-size:.95rem;line-height:1.65}
+.river__cmp b{display:block;font-family:var(--serif);color:var(--ink);font-size:1.05rem;margin-bottom:4px}
+
+/* ── HAI KHOÁ HỌC (tàu & thuyền trưởng) ── */
+.course-card{
+  position:relative;
+  margin:30px 0 34px;
+  padding:34px 30px 30px;
+  border-radius:40px 40px 40px 12px;
+  background:#fff;
+  border:1.5px solid var(--sky-200);
+  box-shadow:0 20px 50px -30px rgba(47,128,181,.45);
+}
+.course-card--2{border-radius:40px 40px 12px 40px}
+.course-card__tag{
+  display:inline-block;
+  font-family:var(--hand);font-size:1.35rem;color:#b5851a;
+  margin-bottom:6px;
+}
+.course-card__title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(1.4rem,3.4vw,1.85rem);line-height:1.3;color:var(--ink);
+  margin-bottom:10px;
+}
+.course-card__skill{font-style:italic;color:var(--sea-600);margin-bottom:16px !important}
+.metaphor{
+  display:flex;gap:14px;align-items:flex-start;
+  margin-top:18px;padding:16px 18px;
+  background:var(--sky-50);border-radius:20px;
+  font-size:.97rem;
+}
+.metaphor__icon{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sky-200);display:grid;place-items:center}
+.metaphor b{color:var(--ink);font-family:var(--serif);font-size:1.08rem;display:block}
+
+/* ── CHI TIẾT KHOÁ HỌC ── */
+.detail-head{
+  display:flex;align-items:center;gap:16px;margin:10px 0 22px;
+}
+.detail-head__no{
+  flex:none;font-family:var(--hand);font-size:1.25rem;color:#fff;
+  background:linear-gradient(135deg,var(--sea-400),var(--sea-600));
+  padding:6px 16px 8px;border-radius:999px;
+}
+.detail-head h3{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.6rem);color:var(--ink);line-height:1.3}
+.lessons{list-style:none;margin:0 0 30px;display:grid;gap:14px}
+.lessons li{
+  position:relative;
+  padding:18px 20px 18px 60px;
+  background:linear-gradient(100deg,var(--sky-50),#fff);
+  border-radius:24px;
+  border:1px solid var(--sky-100);
+  line-height:1.7;font-size:.98rem;
+}
+.lessons li::before{
+  content:"";position:absolute;left:20px;top:22px;width:24px;height:24px;
+  background:radial-gradient(circle,#fff6cf 0%,var(--gold) 45%,transparent 72%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+.lessons li b{
+  display:block;
+  font-family:var(--serif);font-weight:600;font-size:1.14rem;line-height:1.45;
+  color:var(--ink);margin-bottom:4px;
+}
+.fit{
+  margin:8px 0 10px;padding:26px 26px 18px;
+  border-radius:30px;
+  background:linear-gradient(150deg,#fffaf0,#fff6e0);
+  border:1px dashed rgba(227,178,60,.55);
+}
+.fit__title{font-family:var(--hand);font-size:1.6rem;color:#b5851a;margin-bottom:8px !important;line-height:1.2}
+.fit ul{list-style:none;display:grid;gap:8px}
+.fit li{position:relative;padding-left:32px;line-height:1.6}
+.fit li::before{
+  content:"";position:absolute;left:0;top:.3em;width:20px;height:20px;border-radius:50%;
+  background:var(--sea-500) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;
+}
+
+/* ── CÁCH ĐỒNG HÀNH ── */
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:24px 0 20px}
+.way{
+  background:#fff;border:1px solid var(--sky-200);
+  border-radius:26px;padding:18px 18px 16px;
+  font-size:.95rem;line-height:1.6;
+}
+.way__icon{width:40px;height:40px;border-radius:14px;background:var(--sky-100);display:grid;place-items:center;margin-bottom:10px}
+.way b{display:block;color:var(--ink);font-family:var(--serif);font-size:1.05rem;margin-bottom:2px;line-height:1.4}
+.note{
+  font-size:.95rem;background:var(--sky-100);border-radius:18px;padding:14px 18px;
+  border-left:4px solid var(--sea-400);
+}
+
+/* ── GIÁ ── */
+.old-price{
+  text-align:center;margin:30px 0 8px;
+  font-family:var(--serif);font-size:1.1rem;color:var(--ink-mute);
+}
+.old-price span{font-size:1.6rem;font-weight:600;color:var(--ink-soft)}
+.prices{display:grid;gap:16px;margin:30px 0}
+.price{
+  position:relative;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:22px 26px;
+  background:#fff;
+  border:1.5px solid var(--sky-200);
+  border-radius:30px;
+  cursor:pointer;
+  transition:transform .3s, box-shadow .3s, border-color .3s;
+  text-align:left;font:inherit;color:inherit;width:100%;
+}
+.price:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(47,128,181,.55);border-color:var(--sea-400)}
+.price__name{font-family:var(--serif);font-weight:600;font-size:1.12rem;color:var(--ink);line-height:1.4}
+.price__desc{font-size:.88rem;color:var(--ink-mute);line-height:1.5;margin-top:2px}
+.price__val{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--sea-600);white-space:nowrap}
+.price--best{
+  border:2px solid var(--gold);
+  background:linear-gradient(135deg,#fffdf5,#fff6dc);
+  box-shadow:0 0 0 6px rgba(246,220,142,.25);
+}
+.price--best .price__val{color:#b5851a}
+.price__badge{
+  position:absolute;top:-13px;left:24px;
+  font-family:var(--hand);font-size:1.05rem;
+  background:var(--gold);color:#fff;padding:1px 14px 3px;border-radius:999px;
+  box-shadow:0 0 14px var(--gold-glow);
+}
+
+/* ── NÚT ── */
+.cta-wrap{text-align:center;margin:40px 0 18px}
+.btn{
+  position:relative;display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--serif);font-weight:600;font-size:1.15rem;
+  color:#fff;text-decoration:none;
+  padding:18px 40px 19px;
+  border:none;border-radius:999px;cursor:pointer;
+  background:linear-gradient(120deg,var(--sea-500),var(--sea-600));
+  box-shadow:0 14px 30px -12px rgba(47,128,181,.7);
+  overflow:hidden;
+  transition:transform .3s, box-shadow .3s;
+}
+.btn::after{ /* vệt sáng vàng chạy qua */
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,240,190,.55),transparent);
+  transform:skewX(-20deg);
+  animation:sweep 4.5s ease-in-out infinite;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(47,128,181,.8)}
+.btn .spark{width:16px;height:16px;fill:var(--gold-soft)}
+.link-soft{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--serif);font-style:italic;font-size:1.02rem;
+  color:var(--sea-600);text-decoration:none;border-bottom:1px dashed var(--sea-400);
+}
+.link-soft:hover{color:var(--ink)}
+
+/* ── LỊCH KHAI GIẢNG ── */
+.sched{
+  margin:34px 0 10px;padding:28px 28px 24px;
+  border-radius:30px;background:var(--sky-50);
+  border:1.5px dashed var(--sea-400);
+}
+.sched__title{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.3rem;color:var(--ink);margin-bottom:14px !important}
+.sched__title svg{color:var(--sea-600)}
+.sched__row{
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  background:#fff;border-radius:20px;padding:14px 18px;margin-bottom:10px;
+}
+.sched__course{font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1.4}
+.sched__course span{display:block;font-family:var(--hand);font-weight:600;font-size:1.15rem;color:#b5851a}
+.sched__date{text-align:right;font-size:.9rem;color:var(--ink-mute);white-space:nowrap;line-height:1.3}
+.sched__date b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--sea-600)}
+.sched__notes{list-style:none;margin:16px 0 6px;display:grid;gap:8px;font-size:.95rem;line-height:1.65}
+.sched__notes li{position:relative;padding-left:22px}
+.sched__notes li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold);font-size:.9rem}
+.sched__cta{text-align:center;margin-top:20px}
+.link-soft--btn{background:none;border:none;border-bottom:1px dashed var(--sea-400);cursor:pointer;font-weight:600;font-size:1.08rem;padding:2px 0}
+
+/* ── VỀ SORA ── */
+.sora-q{
+  font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ink);
+  background:var(--sky-100);border-radius:26px 26px 26px 6px;
+  padding:18px 22px;margin:0 0 20px !important;display:inline-block;
+}
+.timeline{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 26px}
+.timeline span{
+  font-family:var(--serif);font-size:.95rem;color:var(--ink);
+  background:#fff;border:1px solid var(--sky-200);border-radius:999px;padding:6px 16px;
+}
+.timeline span.arrow{border:none;background:none;padding:6px 0;color:var(--sea-400)}
+.quote{
+  position:relative;margin:30px 0 !important;padding:6px 0 6px 28px;
+  border-left:3px solid var(--gold);
+  font-family:var(--serif);font-style:italic;font-size:1.22rem;line-height:1.6;color:var(--ink);
+}
+.sign{margin-top:50px;text-align:right}
+.sign__hello{font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:1.08rem}
+.sign__name{
+  font-family:var(--hand);font-size:3.4rem;line-height:1;color:var(--sea-600);
+  display:inline-block;margin-top:6px;position:relative;
+}
+.sign__name::after{
+  content:"";position:absolute;right:-26px;top:-6px;width:22px;height:22px;
+  background:radial-gradient(circle,#fff6cf 0%,var(--gold) 45%,transparent 72%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  animation:twinkle 2.8s ease-in-out infinite;
+}
+
+/* ── CHÂN TRANG ── */
+.foot{
+  position:relative;text-align:center;padding:120px 20px 50px;
+  background:linear-gradient(180deg,var(--sky-50),#cfe8f6);
+  overflow:hidden;font-size:.9rem;color:var(--ink-mute);
+}
+.foot .waves{top:-2px;bottom:auto;height:110px;transform:scaleY(-1)}
+.foot__ps{font-family:var(--hand);font-size:1.7rem;color:var(--sea-600);margin-bottom:22px;position:relative;z-index:3}
+.foot .btn{z-index:3}
+.foot__copy{margin-top:46px;position:relative;z-index:3}
+
+/* ════════════ POPUP ĐĂNG KÝ ════════════ */
+.modal{
+  position:fixed;inset:0;z-index:100;
+  display:flex;align-items:center;justify-content:center;
+  padding:18px;
+  background:rgba(29,58,85,.35);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;
+}
+.modal.is-open{opacity:1;visibility:visible}
+.modal__box{
+  position:relative;width:100%;max-width:520px;max-height:92vh;overflow:auto;
+  background:var(--paper);
+  border-radius:34px;
+  padding:38px 30px 30px;
+  box-shadow:0 40px 90px -30px rgba(29,58,85,.6);
+  transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.modal.is-open .modal__box{transform:none}
+.modal__close{
+  position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;
+  border:none;background:var(--sky-100);color:var(--ink);cursor:pointer;font-size:1.4rem;line-height:1;
+}
+.modal__close:hover{background:var(--sky-200)}
+.modal__hi{font-family:var(--hand);font-size:1.5rem;color:var(--sea-600);line-height:1.2}
+.modal__title{font-family:var(--serif);font-size:1.55rem;color:var(--ink);line-height:1.3;margin:4px 0 6px}
+.modal__sub{font-size:.92rem;color:var(--ink-mute);line-height:1.6;margin-bottom:20px}
+.f-label{display:block;font-weight:500;color:var(--ink);font-size:.92rem;margin:16px 0 8px}
+.pkgs{display:grid;gap:8px}
+.pkg{position:relative;display:block;cursor:pointer}
+.pkg input{position:absolute;opacity:0;pointer-events:none}
+.pkg span{
+  display:flex;justify-content:space-between;gap:10px;align-items:center;
+  padding:12px 16px;border-radius:18px;
+  border:1.5px solid var(--sky-200);background:#fff;
+  font-size:.93rem;line-height:1.4;color:var(--ink);
+  transition:border-color .2s,background .2s;
+}
+.pkg span i{font-style:normal;font-family:var(--serif);font-weight:700;color:var(--sea-600);white-space:nowrap}
+.pkg input:checked + span{border-color:var(--sea-500);background:var(--sky-100);box-shadow:0 0 0 3px rgba(74,159,208,.15)}
+.pkg input:focus-visible + span{outline:2px solid var(--sea-500);outline-offset:2px}
+.f-input,.f-text{
+  width:100%;font:inherit;font-size:1rem;color:var(--ink);
+  padding:13px 18px;border-radius:16px;
+  border:1.5px solid var(--sky-200);background:#fff;
+  transition:border-color .2s, box-shadow .2s;
+}
+.f-text{min-height:80px;resize:vertical;border-radius:18px}
+.f-input:focus,.f-text:focus{outline:none;border-color:var(--sea-500);box-shadow:0 0 0 4px rgba(74,159,208,.15)}
+.is-error{border-color:#e07a6b !important;background:#fff6f4 !important}
+.f-err{display:none;color:#c55b4b;font-size:.85rem;margin-top:12px}
+.f-err.show{display:block}
+.modal .btn{width:100%;justify-content:center;margin-top:22px}
+.modal__fine{font-size:.82rem;color:var(--ink-mute);text-align:center;margin-top:12px;line-height:1.5}
+.modal [hidden]{display:none !important}
+.steps{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.steps__dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:600;background:var(--sky-100);color:var(--ink-mute)}
+.steps__dot.is-on{background:var(--sea-500);color:#fff;box-shadow:0 0 0 4px rgba(74,159,208,.18)}
+.steps__line{width:40px;height:2px;border-radius:2px;background:var(--sky-200)}
+.btn:disabled{opacity:.7;cursor:wait}
+.pay__edit{background:none;border:none;color:var(--sea-600);font:inherit;font-size:.88rem;cursor:pointer;padding:0;margin-bottom:8px;text-decoration:underline dotted}
+.pay__sum{background:var(--sky-50);border-radius:18px;padding:12px 16px;margin:14px 0;font-size:.9rem}
+.pay__sum div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed var(--sky-200)}
+.pay__sum div:last-child{border:none}
+.pay__sum span{color:var(--ink-mute)}
+.pay__sum b{color:var(--ink);font-weight:600;text-align:right;word-break:break-word}
+.pay__total{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:18px;background:linear-gradient(135deg,#fffdf5,#fff6dc);border:1.5px solid var(--gold-soft);color:var(--ink);font-weight:500}
+.pay__total b{font-family:var(--serif);font-size:1.5rem;color:var(--sea-600)}
+.pay__hint{font-size:.88rem;color:var(--ink-mute);line-height:1.55;margin:16px 0 10px;text-align:center}
+.pay__qr{width:min(100%,280px);margin:0 auto 16px;border-radius:18px;overflow:hidden;border:1.5px solid var(--sky-200);background:#fff;aspect-ratio:1/1.12}
+.pay__qr img{width:100%;height:100%;object-fit:contain}
+.pay__bank{width:100%;border-collapse:collapse;font-size:.9rem;margin-bottom:14px}
+.pay__bank td{padding:8px 4px;border-bottom:1px solid var(--sky-100);vertical-align:middle}
+.pay__bank td:first-child{color:var(--ink-mute);width:38%}
+.pay__bank td:last-child{color:var(--ink);font-weight:600}
+.pay__ref{color:#b5851a;font-family:var(--serif);font-size:1.05rem;letter-spacing:.03em}
+.copy{margin-left:6px;font:inherit;font-size:.75rem;font-weight:500;color:var(--sea-600);background:var(--sky-100);border:none;border-radius:999px;padding:3px 10px;cursor:pointer}
+.pay__status{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px;border-radius:16px;background:var(--sky-50);color:var(--sea-600);font-size:.92rem;font-weight:500}
+.pay__status--ok{background:#ecf9f0;color:#1f8a4c}
+.spinner{width:16px;height:16px;border-radius:50%;border:2.5px solid var(--sky-200);border-top-color:var(--sea-500);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pay__note{font-size:.84rem;color:var(--ink-mute);line-height:1.6;margin-top:14px}
+
+/* ── Câu than mệt mỏi ── */
+.tired{
+  position:relative;
+  margin:1.6em 0 1.4em;
+  padding:34px 30px 30px 30px;
+  border-radius:30px 30px 30px 8px;
+  background:linear-gradient(160deg,#eef1f4,#e3e8ee);
+  box-shadow:inset 0 2px 12px rgba(29,58,85,.06);
+}
+.tired__sigh{
+  display:block;font-family:var(--hand);font-size:1.45rem;color:#8a98a8;margin-bottom:6px;
+}
+.tired__text{
+  font-family:var(--serif);font-style:italic;font-weight:500;
+  font-size:clamp(1.35rem,3.3vw,1.8rem);line-height:1.5;
+  color:#56677a;
+  animation:heavy 5s ease-in-out infinite;
+}
+.tired__text b{font-weight:600;color:#3e4f61}
+.tired::before{
+  content:"“";position:absolute;top:-28px;left:18px;
+  font-family:var(--serif);font-size:6rem;line-height:1;color:#c7d0da;
+}
+.tired__drops{position:absolute;top:16px;right:24px;opacity:.55}
+.tired__drops i{display:inline-block;width:3px;height:14px;margin-left:7px;border-radius:2px;background:#9fb0c2;animation:drop 2.6s ease-in infinite}
+.tired__drops i:nth-child(2){animation-delay:.9s;height:10px}
+.tired__drops i:nth-child(3){animation-delay:1.7s}
+.tired__who{display:block;text-align:right;margin-top:10px;font-size:.9rem;color:#8a98a8}
+
+/* ── Câu buồn, tâm trạng ── */
+.sad{
+  position:relative;text-align:center;
+  margin:2.2em 0 2em !important;padding:30px 10px;
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.3rem,3.2vw,1.65rem);line-height:1.75;
+  color:#6c7b8b;letter-spacing:.01em;
+}
+.sad::before,.sad::after{
+  content:"";display:block;width:60px;height:1px;margin:0 auto;
+  background:linear-gradient(90deg,transparent,#a9b6c4,transparent);
+}
+.sad::before{margin-bottom:22px}
+.sad::after{margin-top:22px}
+.sad .fade{color:#9aa7b5}
+
+/* ── Giá cũ nổi bật ── */
+.was{
+  text-align:center;margin:10px 0 26px !important;
+  font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.5rem);line-height:1.6;color:var(--ink);
+}
+.was__num{
+  display:inline-block;isolation:isolate;margin:0 .15em;
+  font-weight:700;font-size:1.6em;color:var(--sea-600);
+  position:relative;
+}
+.was__num::after{
+  content:"";position:absolute;left:-4%;right:-4%;bottom:.05em;height:.28em;z-index:-1;
+  background:rgba(246,220,142,.8);border-radius:4px;
+}
+.sale{
+  position:relative;display:inline-block;isolation:isolate;
+  font-family:var(--serif);font-weight:700;font-style:normal;
+  color:var(--sea-600);letter-spacing:.03em;font-size:1.05em;
+}
+.sale::after{
+  content:"";position:absolute;left:-4%;right:-4%;bottom:.12em;height:.28em;z-index:-1;
+  background:rgba(246,220,142,.8);border-radius:4px;
+}
+
+/* ── Tiêu đề đoạn (về Sora) ── */
+.sec-title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(1.4rem,3.4vw,1.85rem);line-height:1.4;color:var(--ink);
+  margin:0 0 .7em !important;
+}
+
+/* ── Ảnh nhỏ trong khung dòng sông ── */
+.river__pic{background:#fff;padding:7px;border-radius:18px}
+.river__pic .mini{
+  margin-top:12px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;position:relative;
+  background:repeating-linear-gradient(135deg,rgba(125,189,224,.1) 0 10px,transparent 10px 20px),#eaf4fb;
+}
+.river__pic .mini img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.river__pic .mini .snap__ph{inset:6px;font-size:.72rem;padding:4px;gap:2px;word-break:break-all}
+.river__pic .mini .snap__ph b{font-size:1.1rem}
+
+/* ── Hai ảnh song song ── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:46px 0 50px}
+.pair .snap{margin:0;width:100%}
+.pair .snap__img{aspect-ratio:4/5}
+.pair .snap__ph{word-break:break-all}
+
+/* ── Video YouTube ── */
+.video{
+  position:relative;aspect-ratio:16/9;margin:26px 0 34px;
+  border-radius:24px;overflow:hidden;
+  background:linear-gradient(150deg,var(--sky-100),var(--sky-200));
+  box-shadow:0 20px 50px -26px rgba(47,128,181,.55);
+}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video__ph{
+  position:absolute;inset:14px;border:2px dashed rgba(47,128,181,.3);border-radius:16px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  text-align:center;color:var(--sea-600);font-size:.85rem;padding:16px;
+}
+.video__ph svg{width:62px;height:62px;flex:none}
+.video__ph b{font-family:var(--hand);font-size:1.4rem;font-weight:600}
+
+/* ── Section 10: chia sẻ học viên ── */
+.testi{
+  position:relative;z-index:1;
+  max-width:760px;margin:60px auto 0;
+  background:var(--paper);
+  border-radius:38px;
+  padding:56px clamp(22px,6vw,70px) 50px;
+  box-shadow:0 30px 80px -30px rgba(47,128,181,.35);
+  text-align:center;
+}
+.testi__kicker{font-family:var(--hand);font-size:1.6rem;color:var(--sea-600);line-height:1.2}
+.testi__title{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.6vw,2rem);color:var(--ink);line-height:1.35;margin:6px 0 4px}
+.testi__who{margin-top:6px}
+.testi__name{font-family:var(--serif);font-weight:600;font-size:1.2rem;color:var(--ink)}
+.testi__role{font-size:.95rem;color:var(--ink-mute)}
+
+/* ── Tag "trọn gói" ── */
+.price--combo{border:2.5px solid var(--sea-600);box-shadow:0 0 0 5px rgba(74,159,208,.14)}
+.price__badge--blue{background:var(--sea-600);box-shadow:0 6px 14px -6px rgba(47,128,181,.8)}
+
+@keyframes heavy{0%,100%{opacity:1}50%{opacity:.72}}
+@keyframes drop{0%{transform:translateY(-6px);opacity:0}30%{opacity:1}100%{transform:translateY(16px);opacity:0}}
+
+/* ════════════ HIỆU ỨNG ════════════ */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+.snap.reveal.in.snap--l{transform:rotate(-2.2deg)}
+.snap.reveal.in.snap--r{transform:rotate(1.8deg)}
+.snap.reveal.in:hover{transform:rotate(0) scale(1.015)}
+
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@keyframes sweep{0%,60%{left:-60%}100%{left:130%}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero__greeting,.hero__pre,.hero__title,.hero__scroll{opacity:1}
+}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:0;padding:56px 18px 96px}
+  .hero__scroll{margin-top:22px}
+  .hero__pre{margin-bottom:16px}
+  .br-m{display:inline}
+  .letter{margin-top:-56px}
+  .letter{padding:78px 22px 60px;border-radius:28px}
+  .river{margin:34px -6px;padding:36px 18px 34px}
+  .river__cmp{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
+  .river__pic{margin-bottom:8px}
+  .pair{gap:12px}
+  .pair .snap{padding:8px 8px 10px}
+  .pair figcaption{font-size:1.05rem}
+  .tired{padding:30px 20px 24px}
+  .testi{padding:46px 20px 40px;border-radius:28px}
+  .sched{padding:22px 16px 18px;border-radius:24px}
+  .sched__title{font-size:1.15rem}
+  .sched__row{flex-direction:column;align-items:flex-start;gap:6px}
+  .sched__date{text-align:left;display:flex;align-items:baseline;gap:8px}
+  .sched__date b{display:inline}
+  .sched .btn{padding:14px 18px 15px;font-size:.98rem;white-space:nowrap}
+  .ways{grid-template-columns:1fr}
+  .two__item{padding:18px 18px;gap:14px}
+  .two__num{width:48px;height:48px;font-size:1.4rem}
+  .course-card{padding:28px 20px 22px}
+  .lessons li{padding:16px 16px 16px 50px}
+  .lessons li::before{left:15px}
+  .price{padding:20px 20px}
+  .btn{padding:16px 30px 17px;font-size:1.05rem}
+  .modal__box{padding:34px 20px 24px;border-radius:28px}
+  .sign__name{font-size:2.8rem}
+}
 </style>
 </head>
 <body>
 
-
-<!-- ══════════════════════════════════════════
-     S1 — HERO
-══════════════════════════════════════════ -->
-<section class="hero" style="background:#121936; min-height:auto;">
-  <div class="hero__wrap" style="padding:20px 16px 12px; justify-content:center;">
-    <div class="hero__card" style="padding-top:36px; padding-bottom:12px; min-height:auto; display:flex; flex-direction:column; justify-content:center; background:none; border:none; backdrop-filter:none; -webkit-backdrop-filter:none; max-width:760px;">
-
-      <div class="hero__badge-pill" style="align-self:center;">
-        <span class="hero__badge-dot"></span>
-        <span class="hero__badge-text" style="font-size:0.82em; display:block; text-align:center;">WORKSHOP FLOW LEADER 2.0</span>
-      </div>
-
-      <h1 class="hero__headline hero__headline--wide" style="font-size:clamp(2.5rem,6vw,4.4rem); line-height:1.15; margin-bottom:22px;">
-        Cách Trở Thành <span class="gold-text">Team Lead</span>
-        <span class="gold-text">Truyền Cảm Hứng</span>,
-        Đội Nhóm Đồng Lòng, <span style="text-decoration:underline; text-decoration-color:#E2C27A; text-underline-offset:4px;">Cấp Trên Tin Tưởng</span>
-      </h1>
-
-      <p class="hero__sub hero__sub--wide" style="font-size:clamp(1rem,2.4vw,1.15rem);">
-        Khám phá toàn bộ cơ chế Lãnh đạo từ Dòng chảy bên trong đã giúp mình từ gánh team 12 tiếng/ngày, đau dạ dày, mất ngủ trở thành
-        <em><span class="gold-text">Team Lead hiệu suất và thăng tiến</span></em> —
-        ngay cả khi bạn đang kẹt giữa sếp áp lực và team chưa còn chưa hiệu quả
-      </p>
-
-      <p style="color:rgba(255,255,255,.75); font-size:0.9rem; margin:0 0 8px; text-align:center;">
-        Workshop Online qua Zoom · 2 buổi tối 20h ngày <strong style="color:#E2C27A;">5-6/8</strong>
-      </p>
-      <p style="text-align:center; margin:0 0 24px;">
-        <span class="seats-badge">Còn 18 chỗ</span>
-      </p>
-
-      <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">ĐĂNG KÝ GIỮ CHỖ NGAY →</a>
-      <p class="cta-note">
-        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" style="vertical-align:middle; margin-right:5px; flex-shrink:0;"><path d="M8 1.5L2.5 4v4c0 3.2 2.4 6 5.5 7 3.1-1 5.5-3.8 5.5-7V4L8 1.5z" fill="rgba(226,194,122,.25)" stroke="#E2C27A" stroke-width="1.4" stroke-linejoin="round"/></svg><strong style="color:#E2C27A">Hoàn tiền 100% trong 24h nếu không giá trị</strong>
-      </p>
-
-    </div>
-  </div>
-</section>
-
-<div class="s1b-img">
-  <img src="assets/images/Section1b.jpg" alt="">
-</div>
-
-
-<!-- ══════════════════════════════════════════
-     S2 — PAIN + STORY (light)
-══════════════════════════════════════════ -->
-<section class="sec sec--light story-sec">
-  <div class="wrap">
-    <div class="col-text">
-
-      <!-- Block 1 -->
-      <div class="story-block">
-        <h2 class="h2-story">Nếu Bạn Từng Cảm Thấy…</h2>
-        <div class="divider-gold"></div>
-        <p>Đã lên làm lead, đã học thêm kỹ năng, đã cố gắng hết sức để hoàn thành KPI và giữ team ổn định…</p>
-        <p>Nhưng mỗi ngày đi làm vẫn cảm thấy như đang chạy mà không đến đâu?</p>
-        <p>Bạn luôn tự nhủ:</p>
-        <p><em>"Mình làm nhiều như vậy mà sao vẫn không được ghi nhận?"</em></p>
-        <p><em>"Mình hiền thì bị nhờn, nghiêm thì bị gồng"</em></p>
-        <p><em>"Về nhà rồi mà đầu vẫn không tắt được, cứ nghĩ mãi về công việc."</em></p>
-        <p>Biết mình đang cố gắng, biết team cũng đang vất vả… nhưng cứ mãi kẹt giữa sếp và nhân viên, không ai thực sự hiểu mình đang gánh gì?</p>
-        <p>Nếu vậy, không phải bạn thiếu nỗ lực. Không phải bạn thiếu kiến thức.</p>
-        <p>Mà là bạn chưa có một <strong>Hệ thống</strong> phù hợp với vị trí của mình.</p>
-      </div>
-
-      <!-- Block 2 -->
-      <div class="story-block">
-        <h2 class="h2-story">Mình Cũng Từng Như Vậy</h2>
-        <div class="divider-gold"></div>
-        <p>Sau khi làm trưởng nhóm hơn 2 năm, mình kiệt sức.</p>
-        <p>Từ bên ngoài nhìn vào, mọi thứ có vẻ ổn. Kết quả tốt, thăng tiến nhanh, quản lý team mấy chục người. Nhưng mình mất ngủ, đau dạ dày thường xuyên. Đi làm 10-12 tiếng mỗi ngày, về đêm vẫn mở máy tính ra làm tiếp đến khuya.</p>
-        <p>Mình từng tin rằng:</p>
-        <p><em>"Làm lead thì phải là người giỏi nhất, biết nhiều nhất."</em></p>
-        <p><em>"Muốn team làm được việc thì phải mình tay mình làm mẫu, kiểm tra từng bước."</em></p>
-        <p><em>"Cứ cố gắng đủ nhiều thì sếp sẽ nhìn thấy, nhân viên sẽ phục."</em></p>
-        <p>Những niềm tin đó như một chiếc lồng vô hình.</p>
-        <p>Mình cãi nhau với sếp vì những áp đặt vô lý. Mình tự dọn rác cho nhân viên vì không muốn chất lượng đi xuống. Mình gồng vai chuyên nghiệp đến mức không còn nhớ mình là ai nữa.</p>
-        <p>Cuộc sống cống hiến hết cho công việc, nhưng tại sao mình lại cảm thấy <strong>trống rỗng</strong>?</p>
-      </div>
-
-      <!-- Block 3 -->
-      <div class="story-block">
-        <img class="story-mobile-img" src="assets/images/Section 1 upscale.jpg" alt="">
-        <h2 class="h2-story">Cho Đến Khi Mình Nhận Ra</h2>
-        <div class="divider-gold"></div>
-        <p>Vấn đề không phải mình thiếu kỹ năng.</p>
-        <p>Vấn đề là mình đang vận hành từ trạng thái bị dắt: bởi áp lực, bởi nỗi sợ, bởi nhu cầu được ghi nhận. Mọi kỹ năng mình thêm vào chỉ làm mình chạy nhanh hơn trong cái vòng xoáy đó.</p>
-        <p>Cho đến khi mình dừng lại, lùi ra khỏi guồng quay và quay về bên trong — đó là khoảnh khắc mọi thứ dịch chuyển.</p>
-        <p>Nếu bên trong người Lead không vững, thì làm gì cũng méo mó.</p>
-        <p>Nếu đội ngũ thiếu kết nối, thì có thêm công cụ AI cũng không thể kết nối được.</p>
-        <p>Khi bạn có Nội lực và Đội ngũ hiệu quả, bạn đã xây cho mình một Điểm tựa vững chắc. Để có thể từ điểm tựa đó, sử dụng thêm đòn bẩy AI để tạo ra sức mạnh thực sự từ trong ra ngoài.</p>
-        <p>Mình gọi nó là <strong>FLOW LEADER™</strong>.</p>
-        <p>Cơ chế đó đã giúp mình liên tục thăng tiến từ trưởng nhóm lên trưởng phòng, giám đốc vận hành. Từ những công ty ổn định, đến những môi trường khắc nghiệt và áp lực. Từ những sếp ôn hoà, đến những sếp khó tính nhất. Cơ chế này vẫn thể hiện được tính hiệu quả và giúp mình làm quản lý cấp trung dễ dàng mà vẫn thăng tiến không ngờ, mà vẫn có cuộc sống cá nhân trọn vẹn. Trở thành người giá trị cao trong công việc.</p>
-        <p>Mình cũng giống bạn thôi. Bạn cũng có thể kết nối lại được một nguồn năng lượng mạnh mẽ — mà bạn cũng đang có sẵn bên trong rồi — để xây dựng một hệ thống hiệu quả cho công việc của mình.</p>
-      </div>
-
-      <div style="margin-top:48px;">
-        <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">ĐĂNG KÝ GIỮ CHỖ NGAY →</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S3 — CƠ CHẾ ĐỘC NHẤT (dark)
-══════════════════════════════════════════ -->
-<section class="sec sec--dark">
-  <div class="wrap">
-
-    <div style="text-align:center;">
-      <h2 class="h2-dark">Cơ Chế Độc Nhất Của FLOW LEADER™</h2>
-      <div class="divider-gold"></div>
-      <p class="body-dark" style="max-width:640px; margin:0 auto; text-align:center;">
-        Phần lớn trưởng nhóm, trưởng phòng kiệt sức không phải vì thiếu kỹ năng, mà vì đang lead theo cách làm cũ.
-      </p>
-    </div>
-
-    <div class="compare-grid">
-      <!-- Cách cũ -->
-      <div class="compare-card compare-card--old">
-        <p class="compare-card__label">Cách Lead Cũ</p>
-        <ul class="compare-list">
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Học thêm công cụ, bảng biểu, quy trình cứng nhắc — nhưng về nhà vẫn không tắt được đầu óc</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Chỉ tập trung vào kỹ thuật — bỏ qua con người, cảm xúc, và những thứ không đo được</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Tự làm mọi việc, không biết dùng AI vào đâu, hoặc chỉ hỏi đáp cơ bản</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Càng cố gắng, càng rút cạn năng lượng — kết quả vẫn phụ thuộc vào bạn từng bước</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Đánh đổi sức khỏe và cuộc sống cá nhân để đổi lấy hiệu quả công việc trước mắt</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="rgba(0,0,0,0.22)"/></svg><span>Chạy theo sếp, nhân viên, công việc mỗi ngày</span></li>
-        </ul>
-      </div>
-
-      <!-- FLOW LEADER™ -->
-      <div class="compare-card compare-card--new">
-        <p class="compare-card__label">Với FLOW LEADER™</p>
-        <ul class="compare-list">
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span>Có điểm tựa vững từ bên trong, không bị dắt bởi áp lực bên ngoài — về nhà là về nhà thực sự</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span>Thấu hiểu và tạo ra kết quả thông qua người khác — team vận hành vì họ muốn, không phải vì bị ép</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span>Dùng công nghệ như một đòn bẩy thực thi — làm ít hơn, đạt nhiều hơn</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span>Càng thực hành càng mở ra — năng lượng không bị rút cạn mà ngày càng dồi dào hơn</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span>Coi trọng sự trọn vẹn — hiệu quả công việc và đời sống tinh thần cùng lớn lên một lúc</span></li>
-          <li><svg class="bullet-dot" width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#E2C27A"/></svg><span style="color:#E2C27A; font-weight:500;">Trở thành phiên bản giá trị cao trong công việc</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Formula -->
-    <div class="formula-plain">
-      <div class="formula-plain__item">
-        <span class="formula-plain__term">Vững Nội Lực</span>
-      </div>
-      <span class="formula-plain__op">+</span>
-      <div class="formula-plain__item">
-        <span class="formula-plain__term">Mạnh Đội Ngũ</span>
-      </div>
-      <span class="formula-plain__op">+</span>
-      <div class="formula-plain__item">
-        <span class="formula-plain__term">Nhân Hiệu Suất</span>
-      </div>
-      <span class="formula-plain__op">=</span>
-      <span class="formula-plain__result">FLOW LEADER™</span>
-    </div>
-
-    <div style="margin-top:48px;">
-      <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">ĐĂNG KÝ GIỮ CHỖ NGAY →</a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S4 — CURRICULUM (light)
-══════════════════════════════════════════ -->
-<section class="sec sec--light" id="curriculum">
-  <div class="wrap">
-
-    <div style="text-align:center;">
-      <h2 class="h2-light">Trong 2 Buổi Workshop<br>Bạn Sẽ Được Trang Bị Những Gì?</h2>
-      <div class="divider-gold"></div>
-    </div>
-
-    <div class="sessions-v3">
-
-      <!-- Buổi 1 -->
-      <div class="session-v3">
-        <div class="session-v3__header">
-          <p class="session-v3__tag">Buổi 1</p>
-          <h3 class="session-v3__title">Chân Dung Team Lead Truyền Cảm Hứng</h3>
-        </div>
-        <div class="session-v3__img">
-          <img src="assets/images/Buổi 1.png" alt="Buổi 1 — Chân Dung Team Lead Truyền Cảm Hứng">
-        </div>
-        <div class="session-v3__body">
-          <p class="session-v3__intro"><em>"Một Team Lead truyền cảm hứng thực sự là người như thế nào?"</em></p>
-          <ul class="session-v3__list">
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Nhìn rõ chân dung một Team Lead truyền cảm hứng thực sự, họ vận hành bằng vai trò và chức năng gì, khác gì với một chuyên viên giỏi được cất nhắc lên vị trí lead</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Nhìn ra chính xác điều gì đang cản trở bạn, phần nào trong bức tranh đó bạn còn thiếu, dù đã ngồi ở vị trí Team Lead</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Hiểu hậu quả thật của những khoảng thiếu này: vì sao bạn vẫn ôm việc, vẫn kiệt sức, vẫn loay hoay dù đã cố gắng rất nhiều</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Tự chấm điểm bản thân đang mắc kẹt ở phần nào</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Hiểu vì sao những biểu hiện kiệt sức này không phải vì bạn chưa đủ giỏi, mà vì những niềm tin cũ đang âm thầm kìm bạn lại</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Nắm được cơ chế FLOW LEADER™: Vững Nội Lực, Mạnh Đội Ngũ, Nhân Hiệu Suất</span>
-            </li>
-          </ul>
-          <p class="session-v3__outro">Kết quả: Bạn nhìn rõ chân dung Team Lead truyền cảm hứng mình đang hướng tới, biết chính xác mình đang thiếu phần nào trong bức tranh đó, và vì sao điều đó đang cản trở bạn</p>
-        </div>
-      </div>
-
-      <!-- Buổi 2 -->
-      <div class="session-v3">
-        <div class="session-v3__header">
-          <p class="session-v3__tag">Buổi 2</p>
-          <h3 class="session-v3__title">Xem Trực Tiếp Sora Vận Hành Cỗ Máy Hiệu Suất</h3>
-        </div>
-        <div class="session-v3__img">
-          <img src="assets/images/Buổi 2.png" alt="Buổi 2 — Xem Trực Tiếp Sora Vận Hành Cỗ Máy Hiệu Suất">
-        </div>
-        <div class="session-v3__body">
-          <p class="session-v3__intro"><em>"Lộ trình 90 ngày áp dụng cơ chế để trở thành Team Lead đội ngũ đồng lòng, sếp tin tưởng"</em></p>
-          <ul class="session-v3__list">
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Đi sâu hơn vào cơ chế FLOW LEADER™, hiểu rõ cách ba tầng Nội lực, Đội ngũ, Hệ thống hiệu suất vận hành cùng nhau</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Xem trực tiếp Sora vận hành cỗ máy hiệu suất của mình, ứng dụng cơ chế này bằng công nghệ ngay trước mắt bạn</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Nhận bản đồ hành động 90 ngày: 30 ngày đầu thoát khỏi bẫy chuyên viên, 30 ngày tiếp xây nền đội ngũ, 30 ngày cuối tạo đòn bẩy bằng công nghệ</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Nhận miễn phí bộ hướng dẫn Skill Công Nghệ hiệu quả nhất Sora đang dùng</span>
-            </li>
-            <li>
-              <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-              <span>Biết cách áp dụng ngay vào công việc quản lý của mình, dù chưa từng giỏi công nghệ</span>
-            </li>
-          </ul>
-          <p class="session-v3__outro">Kết quả: Bạn có bản đồ 90 ngày và công cụ để bắt đầu xây Nội lực, Đội ngũ và Nhân hiệu suất ngay từ ngày mai</p>
-        </div>
-      </div>
-
-    </div>
-
-    <div style="margin-top:56px;">
-      <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">GIỮ CHỖ CỦA TÔI · 98.000đ →</a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S5 — TESTIMONIALS (dark)
-══════════════════════════════════════════ -->
-<section class="sec sec--dark">
-  <div class="wrap">
-
-    <div style="text-align:center;">
-      <h2 class="h2-dark">Những Chia Sẻ Từ Học Viên<br>Trong Các Workshop Trước</h2>
-      <div class="divider-gold"></div>
-      <p style="color:rgba(255,255,255,.75); font-style:italic; max-width:600px; margin:0 auto 44px; line-height:1.7;">
-        Đây không phải Sora nói về Sora nữa. Đây là những người từng đứng đúng chỗ bạn đang đứng, đã đi qua, và giờ nói lại bằng chính lời của họ.
-      </p>
-    </div>
-
-    <div class="testi-grid">
-      <img src="assets/images/Testi1.jpg" alt="Chia sẻ học viên 1">
-      <img src="assets/images/Testi2.jpg" alt="Chia sẻ học viên 2">
-    </div>
-
-    <div style="margin-top:48px;">
-      <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">ĐĂNG KÝ GIỮ CHỖ NGAY →</a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S6 — FOR WHOM (light)
-══════════════════════════════════════════ -->
-<section class="sec sec--light">
-  <div class="wrap">
-    <div class="col-text">
-      <h2 class="h2-light">Workshop Này Dành Cho Bạn Nếu…</h2>
-      <div class="divider-gold"></div>
-
-      <div class="forwhom-box" style="color:#000;">
-        <ul class="forwhom-list">
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn đang là <strong>team lead vừa được thăng lên vị trí quản lý</strong>, có team trong tay, nhưng chưa ai thật sự dạy bạn cách lead.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn đã là <strong>trưởng nhóm, trưởng phòng 1-5 năm+</strong>, chăm chỉ và có năng lực, nhưng cứ mãi cảm thấy kiệt sức, cô độc thay vì thăng hoa.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn đang là <strong>chuyên viên</strong>, muốn trở thành Team Lead trong 6 tháng tới.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn nỗ lực áp dụng đủ công cụ quản trị, nhưng khi về nhà <strong>vẫn không thể tắt máy</strong>, đầu óc liên tục bị ám ảnh bởi lo âu và deadlines.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn đang <strong>kẹt giữa sếp và nhân viên</strong> — vừa chống đỡ áp lực, chạy theo sếp trên, vừa phải thúc ép và ôm việc hộ nhân viên bên dưới.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn muốn thăng tiến sự nghiệp nhưng đang phải đánh đổi bằng <strong>sức khỏe suy giảm, mất ngủ, đau dạ dày</strong> và không có thời gian cho bản thân, cho gia đình.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn đang muốn <strong>cập nhật với các xu hướng hiệu suất hơn với AI</strong> nhưng mới chỉ dừng ở mức hỏi đáp cơ bản.</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bạn muốn <strong>trở thành người giá trị cao</strong> trong công việc.</span>
-          </li>
-        </ul>
-      </div>
-
-      <div style="margin-top:48px;">
-        <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">GIỮ CHỖ CỦA TÔI · 98.000đ →</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S7 — WHAT YOU GET (dark)
-══════════════════════════════════════════ -->
-<section class="sec sec--dark">
-  <div class="wrap">
-    <div class="col-text">
-
-      <h2 class="h2-dark">Bạn Nhận Về Những Gì</h2>
-      <div class="divider-gold"></div>
-
-      <div class="get-box">
-        <ul class="get-list">
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>2 buổi Workshop Online qua Zoom trực tiếp 90 phút cùng Sora</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Workbook <strong style="color:#E2C27A;">Tấm Bản Đồ 90 Ngày Flow Leader</strong></span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bộ quà tặng skill công nghệ hiệu quả Sora đang dùng cho công việc quản lý</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Bản ghi âm đầy đủ 2 buổi, gửi qua Zalo hoặc email để nghe lại bất cứ lúc nào</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Nhóm cộng đồng đồng hành sau workshop, dành riêng cho các Team Lead trên cùng hành trình</span>
-          </li>
-          <li>
-            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="1.5" y="1.5" width="19" height="19" rx="4.5" fill="#E2C27A"/><path d="M6 11.5L9.5 15L16 8" stroke="#121936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Q&amp;A hỏi đáp trực tiếp trong buổi với Sora</span>
-          </li>
-        </ul>
-        <div class="get-price-row">
-          <p class="old-price">Tổng giá trị thực: 1.299.000đ</p>
-          <p class="new-price" style="font-family:'Lora',serif; font-size:2.8rem;">98.000đ</p>
-          <p class="price-caption" style="color:#fff;">Tương đương 1-2 ly cafe.<br>Được một hệ thống cho cả sự nghiệp làm Team Lead của bạn.</p>
-        </div>
-      </div>
-
-      <div style="text-align:center;">
-        <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">GIỮ CHỖ CỦA TÔI · 98.000đ →</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S8 — GUARANTEE (dark)
-══════════════════════════════════════════ -->
-<section class="sec sec--light" style="background:#b8d4f0;">
-  <div class="wrap" style="text-align:center;">
-
-    <h2 class="h2-light">Cam Kết Hoàn Tiền 100%</h2>
-    <div class="divider-gold"></div>
-
-    <div class="guarantee-box" style="background:rgba(255,255,255,.55); border-color:rgba(2,77,194,.35);">
-      <p style="color:#1a1a2e;">Tham gia 2 Buổi Workshop với giá chỉ bằng 1-2 ly cafe. Tận mắt xem Sora chia sẻ những kinh nghiệm đúc rút từ 10 năm làm Team Lead thực hành trực tiếp từ đầu đến cuối.</p>
-      <p style="color:#1a1a2e;">Và nếu trong vòng 7 ngày sau workshop, bạn áp dụng ít nhất 1 tình huống theo cơ chế mới, bạn vẫn cảm thấy không có gì thay đổi trong cảm xúc, suy nghĩ bên trong bạn và từ sếp nhân viên, hoàn cảnh bên ngoài bạn và vẫn cảm thấy những gì nhận được không xứng đáng với mức đầu tư…</p>
-      <p style="color:#1a1a2e;">Mình sẽ vui vẻ hoàn lại tiền 100% cho bạn, và bạn vẫn được giữ toàn bộ tài liệu, video đã nhận được, coi như một lời cảm ơn vì đã dành thời gian trải nghiệm chương trình này.</p>
-      <p style="color:#1a1a2e;">Mình tự tin cam kết vì mình biết: Khi bạn tham gia buổi workshop đặc biệt này, giá trị bạn nhận lại sẽ còn nhiều hơn thế.</p>
-    </div>
-
-    <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">ĐĂNG KÝ GIỮ CHỖ NGAY →</a>
-
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S10 — FAQ (light)
-══════════════════════════════════════════ -->
-<section class="sec sec--light">
-  <div class="wrap">
-
-    <div style="text-align:center;">
-      <h2 class="h2-light">Câu Hỏi Thường Gặp</h2>
-      <div class="divider-gold"></div>
-    </div>
-
-    <div style="max-width:720px; margin:0 auto;">
-
-      <details class="faq-item">
-        <summary>Mình mới lên Team Lead chưa đầy 1 năm, liệu có phù hợp không?</summary>
-        <div class="faq-item__body">
-          Đây chính xác là đối tượng phù hợp với workshop. Càng ở giai đoạn đầu, việc xây đúng nền tảng càng dễ hơn nhiều so với để thói quen cũ ăn sâu.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Mình đã thử nhiều cách rồi mà chưa hiệu quả, workshop này có khác không?</summary>
-        <div class="faq-item__body">
-          Khác ở chỗ workshop không dạy thêm một kỹ năng rời rạc, mà chỉ ra chính xác điểm tựa nào bạn đang thiếu, trước khi bàn đến công cụ.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Mình rất bận, sợ không theo kịp 2 buổi tối liên tiếp thì sao?</summary>
-        <div class="faq-item__body">
-          Mỗi buổi có bản ghi âm gửi lại ngay sau đó. Nghe lại bất cứ lúc nào phù hợp với lịch của bạn.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Mình chưa từng giỏi công nghệ, có theo được không?</summary>
-        <div class="faq-item__body">
-          Được. Buổi 2 demo trực tiếp từng bước, bạn chỉ cần làm theo, không cần biết lập trình hay kỹ thuật gì cả.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Chỉ 2 buổi có đủ để thay đổi gì không?</summary>
-        <div class="faq-item__body">
-          2 buổi giúp bạn nhìn rõ tấm bản đồ và điểm tựa mình cần xây. Đây là bước khởi đầu, không phải phép màu tức thì.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>98.000đ thật luôn hay có phí ẩn?</summary>
-        <div class="faq-item__body">
-          98.000đ là toàn bộ chi phí cho 2 buổi. Không phí phát sinh.
-        </div>
-      </details>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════
-     S11 — TWO PATHS (dark)
-══════════════════════════════════════════ -->
-<section class="sec sec--dark">
-  <div class="wrap" style="text-align:center;">
-
-    <h2 class="h2-dark">Hai Con Đường Trước Mặt Bạn</h2>
-    <div class="divider-gold"></div>
-
-    <div class="paths-grid">
-      <div class="path-card path-card--bad">
-        <p class="path-card__label">Con đường cũ</p>
-        <p>Bạn có thể tiếp tục thêm 6 tháng nữa. Vẫn ôm việc vì không tin nhân viên làm được. Mắc kẹt trong vòng lặp kiệt sức, làm ngoài giờ. Vẫn thắng trò chơi sự nghiệp bên ngoài, mà bên trong rất kiệt sức.</p>
-      </div>
-      <div class="path-card path-card--good">
-        <p class="path-card__label">Con đường mới</p>
-        <p>Hoặc dành 2 buổi tối để tìm ra đúng nút thắt đang giữ bạn lại, và có bản đồ 90 ngày để xây một phiên bản mới Lãnh đạo từ Dòng chảy bên trong thật sự cho cả 3 tầng: Vững nội lực, Mạnh đội ngũ, Nhân hiệu suất.</p>
-      </div>
-    </div>
-
-    <a href="https://www.flowleader.vn/thanh-toan-vip?lp=ws" class="btn-cta">GIỮ CHỖ CỦA TÔI · 98.000đ →</a>
-
-    <p class="ps-note" style="margin-top:32px;">
-      <strong>P.S.</strong> Phiên bản mới của bạn — Team Lead vừa có thể dẫn dắt team thong dong, cân bằng được cuộc sống, vừa có hiệu suất mạnh mẽ, tiếp tục thăng tiến — đang nhìn vào quyết định này ngay lúc này. Với phiên bản đó, 98.000đ là gì? Một rào cản, hay điểm khởi đầu của mọi thứ?
+<!-- ════════════════════════════════════════════
+     SECTION 1 — HERO
+     ════════════════════════════════════════════ -->
+<header class="hero">
+  <div class="sparkles" id="sparkles"></div>
+
+  <div class="hero__inner">
+    <p class="hero__greeting">Gửi bạn — người Team Lead đang gồng mình mỗi ngày,</p>
+    <p class="hero__pre">
+      Làm Team Lead <span class="soft">không cần phải</span><br class="br-m">
+      vất vả, kiệt sức, stress
     </p>
-
+    <h1 class="hero__title">
+      Bạn hoàn toàn có thể làm Team Lead<br>
+      <span class="shimmer">dễ dàng, hiệu quả, và đầy sức sống</span>
+    </h1>
+    <a href="#thu" class="hero__scroll">
+      Mở thư đọc nhé
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v15M5 13l7 7 7-7"/></svg>
+    </a>
   </div>
-</section>
+
+  <div class="waves" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#cde7f6" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════
+     LÁ THƯ
+     ════════════════════════════════════════════ -->
+<main class="letter-wrap" id="thu">
+  <div class="blob" style="width:420px;height:420px;background:#b3daf0;top:300px;left:-180px"></div>
+  <div class="blob" style="width:360px;height:360px;background:#f6dc8e;top:1500px;right:-160px;opacity:.35"></div>
+  <div class="blob" style="width:460px;height:460px;background:#d3eaf7;top:3200px;left:-200px"></div>
+  <div class="blob" style="width:380px;height:380px;background:#f6dc8e;top:5600px;right:-180px;opacity:.3"></div>
+  <div class="blob" style="width:420px;height:420px;background:#b3daf0;top:7600px;left:-180px"></div>
+
+  <article class="letter">
+
+    <!-- ─── Mở đầu ─── -->
+    <p class="ask reveal">Bằng cách nào?</p>
+    <p class="reveal">Không phải mình sẽ đưa cho bạn một cách làm hoàn toàn mới.</p>
+    <p class="key reveal">Mà bạn <em>ĐÃ CÓ SẴN</em> khả năng đó bên trong <span class="gold">Nội Tâm</span> mình.</p>
+    <p class="reveal">Và Sora sẽ cùng bạn đồng hành <span class="mark">đánh thức khả năng đó</span>, vận dụng nó vào việc làm Team Lead.</p>
+
+    <figure class="snap snap--l reveal">
+      <div class="snap__img">
+        <img src="assets/images/course-01.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 01</b>course-01.jpg<br>Gợi ý: ảnh Sora mỉm cười, ánh sáng dịu, cảm giác bình an</div>
+      </div>
+      <figcaption>Mình viết lá thư này cho bạn…</figcaption>
+    </figure>
+
+    <!-- ─── Nỗi đau ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <p class="reveal" style="margin-bottom:.4em">Team Lead hay nghĩ:</p>
+    <div class="tired reveal">
+      <div class="tired__drops" aria-hidden="true"><i></i><i></i><i></i></div>
+      <span class="tired__sigh">haizz…</span>
+      <p class="tired__text" style="margin:0">Mình bận lắm… phải làm <b>trăm thứ việc</b>… không có thời gian cho bản thân và gia đình.</p>
+    </div>
+    <p class="reveal">Bao nhiêu việc phải ôm lấy tự làm, bao nhiêu việc phải gồng lên gánh vác, bao áp lực không ai chia sẻ. Những ngày tăng ca, nghỉ ốm vẫn phải kè kè cầm điện thoại lo lắng. Rồi phải nịnh sếp trên, chiều nhân viên dưới.</p>
 
 
-<!-- ══════════════════════════════════════════
-     S9 — ABOUT SORA (light) — cuối trang
-══════════════════════════════════════════ -->
-<section class="sec sec--light">
-  <div class="wrap">
+    <p class="key reveal">Khi nhìn vào bản chất, để làm một Team Lead hiệu suất, bạn chỉ cần làm <span class="gold">2 việc</span>:</p>
+    <div class="two reveal">
+      <div class="two__item"><div class="two__num">1</div><div class="two__text">Xây dựng hệ thống để nhân sự có thể chạy chủ động</div></div>
+      <div class="two__item"><div class="two__num">2</div><div class="two__text">Dẫn dắt con người trong hệ thống đó</div></div>
+    </div>
+    <p class="whisper whisper--center reveal">Đơn giản vậy thôi.</p>
+    <p class="reveal">Đừng nhầm lẫn mình là một chuyên viên “đóng vai Team Lead”, cũng đừng bị loạn lên bởi có “quá nhiều việc”. <span class="mark">Làm tốt 2 việc trên thôi, bạn sẽ thấy cuộc sống làm Team Lead cũng dễ.</span></p>
+    <p class="whisper reveal">Thật đấy.</p>
 
-    <div style="text-align:center; margin-bottom:40px;">
-      <h2 class="h2-light">Người Đồng Hành Với Bạn<br>Trong Workshop Này</h2>
-      <div class="divider-gold"></div>
+    <!-- ─── Dòng chảy nội tâm ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <p class="ask reveal">Đến đây, bạn hỏi: “Làm được 2 việc cũng khó đấy. Làm bằng cách nào?”</p>
+    <p class="reveal">Sora muốn chia sẻ với bạn một sự thật rằng,</p>
+    <p class="key reveal">Bạn đã có đầy đủ khả năng để làm điều đó.</p>
+    <p class="reveal">Những khả năng đó đã có sẵn bên trong bạn rồi. Không phải tìm đâu xa, hay nhồi nhét nhiều kiến thức. <span class="mark mark--blue">Bạn đã biết cách làm. Biết cách Lead Team dễ dàng.</span></p>
+    <p class="reveal">Chỉ là khả năng đó đang ngủ quên, đang tạm thời bị cất giấu bên trong Nội tâm của bạn — đang chờ bạn khám phá ra, và sử dụng.</p>
+
+
+    <p class="reveal">Hãy tưởng tượng dòng năng lượng bên trong bạn như một khúc sông nhỏ…</p>
+    <div class="river reveal">
+      <p class="river__lead">Sora gọi đó là</p>
+      <p class="river__name shimmer">Dòng chảy Nội tâm</p>
+      <div class="river__cmp">
+        <div><b>Khi bị tắc nghẽn</b>Nước chỉ có chút xíu. Nó nghĩ rằng mình chỉ có từng đó năng lượng, nên cảm thấy rất chật vật, vất vả.</div>
+        <figure class="river__pic"><div class="mini"><img src="assets/images/course-02.jpg" alt="Khi bị tắc nghẽn" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 02</b>course-02.jpg</div></div></figure>
+        <div><b>Khi được khai mở</b>Nước trôi chảy, nhận từ thượng nguồn tràn đầy. Nó nhận ra mình có sẵn nguồn năng lượng dồi dào, xoay chuyển công việc trở nên dễ dàng.</div>
+        <figure class="river__pic"><div class="mini"><img src="assets/images/course-03.jpg" alt="Khi được khai mở" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 03</b>course-03.jpg</div></div></figure>
+      </div>
+      <svg class="flow" viewBox="0 0 800 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 100 10 200 60 300 35 S 500 10 600 38 S 750 60 800 30 V70 H0Z" fill="#b3daf0" opacity=".6"/><path d="M0 52 C 120 30 220 68 340 48 S 560 30 680 52 S 760 62 800 48 V70 H0Z" fill="#9fd0ec" opacity=".5"/></svg>
+    </div>
+    <p class="key reveal">Chúng ta sẽ kết nối lại với Nội tâm của chính mình, để việc làm Team Lead <em>dễ dàng, sống động hơn bao giờ hết.</em></p>
+
+    <!-- ─── Hai khoá học ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <p class="reveal">Khi đồng hành cùng Sora trong chương trình này,</p>
+    <p class="key reveal">Bạn sẽ biết cách sử dụng Dòng năng lượng Nội tâm để làm 2 việc ấy.</p>
+
+    <div class="course-card reveal">
+      <span class="course-card__tag">Khoá học 1</span>
+      <h2 class="course-card__title">Xây dựng hệ thống để nhân sự có thể chạy chủ động</h2>
+      <p class="course-card__skill">Tư duy logic, tư duy hệ thống, giúp bạn xây dựng một Team chạy chủ động</p>
+      <p>Đây là nơi bạn xây dựng một <span class="mark">con tàu có hệ thống</span>, tổ chức, phối hợp với nhau nhịp nhàng để đi đến mục tiêu — quản lý được nhiều nhân viên mà vẫn hiệu quả.</p>
+      <div class="metaphor">
+        <div class="metaphor__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2 2 4 2 6 0s4-2 6 0 4 2 6 0"/><path d="M5 14l1.5-5h11L19 14"/><path d="M12 9V3l5 3-5 2"/></svg></div>
+        <div><b>Giống như một con tàu xịn</b>Thuyền trưởng và thuỷ thủ đoàn có tài giỏi đến mấy, cũng khó đi xa nếu chỉ có một chiếc thuyền con lộn xộn, thiếu hệ thống.</div>
+      </div>
     </div>
 
-    <div class="about-card">
-
-      <!-- Square photo -->
-      <div class="about-card__img">
-        <img src="assets/images/Profile.jpg" alt="Sora">
+    <figure class="snap snap--r reveal">
+      <div class="snap__img">
+        <img src="assets/images/course-04.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 04</b>course-04.jpg<br>Gợi ý: con thuyền buồm trên biển xanh nhạt, hoặc team đang làm việc nhịp nhàng</div>
       </div>
+      <figcaption>Một con tàu chạy nhịp nhàng</figcaption>
+    </figure>
 
-      <!-- Bio -->
-      <div class="about-card__text">
+    <div class="course-card course-card--2 reveal">
+      <span class="course-card__tag">Khoá học 2</span>
+      <h2 class="course-card__title">Dẫn dắt con người trong hệ thống đó bằng Nội tâm của bạn</h2>
+      <p class="course-card__skill">Khả năng thấu cảm, kỹ năng giao tiếp tự tin, thuyết phục để dẫn dắt con người hoạt động hiệu quả trong hệ thống</p>
+      <p>Dù hệ thống có chặt chẽ đến mấy, bạn vẫn đang làm việc với <span class="mark">“con người” sống động</span> — với nhiều tâm tư tình cảm, sự thay đổi tâm lý — và một môi trường bên ngoài luôn nhiều biến động, không phải lúc nào cũng như kế hoạch. Bởi vậy, cần một người thủ lĩnh tinh thần.</p>
+      <div class="metaphor">
+        <div class="metaphor__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v5.5M12 14.5V20M4 12h5.5M14.5 12H20"/></svg></div>
+        <div><b>Giống như một người thuyền trưởng dẫn dắt</b>Thuyền có xịn mấy, nhưng nếu không có thuyền trưởng, khi đối mặt sóng to thử thách, thuỷ thủ đoàn sẽ lao đao.</div>
+      </div>
+    </div>
 
-        <p class="about-greeting">Xin chào, mình là Sora.</p>
+    <figure class="snap snap--l snap--wide reveal">
+      <div class="snap__img">
+        <img src="assets/images/course-05.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 05</b>course-05.jpg<br>Gợi ý: người thuyền trưởng vững vàng trước sóng / Sora đang dẫn dắt team</div>
+      </div>
+      <figcaption>Người thuyền trưởng vững vàng trước sóng</figcaption>
+    </figure>
 
-        <p>Có thể bạn biết đến mình là người làm quản lý cấp trung rất tâm huyết về lãnh đạo và nội tâm.</p>
+    <p class="key key--center reveal">Ứng dụng Năng lượng Nội Tâm vào 2 việc này, bạn sẽ đầy đủ sự tự tin để dẫn dắt team <span class="gold">dễ dàng, hiệu quả, sống động.</span></p>
 
-        <p>Nhưng trên hết, mình chỉ là một người đã từng đứng tại chính nơi bạn đang đứng bây giờ.</p>
+    <!-- ─── Chi tiết ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
 
-        <p>Mình từng mắc kẹt trong đúng những câu hỏi mà có lẽ bạn đang tự hỏi lúc này:</p>
+    <p class="ask reveal">Chi tiết chúng ta sẽ cùng nhau học những gì?</p>
+    <div class="video reveal" data-video="course">
+      <div class="video__ph"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" fill="#fff" opacity=".8"/><path d="M26 21l18 11-18 11z" fill="#2f80b5"/></svg><b>Video YouTube</b>Dán link vào VIDEO_COURSE trong phần cấu hình cuối file</div>
+    </div>
 
-        <p><em>"Tại sao làm công việc mình yêu thích, mà thấy kiệt sức và khổ thế?"</em></p>
-        <p><em>"Liệu có đáng, hay chỉ lãng phí sức khỏe và đánh mất cuộc sống cá nhân?"</em></p>
-        <p><em>"Làm sao để vừa đạt hiệu quả công việc, vừa thăng tiến mà tâm trí vẫn được bình an, thảnh thơi?"</em></p>
+    <div class="detail-head reveal"><span class="detail-head__no">Khoá 1</span><h3>Xây dựng hệ thống chạy chủ động</h3></div>
+    <ul class="lessons">
+      <li class="reveal"><b>Cách để cả đội có cùng chí hướng</b>Cách xác định mục tiêu, xây dựng hệ thống quản lý mục tiêu, đàm phán mục tiêu.</li>
+      <li class="reveal"><b>Cách để tuyển chọn được đội ngũ tinh nhuệ</b>Cách Team Lead phỏng vấn chọn được đúng người — không mất thời gian đào tạo rồi lại nghỉ, không mất chi phí cơ hội của việc tuyển sai người. Thiết kế thử việc để onboard hiệu quả và xây dựng lộ trình phát triển để nhân sự gắn bó.</li>
+      <li class="reveal"><b>Cách để tất cả nhân sự chủ động</b>Cách xây dựng hệ thống đo lường, báo cáo hiệu quả mà không trở thành thủ tục hành chính ít giá trị — bạn không còn lo mất kiểm soát.</li>
+      <li class="reveal"><b>Cách để đội ngũ phối hợp với nhau nhịp nhàng</b>Cách xây dựng quy trình để không quên việc, team không rời rạc — quy trình thực sự được áp dụng để team hiệu quả hơn, chứ không chỉ làm xong vứt xó.</li>
+      <li class="reveal"><b>Cách giao việc hiệu quả và phát huy sức mạnh đội ngũ</b>Team Lead không còn gồng gánh áp lực công việc một mình, kiệt sức, không có thời gian cho chính mình và gia đình — mà công việc vẫn đạt kết quả.</li>
+    </ul>
+    <div class="fit reveal">
+      <p class="fit__title">Phù hợp cho bạn muốn…</p>
+      <ul>
+        <li>Rời khỏi vị trí phải thực thi quá nhiều, bước vào vai trò <strong>xây dựng hệ thống team</strong> — công việc thực sự của Team Lead</li>
+        <li><strong>Lấy lại thời gian</strong>, không phải tăng ca nữa, có thời gian cho bản thân, gia đình</li>
+        <li>Team có thể <strong>chủ động chạy</strong>, mà không cần bạn kè kè giám sát tiểu tiết</li>
+        <li>Team hiệu quả, phối hợp ăn ý, <strong>đạt KPI</strong> hơn</li>
+        <li>Quản lý được <strong>team đông hơn, dự án lớn hơn</strong></li>
+        <li>Có sự tự tin, tư duy rõ ràng rành mạch</li>
+      </ul>
+    </div>
 
-        <p>Mình đã từng chạy theo mọi công cụ quản trị phức tạp, ép mình vào đủ loại bảng biểu khô cứng và dùng áp lực để kiểm soát deadlines. Nhưng kết quả chỉ là mất ngủ, đau dạ dày, kiệt sức tinh thần trong khi đội ngũ thiếu hiệu quả và sếp còn chẳng coi trọng mình.</p>
 
-        <p>Cho đến khi mình ngừng hỏi <em>"Làm sao để quản lý nhiều hơn?"</em> và bắt đầu chuyển sang tự hỏi: <em>"Làm sao để xây nội lực tinh thần vững từ bên trong, rồi mới mở rộng ra bằng đội ngũ và công cụ AI?"</em></p>
+    <div class="detail-head reveal" style="margin-top:44px"><span class="detail-head__no">Khoá 2</span><h3>Dẫn dắt con người bằng Nội tâm</h3></div>
+    <ul class="lessons">
+      <li class="reveal"><b>Hiểu đúng ý sếp, không bị giao việc quá đà, phản biện mà không mất lòng</b>Cách sử dụng câu hỏi coaching với sếp, trở thành đối tác đáng tin cậy của sếp thay vì chỉ là người thực thi theo lệnh.</li>
+      <li class="reveal"><b>Để sếp ghi nhận đúng năng lực của mình và team</b>Cách báo cáo hiệu quả và kêu gọi được sự hỗ trợ của sếp để phát triển, thăng tiến.</li>
+      <li class="reveal"><b>Để nhân sự làm đúng ý mình, không phải sửa lại nhiều</b>Cách giao việc và phản hồi hiệu quả để nhân sự không mắc lại lỗi cũ, tiến bộ lên trong quá trình làm việc.</li>
+      <li class="reveal"><b>Để lời nói của bạn có giá trị, giải quyết mâu thuẫn giữa các phòng ban, đối tác</b>Cách để không bị chồng chéo, không phải nhận việc ngoài chuyên môn, phối hợp hiệu quả với đối tác.</li>
+      <li class="reveal"><b>Thu phục được lòng người, giải quyết các mâu thuẫn khó nói</b>Không phải tránh né, không còn overthinking, mất thời gian tua đi tua lại các cuộc nói chuyện — thu phục được lòng nhân sự, kể cả nhân sự cũ, nhân sự lớn tuổi hơn chưa phục.</li>
+    </ul>
+    <div class="fit reveal">
+      <p class="fit__title">Phù hợp cho bạn muốn…</p>
+      <ul>
+        <li><strong>Nhẹ đầu</strong>, đỡ overthinking, thôi tua đi tua lại các cuộc hội thoại trong đầu và thực sự giải quyết nó hiệu quả</li>
+        <li><strong>Nhẹ lòng</strong>, đỡ stress bởi áp lực công việc, đỡ bị hiểu lầm, được tôn trọng, thấu hiểu, ghi nhận</li>
+        <li><strong>Gắn kết nhân sự</strong>, hàn gắn mối quan hệ với sếp, với nhân viên, thu phục lòng người</li>
+        <li>Hoá giải các mâu thuẫn, để <strong>không mất thời gian vào drama</strong>, công việc thực sự hiệu quả</li>
+        <li><strong>Tự tin, vững vàng từ bên trong</strong> để giao tiếp và dẫn dắt hiệu quả</li>
+      </ul>
+    </div>
 
-        <p>Đó là khoảnh khắc mọi thứ dịch chuyển.</p>
+    <!-- ─── Khác biệt & cách đồng hành ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
 
-        <p>Hôm nay, hệ thống <strong>FLOW LEADER™</strong> đó giúp mình:</p>
+    <p class="whisper reveal">Hay thật,</p>
+    <p class="key reveal">Tất cả những điều trên đều có thể làm được chỉ bằng <span class="gold">Năng lượng Nội tâm</span> của bạn.</p>
+    <p class="reveal">Đó là điểm khác biệt trong cách tiếp cận của Sora. <span class="mark">Không phải là một khoá học đầy lý thuyết</span>, mà là những lời mời của Sora — để bạn kết nối lại với Nội tâm của mình, khai phá sức mạnh đó ra và áp dụng nó ngay vào những tình huống rất cụ thể trong công việc Team Lead của mình.</p>
 
-        <div class="about-results">
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Liên tục thăng tiến từ team lead nhóm 3 người, lên các cấp trưởng phòng và <strong>giám đốc vận hành</strong> công ty từ 20-50 người</span>
-          </div>
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Rút ngắn thời gian làm việc thực tế xuống chỉ còn <strong>4-6 tiếng/ngày</strong>, giải phóng hoàn toàn không gian cho sáng tạo, phát triển bản thân</span>
-          </div>
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Có thể nghỉ đi du lịch <strong>10 ngày, 3-4 lần/năm</strong> mà team vẫn vận hành, không cuộc gọi nào từ sếp trên</span>
-          </div>
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Nói không với OT và làm việc cuối tuần, để có <strong>thời gian trọn vẹn dành cho gia đình</strong>, cho sở thích và sức mạnh nội tâm của bản thân</span>
-          </div>
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Vẫn duy trì được phong cách làm việc đó từ ngành ổn định, cho đến ngành tăng trưởng nóng, áp lực cao. Từ sếp dễ chịu đến sếp khó tính nhất</span>
-          </div>
-          <div class="about-result">
-            <svg class="bullet-dot" width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#E2C27A"/></svg>
-            <span>Kết quả mình làm ra <strong>gấp nhiều lần</strong> so với hồi xưa lúc mình cày 12-14 tiếng/ngày</span>
-          </div>
+    <figure class="snap snap--r snap--small reveal">
+      <div class="snap__img">
+        <img src="assets/images/course-06.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 06</b>course-06.jpg<br>Gợi ý: buổi Zoom thực hành nhóm, màn hình nhiều gương mặt tươi cười</div>
+      </div>
+      <figcaption>Lớp mình trên Zoom</figcaption>
+    </figure>
+
+    <p class="ask reveal">Cách thức đồng hành cùng mình</p>
+    <div class="ways reveal">
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M10 9l4 2-4 2z"/><path d="M8 21h8"/></svg></div><b>Chương trình e-learning</b>Bộ video học trong 6 tuần, xem trước các buổi thực hành</div>
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M15 14.5c2.5 0 6 1.2 6 4.5"/></svg></div><b>6 buổi thực hành nhóm qua Zoom</b>Hỏi đáp trực tiếp cùng Sora trong 6 tuần (mỗi buổi 2–2,5 tiếng)</div>
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><b>Bài tập thực hành trong tuần</b>Áp dụng ngay vào team của bạn</div>
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><b>Chữa bài từng cá nhân</b>Sora xem và phản hồi bài của riêng bạn</div>
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div><b>Công cụ thực hành cùng AI</b>Tăng tần suất được thực hành mỗi ngày</div>
+      <div class="way"><div class="way__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f80b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><b>Nhóm Zalo Team Lead</b>Những người chung chí hướng cùng học tập, trao đổi</div>
+    </div>
+    <p class="note reveal"><strong>Lưu ý:</strong> Khoá 1 là 6 buổi, Khoá 2 là 6 buổi. Nếu bạn đăng ký cả 2 khoá thì tổng là 12 buổi nhé.</p>
+
+    <!-- ─── Câu chuyện giá ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <p class="was reveal">Khoá học này đã từng có giá <span class="was__num">12 triệu</span><br>với phương thức học 1-1.</p>
+    <p class="reveal">Mình đã nói chuyện với nhiều bạn Team Lead có nỗi đau như trên, đang vất vả và stress trong hành trình làm Team Lead của mình. Nhưng với mức giá 12 triệu của cách học 1 kèm 1, nhiều bạn vẫn chưa có cơ hội được tiếp cận với phương pháp dễ dàng và hiệu quả này.</p>
+    <p class="key reveal">Nếu một Team Lead dễ dàng, hiệu quả, sống động hơn, <span class="mark">lợi ích sẽ không chỉ cho mình bạn.</span></p>
+    <p class="reveal"><span class="mark mark--blue">Nhân viên của bạn</span> sẽ được phát triển trong một môi trường tích cực, cởi mở và sáng tạo hơn. <span class="mark mark--blue">Sếp của bạn</span> sẽ được thả lỏng bớt những căng thẳng, ra những quyết định sáng suốt hơn, điều hành công ty hiệu quả hơn.</p>
+
+
+    <p class="whisper reveal">Bởi vậy, mình quyết định <span class="sale">GIẢM GIÁ</span>.</p>
+    <p class="reveal">Tổ chức lớp học với phương thức dễ tiếp cận hơn — <span class="mark">học theo nhóm</span>. Để các bạn đều được tiếp cận phương pháp này, và có không gian thực hành cùng nhiều bạn Team Lead khác có cùng chí hướng.</p>
+
+    <p class="key key--center reveal" id="gia">Và đây là mức giá mình gửi tặng các bạn</p>
+    <div class="prices">
+      <button type="button" class="price reveal" data-open-reg data-pkg="k1">
+        <div><div class="price__name">Khoá học 1 — Xây dựng hệ thống chạy chủ động</div><div class="price__desc">6 buổi thực hành nhóm · e-learning · chữa bài</div></div>
+        <div class="price__val">3.690.000đ</div>
+      </button>
+      <button type="button" class="price reveal" data-open-reg data-pkg="k2">
+        <div><div class="price__name">Khoá học 2 — Dẫn dắt con người bằng Nội tâm</div><div class="price__desc">6 buổi thực hành nhóm · e-learning · chữa bài</div></div>
+        <div class="price__val">3.690.000đ</div>
+      </button>
+      <button type="button" class="price price--combo reveal" data-open-reg data-pkg="combo">
+        <span class="price__badge price__badge--blue">trọn gói</span>
+        <div><div class="price__name">Combo 2 Khoá học</div><div class="price__desc">Trọn 12 buổi — xây hệ thống &amp; dẫn dắt con người</div></div>
+        <div class="price__val">6.930.000đ</div>
+      </button>
+      <button type="button" class="price price--best reveal" data-open-reg data-pkg="combo-coaching">
+        <span class="price__badge">kèm riêng</span>
+        <div><div class="price__name">Combo 2 Khoá học + 3 buổi coaching 1-1</div><div class="price__desc">12 buổi nhóm + 3 buổi riêng cùng Sora</div></div>
+        <div class="price__val">10.000.000đ</div>
+      </button>
+    </div>
+
+    <p class="reveal">Mình hi vọng rằng với mức giá trên, bạn sẽ được tiếp cận với phương pháp dễ dàng và hiệu quả này. <span class="mark">Và với sự chăm chỉ, nhiệt huyết áp dụng vào công việc của bạn, mọi thứ sẽ xoay chuyển tốt đẹp.</span></p>
+
+    <div class="cta-wrap reveal">
+      <button type="button" class="btn" data-open-reg>
+        <svg class="spark" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+        Mình muốn đăng ký
+      </button>
+      <p style="margin-top:20px"><a href="#" class="link-soft js-fanpage" target="_blank" rel="noopener">Nếu bạn có câu hỏi, hãy chat với Sora qua Fanpage này nhé →</a></p>
+    </div>
+
+    <div class="sched reveal">
+      <p class="sched__title"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Lịch khai giảng gần nhất</p>
+      <div class="sched__row">
+        <div class="sched__course"><span>Khoá học 1</span>Xây dựng hệ thống chạy chủ động</div>
+        <div class="sched__date">Tối thứ 5<b>24/12/2026</b></div>
+      </div>
+      <div class="sched__row">
+        <div class="sched__course"><span>Khoá học 2</span>Dẫn dắt con người bằng Nội tâm</div>
+        <div class="sched__date">Tối thứ 7<b>26/12/2026</b></div>
+      </div>
+      <ul class="sched__notes">
+        <li>Khi bạn đăng ký <strong>Combo 2 khoá</strong>, bạn sẽ học lần lượt từng khoá và được tự chọn học khoá nào trước theo nhu cầu.</li>
+        <li>Khi bạn đăng ký <strong>Combo 2 khoá + 3 buổi coaching riêng 1-1</strong>, Sora sẽ gửi lịch với các khung giờ để bạn chủ động đăng ký theo thời gian của bạn.</li>
+        <li>Các buổi học đều có <strong>ghi hình</strong> để bạn có thể xem lại, ôn bài.</li>
+      </ul>
+      <div class="sched__cta"><button type="button" class="btn" data-open-reg>Giữ chỗ tham gia khoá học →</button></div>
+    </div>
+
+    <!-- ─── Về Sora ─── -->
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <h2 class="sec-title reveal">Mình thấy thích chương trình, nhưng muốn hiểu thêm về Sora là ai trước khi đăng ký?</h2>
+    <p class="reveal">Cảm ơn câu hỏi của bạn.</p>
+    <p class="key reveal">Nói đơn giản, Sora là một Team Lead từng trải qua những khó khăn giống bạn.</p>
+
+    <figure class="snap snap--r snap--small reveal">
+      <div class="snap__img snap--tall">
+        <img src="assets/images/course-07.jpg" alt="Sora" onerror="this.src='assets/images/Profile.jpg';this.onerror=function(){this.remove()}">
+        <div class="snap__ph"><b>Ảnh 07</b>course-07.jpg<br>Ảnh chân dung Sora</div>
+      </div>
+      <figcaption>Sora</figcaption>
+    </figure>
+
+    <p class="reveal">10 năm làm Team Lead đến nay, Sora cũng có <span class="mark">3 năm đầu rất chật vật</span>.</p>
+    <div class="timeline reveal">
+      <span>Team 3 người</span><span class="arrow">→</span>
+      <span>10 người</span><span class="arrow">→</span>
+      <span>20 người</span><span class="arrow">→</span>
+      <span>Vận hành công ty 50 người</span>
+    </div>
+    <p class="reveal">Sora chuyên đảm nhận các vị trí Operation Manager và rồi COO (Chief Operation Officer).</p>
+    <p class="reveal">3 năm đầu, mình stress kinh khủng, overthinking. Kẹp giữa — trên là sếp áp lực xuống, dưới là đội ngũ chưa hiệu quả — mình luôn tỏ ra là một Team Lead mạnh mẽ, ôm việc, gồng team. Đến nỗi đau dạ dày, da nổi đầy mụn, tụt cân, không có thời gian chăm sóc cho bản thân và gia đình.</p>
+    <p class="sad reveal">Đến mức một ngày…<br>mình không biết mình thực sự là ai,<br><span class="fade">và đang làm tất cả những điều này để làm gì nữa.</span></p>
+    <p class="reveal">Thế là Sora nghỉ việc, không có lương, đi tìm một lời giải cho câu hỏi:</p>
+    <p class="quote reveal">“Mình thích làm Team Lead, nhưng phải có cách nào khác chứ, không thể vất vả khổ sở như thế này mãi được?”</p>
+
+    <div class="pair">
+      <figure class="snap snap--l reveal">
+        <div class="snap__img">
+          <img src="assets/images/course-08.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 08</b>course-08.jpg</div>
         </div>
-
-        <p>Nhưng mình không kể những điều đó để chứng minh mình giỏi.</p>
-
-        <p>Mình kể vì mình muốn bạn biết: Mình đã đi qua đúng nỗi đau kiệt quệ bạn đang chịu đựng. Và con đường phía trước không phải là cố gắng "ôm nhiều việc hơn". Mà là làm chủ năng lượng tinh thần và sở hữu một cơ chế đúng để giải phóng chính mình cùng đội ngũ.</p>
-
-        <span class="about-sig-solo">Sora</span>
-
-      </div>
+        <figcaption>Sora — những ngày kiệt sức nhất</figcaption>
+      </figure>
+      <figure class="snap snap--r reveal">
+        <div class="snap__img">
+          <img src="assets/images/course-09.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh 09</b>course-09.jpg</div>
+        </div>
+        <figcaption>Sora — khi lãnh đạo bằng Nội tâm</figcaption>
+      </figure>
     </div>
 
-  </div>
-</section>
+    <p class="reveal">Là một người phụ nữ, mình mong muốn có một cuộc sống trọn vẹn, cân bằng. Chúng ta vẫn có sự nghiệp, thăng tiến, nhưng không để sự nghiệp thao túng toàn bộ cuộc sống của mình. <span class="mark">Làm lead mà nội tâm vẫn bình an, trọn vẹn, cuộc sống thấy có ý nghĩa</span> — với mình, đó mới là công việc lead mà mình muốn làm.</p>
+    <p class="reveal">Mình đã thử cố nhồi nhét nhiều kiến thức, nhưng sao cứ thấy thiếu thiếu điều gì.</p>
+    <p class="key reveal">Chỉ khi quay lại kết nối với Nội tâm, Sora mới nhận ra <span class="gold">mảnh ghép cuối cùng</span> còn thiếu đó.</p>
+    <p class="reveal">Không phải chúng ta không biết cách, mà chúng ta đang bị che mờ, che lấp đi nguồn năng lượng vô cùng mạnh mẽ vốn sẵn có.</p>
+    <p class="reveal">Và khi kết nối được, Sora đi làm trở lại, vận dụng nó vào công việc Team Lead. Không ngờ, <span class="mark">nó lại khiến mình làm ít hơn, nhẹ nhàng và dễ dàng hơn</span>. Không những vậy, công việc càng ngày càng thăng tiến. Các dự án lớn hơn, vị trí cao hơn đến, và mình có thể Lead được dễ dàng.</p>
+    <p class="reveal">Sora liên tục áp dụng trong 7 năm tiếp theo, càng ngày càng tinh chỉnh, thử nghiệm, và cuối cùng đúc kết ra phương pháp mà Sora sẽ chia sẻ với bạn trong 2 khoá học này. Hi vọng các bạn sẽ không phải tốn nhiều thời gian vất vả như Sora.</p>
+    <p class="key reveal">Bạn sẽ được dễ dàng hơn, mà vẫn hiệu quả trong vai trò Team Lead — để nhân viên, sếp và công việc bạn làm ra đều được <span class="gold">thăng hoa rực rỡ.</span></p>
 
+    <div class="sign reveal">
+      <p class="sign__hello">Hẹn gặp bạn trong khoá học,</p>
+      <span class="sign__name">Thân, Sora</span>
+    </div>
 
-<!-- ══════════════════════════════════════════
-     FOOTER
-══════════════════════════════════════════ -->
-<footer class="site-footer" id="register">
-  <div class="wrap">
-    <p>By Sora Flow © 2026 · All Rights Reserved</p>
-    <p style="margin-top:12px;"><a href="/policy" style="color:rgba(255,255,255,.5); font-size:13px; text-decoration:underline;">Chính sách &amp; Điều khoản</a></p>
+  </article>
+
+  <!-- ════════════ SECTION 10 — CHIA SẺ HỌC VIÊN ════════════ -->
+  <section class="testi reveal">
+    <p class="testi__kicker" style="margin-bottom:6px">Kèm theo thư là một lời chia sẻ ✦</p>
+    <div class="video" data-video="testimonial">
+      <div class="video__ph"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" fill="#fff" opacity=".8"/><path d="M26 21l18 11-18 11z" fill="#2f80b5"/></svg><b>Video YouTube</b>Dán link vào VIDEO_TESTIMONIAL trong phần cấu hình cuối file</div>
+    </div>
+    <div class="testi__who">
+      <div class="testi__role">Trải nghiệm tham gia khoá học của</div>
+      <div class="testi__name">Team Lead Lan Phương — Quản lý 12 nhân sự tại Hà Nội</div>
+    </div>
+  </section>
+</main>
+
+<!-- ════════════ CHÂN TRANG ════════════ -->
+<footer class="foot">
+  <div class="waves" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#e3f2fb" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#f5fbff" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
   </div>
+  <p class="foot__ps">P.S. Dòng chảy năng lượng của bạn vẫn đang chờ được khai mở ✦</p>
+  <button type="button" class="btn" data-open-reg>
+    <svg class="spark" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+    Đăng ký khoá học cùng Sora
+  </button>
+  <p class="foot__copy">© Flow Leader · Sora</p>
 </footer>
 
+<!-- ════════════ POPUP ĐĂNG KÝ (2 bước) ════════════ -->
+<div class="modal" id="regModal" role="dialog" aria-modal="true" aria-labelledby="regTitle">
+  <div class="modal__box">
+    <button type="button" class="modal__close" id="regClose" aria-label="Đóng">×</button>
 
-<!-- ══════════════════════════════════════════
-     REGISTRATION POPUP MODAL
-══════════════════════════════════════════ -->
-<div class="modal-overlay" id="regModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-box">
-
-    <!-- ── Header (sticky, non-scrolling) ── -->
-    <div class="modal-header">
-      <button class="modal-close" id="modalClose" aria-label="Đóng">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-          <path d="M2 2L14 14M14 2L2 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-      </button>
-      <h2 class="modal-title" id="modalTitle">Đăng Ký Giữ Chỗ Workshop</h2>
-      <p class="modal-subtitle">Điền thông tin giữ chỗ cho workshop Online Zoom 20h ngày 5-6/8</p>
+    <div class="steps" aria-hidden="true">
+      <span class="steps__dot is-on" id="dot1">1</span><span class="steps__line"></span><span class="steps__dot" id="dot2">2</span>
     </div>
 
-    <!-- ── Scrollable body ── -->
-    <div class="modal-body" id="modalBody">
+    <!-- ── BƯỚC 1: THÔNG TIN ── -->
+    <form id="regForm" novalidate>
+      <p class="modal__hi">Bước 1 · Điền thông tin</p>
+      <h2 class="modal__title" id="regTitle">Đăng ký khoá học cùng Sora</h2>
+      <p class="modal__sub">Điền thông tin bên dưới, bước tiếp theo bạn sẽ thanh toán bằng mã QR để giữ chỗ nhé.</p>
 
-      <!-- Form -->
-      <form id="regForm" novalidate>
+      <label class="f-label" for="f_name">Họ và tên</label>
+      <input class="f-input" id="f_name" type="text" autocomplete="name" placeholder="Tên của bạn">
 
-        <!-- Hidden: source URL (UTM tracking) -->
-        <input type="hidden" name="source_url" id="field_source_url">
-        <!-- Hidden: WS Package — phân loại khách hàng Kit -->
-        <input type="hidden" name="ws_package" id="field_ws_package" value="Free">
+      <label class="f-label" for="f_phone">Số điện thoại (Zalo)</label>
+      <input class="f-input" id="f_phone" type="tel" autocomplete="tel" placeholder="09xx xxx xxx">
 
-        <!-- Q1: Họ và tên -->
-        <div class="form-group">
-          <label class="form-label" for="field_name">
-            Họ và tên của bạn <span class="req">*</span>
-          </label>
-          <input class="form-input" type="text" id="field_name" name="name"
-            placeholder="Nhập họ và tên của bạn" autocomplete="name">
-        </div>
+      <label class="f-label" for="f_email">Email</label>
+      <input class="f-input" id="f_email" type="email" autocomplete="email" placeholder="email@cuaban.com">
 
-        <!-- Q2: Số điện thoại -->
-        <div class="form-group">
-          <label class="form-label" for="field_phone">
-            Số điện thoại <span class="req">*</span>
-          </label>
-          <input class="form-input" type="tel" id="field_phone" name="phone"
-            placeholder="Nhập số điện thoại" autocomplete="tel">
-        </div>
-
-        <!-- Q3: Email -->
-        <div class="form-group">
-          <label class="form-label" for="field_email">
-            Email bạn thường dùng <span class="req">*</span>
-          </label>
-          <input class="form-input" type="email" id="field_email" name="email"
-            placeholder="example@email.com" autocomplete="email">
-        </div>
-
-        <!-- Q4: Độ tuổi (radio, single) -->
-        <div class="form-group" id="group_age">
-          <p class="form-label">Bạn đang ở độ tuổi nào? <span class="req">*</span></p>
-          <div class="form-options">
-            <label class="form-option">
-              <input type="radio" name="age" value="Dưới 24">
-              <span class="option-label">Dưới 24</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="24-26">
-              <span class="option-label">24-26</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="27-30">
-              <span class="option-label">27-30</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="31-35">
-              <span class="option-label">31-35</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="36-40">
-              <span class="option-label">36-40</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="41-45">
-              <span class="option-label">41-45</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="age" value="Trên 45">
-              <span class="option-label">Trên 45</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Q5: Tình trạng hiện tại (radio, single) -->
-        <div class="form-group" id="group_status">
-          <p class="form-label">Vai trò hiện tại của bạn? <span class="req">*</span></p>
-          <div class="form-options">
-            <label class="form-option">
-              <input type="radio" name="status" value="Chuyên viên">
-              <span class="option-label">Chuyên viên</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="status" value="Chuyên viên muốn lên leader trong 3-6 tháng tới">
-              <span class="option-label">Chuyên viên muốn lên leader trong 3-6 tháng tới</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="status" value="Mới lên lead dưới 1 năm">
-              <span class="option-label">Mới lên lead dưới 1 năm</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="status" value="Đã làm lead từ 1-3 năm">
-              <span class="option-label">Đã làm lead từ 1-3 năm</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="status" value="Đã làm lead 3-5 năm">
-              <span class="option-label">Đã làm lead 3-5 năm</span>
-            </label>
-            <label class="form-option">
-              <input type="radio" name="status" value="Đã làm lead trên 5 năm">
-              <span class="option-label">Đã làm lead trên 5 năm</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Q6: Kết quả muốn đạt (checkbox, multiple) -->
-        <div class="form-group" id="group_goals">
-          <p class="form-label">Kết quả lớn nhất bạn muốn đạt được trong 3-6 tháng tới? <span class="req">*</span></p>
-          <div class="form-options">
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Giao việc nhân viên tự làm, team nhịp nhàng">
-              <span class="option-label">Giao việc nhân viên tự làm, tự cam kết, team phối hợp nhịp nhàng hiệu quả và nhìn nhận bạn là người lãnh đạo truyền cảm hứng.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Lead X2 Hiệu Suất, tăng kết quả, đạt/ vượt KPI">
-              <span class="option-label">Lead X2 Hiệu Suất, tăng kết quả, đạt/ vượt KPI.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Không phải OT hay làm cuối tuần">
-              <span class="option-label">Không phải OT, làm cuối tuần nữa, tối ưu thời gian làm việc xuống 6 tiếng/ngày để có thời gian cho bản thân.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Sếp tin tưởng, đồng nghiệp tôn trọng">
-              <span class="option-label">Sếp tin tưởng, tôn trọng ý kiến và chủ động ghi nhận, không còn bị áp lực hay kiểm soát chặt, đồng nghiệp tôn trọng.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Về nhà tắt máy được, ngủ ngon, sống trọn vẹn">
-              <span class="option-label">Về nhà tắt máy được, ngủ ngon, không còn để công việc ám ảnh sau giờ làm. Sống động, chân thực và trọn vẹn, lead bằng con người thật của mình, không cần gồng hay dồn nén cảm xúc nữa.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" value="Sẵn sàng thăng tiến và nhận mức lương mới">
-              <span class="option-label">Có vị thế sẵn sàng thăng chức, nhận mức lương mới 125-200% không phải xin xỏ hay cố gắng chứng minh quá nhiều.</span>
-            </label>
-            <label class="form-option">
-              <input type="checkbox" name="goals" id="goals_khac" value="Khác">
-              <span class="option-label">Khác</span>
-            </label>
-            <div id="goals_khac_wrap" style="display:none; margin-top:8px; padding-left:32px;">
-              <input class="form-input" type="text" id="field_goals_khac"
-                placeholder="Nhập mục tiêu của bạn…" style="height:44px; font-size:14px;">
-            </div>
-          </div>
-        </div>
-
-        <!-- Q7: Câu hỏi cho Sora (optional) -->
-        <div class="form-group">
-          <label class="form-label" for="field_question">
-            Bạn có câu hỏi nào dành cho Sora chứ?
-          </label>
-          <textarea class="form-textarea" id="field_question" name="question"
-            placeholder="Nhập câu hỏi của bạn (không bắt buộc)"></textarea>
-        </div>
-
-        <!-- Submit -->
-        <div class="modal-submit-wrap">
-          <button type="submit" class="btn-cta" style="max-width:100%; margin:0;">
-            Đăng Ký Giữ Chỗ Ngay
-          </button>
-        </div>
-        <p style="text-align:center; font-size:13px; color:#666; margin-top:12px;"><strong>Đến <span style="text-decoration:underline;">trang cuối</span> để nhận link Zoom vào Workshop</strong></p>
-
-      </form>
-
-      <!-- Success state (hidden until form submitted) -->
-      <div class="modal-success" id="modalSuccess">
-        <div class="modal-success__icon">
-          <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
-            <circle cx="19" cy="19" r="19" fill="rgba(2,77,194,0.10)"/>
-            <path d="M11 19.5L16.5 25L27 14" stroke="#024dc2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <h3 class="modal-success__title">Đăng ký thành công!</h3>
-        <p class="modal-success__body">
-          Cảm ơn bạn đã đăng ký giữ chỗ.<br>
-          Mình sẽ liên hệ để xác nhận chỗ của bạn trước ngày <strong style="color:var(--primary)">5/8</strong>.
-        </p>
+      <span class="f-label">Bạn chọn khoá học nào?</span>
+      <div class="pkgs" id="pkgGroup">
+        <label class="pkg"><input type="radio" name="pkg" value="k1"><span>Khoá học 1 — Xây dựng hệ thống chạy chủ động <i>3.690.000đ</i></span></label>
+        <label class="pkg"><input type="radio" name="pkg" value="k2"><span>Khoá học 2 — Dẫn dắt con người bằng Nội tâm <i>3.690.000đ</i></span></label>
+        <label class="pkg"><input type="radio" name="pkg" value="combo"><span>Combo 2 Khoá học <i>6.930.000đ</i></span></label>
+        <label class="pkg"><input type="radio" name="pkg" value="combo-coaching"><span>Combo 2 Khoá + 3 buổi coaching 1-1 <i>10.000.000đ</i></span></label>
       </div>
 
-    </div><!-- /.modal-body -->
-  </div><!-- /.modal-box -->
-</div><!-- /.modal-overlay -->
+      <label class="f-label" for="f_note">Bạn muốn nhắn gì cho Sora không? <span style="color:var(--ink-mute);font-weight:400">(không bắt buộc)</span></label>
+      <textarea class="f-text" id="f_note" placeholder="Điều bạn đang trăn trở nhất trong vai trò Team Lead…"></textarea>
 
+      <p class="f-err" id="regErr">Bạn kiểm tra lại giúp mình các ô đang tô đỏ nhé.</p>
+
+      <button type="submit" class="btn" id="regSubmit">
+        <svg class="spark" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+        <span>Tiếp tục thanh toán →</span>
+      </button>
+      <p class="modal__fine">Thông tin của bạn chỉ dùng để Sora liên hệ về khoá học.</p>
+    </form>
+
+    <!-- ── BƯỚC 2: THANH TOÁN SEPAY ── -->
+    <div class="pay" id="regPay" hidden>
+      <button type="button" class="pay__edit" id="payEdit">✎ Sửa thông tin</button>
+      <p class="modal__hi">Bước 2 · Thanh toán</p>
+      <h2 class="modal__title">Quét mã QR để giữ chỗ</h2>
+
+      <div class="pay__sum">
+        <div><span>Khoá học</span><b id="sumPkg">—</b></div>
+        <div><span>Họ tên</span><b id="sumName">—</b></div>
+        <div><span>Số điện thoại</span><b id="sumPhone">—</b></div>
+        <div><span>Email</span><b id="sumEmail">—</b></div>
+      </div>
+
+      <div class="pay__total">Số tiền thanh toán<b id="payAmount">—</b></div>
+
+      <p class="pay__hint">Mở app ngân hàng và quét mã bên dưới — số tiền và nội dung chuyển khoản đã được điền sẵn.</p>
+      <div class="pay__qr"><img id="payQr" src="" alt="Mã QR thanh toán"></div>
+
+      <table class="pay__bank">
+        <tr><td>Ngân hàng</td><td id="bBank">—</td></tr>
+        <tr><td>Số tài khoản</td><td><span id="bAcc">—</span> <button type="button" class="copy" data-copy="bAcc">Sao chép</button></td></tr>
+        <tr><td>Chủ tài khoản</td><td id="bOwner">—</td></tr>
+        <tr><td>Số tiền</td><td id="bAmount">—</td></tr>
+        <tr><td>Nội dung CK</td><td><span id="bRef" class="pay__ref">—</span> <button type="button" class="copy" data-copy="bRef">Sao chép</button></td></tr>
+      </table>
+
+      <div class="pay__status" id="payWaiting"><span class="spinner"></span>Đang chờ xác nhận thanh toán…</div>
+      <div class="pay__status pay__status--ok" id="payOk" hidden>✓ Thanh toán thành công! Đang chuyển trang…</div>
+
+      <p class="pay__note"><strong>Quan trọng:</strong> sau khi chuyển khoản, bạn giữ nguyên trang này và đợi vài giây để hệ thống xác nhận nhé. Nếu sau 15 phút chưa thấy, hãy <a href="#" class="js-fanpage" target="_blank" rel="noopener">nhắn Sora qua Fanpage</a>.</p>
+    </div>
+  </div>
+</div>
 
 <script>
-(function () {
-  'use strict';
+/* ════════════════════════════════════════════
+   CẤU HÌNH — chỉ cần sửa ở đây
+   ════════════════════════════════════════════ */
+var GAS_URL      = 'https://script.google.com/macros/s/AKfycbx9NgZwSSvLv6wCnI8tdjz2cAIFuUrWIZziG6RyIoEo8G4cor2EnLbJrbpihFYlo8ucTA/exec';   // URL Web App của Apps Script (Code-COURSE.gs) — lưu đơn vào Google Sheet + nhận webhook Sepay
+var BANK         = { code: 'BIDV', account: '96247FLOWLEADER', owner: 'DUONG HA THUC ANH' };   // giống trang thanh-toan / thanh-toan-giao-viec
+var THANKYOU_URL = 'cam-on-course';   // Trang cảm ơn sau khi thanh toán xong
+var FANPAGE_URL  = 'https://www.facebook.com/profile.php?id=61575346547617';
+var PACKAGES = {   // phải khớp với PACKAGES trong Code-COURSE.gs
+  'k1':             { name: 'Khoá 1 — Xây dựng hệ thống chạy chủ động',        amount: 3690000 },
+  'k2':             { name: 'Khoá 2 — Dẫn dắt con người bằng Nội tâm',          amount: 3690000 },
+  'combo':          { name: 'Combo 2 khoá học',                                 amount: 6930000 },
+  'combo-coaching': { name: 'Combo 2 khoá học + 3 buổi coaching 1-1',           amount: 10000000 }
+};
+var VIDEO_COURSE      = '';   // Link YouTube video giới thiệu khoá học (phần "Chi tiết chúng ta sẽ học gì")
+var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
 
-  var overlay   = document.getElementById('regModal');
-  var closeBtn  = document.getElementById('modalClose');
-  var form      = document.getElementById('regForm');
-  var modalBody = document.getElementById('modalBody');
-  var success   = document.getElementById('modalSuccess');
-  var srcField  = document.getElementById('field_source_url');
+(function(){
+  /* Link Fanpage */
+  document.querySelectorAll('.js-fanpage').forEach(function(a){
+    if (FANPAGE_URL) a.href = FANPAGE_URL; else a.removeAttribute('target');
+  });
 
-  /* ─── Open ─── */
-  function openModal() {
-    srcField.value = window.location.href;
-    overlay.classList.add('is-open');
+  /* Nhúng YouTube */
+  function ytId(u){
+    var m = String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    return m ? m[1] : (/^[\w-]{11}$/.test(u) ? u : '');
+  }
+  [['course', VIDEO_COURSE], ['testimonial', VIDEO_TESTIMONIAL]].forEach(function(v){
+    var id = ytId(v[1]), box = document.querySelector('[data-video="' + v[0] + '"]');
+    if (!id || !box) return;
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0" title="Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+  });
+
+  /* Lấp lánh ở hero */
+  var box = document.getElementById('sparkles');
+  for (var i = 0; i < 26; i++) {
+    var s = document.createElement('span');
+    s.className = 'spk';
+    var size = 6 + Math.random() * 14;
+    s.style.cssText = 'left:' + (Math.random()*100) + '%;top:' + (Math.random()*80) + '%;width:' + size + 'px;height:' + size + 'px;animation-delay:' + (Math.random()*4).toFixed(2) + 's;animation-duration:' + (2.5+Math.random()*3).toFixed(2) + 's';
+    box.appendChild(s);
+  }
+
+  /* Hiện dần khi cuộn */
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -8% 0px', threshold:.08 }) : null;
+  document.querySelectorAll('.reveal').forEach(function(el){ io ? io.observe(el) : el.classList.add('in'); });
+
+  /* ════════ Popup đăng ký 2 bước ════════ */
+  var modal   = document.getElementById('regModal');
+  var form    = document.getElementById('regForm');
+  var pay     = document.getElementById('regPay');
+  var err     = document.getElementById('regErr');
+  var submit  = document.getElementById('regSubmit');
+  var lastFocus = null, pollTimer = null, order = null;
+
+  function vnd(n){ return Number(n).toLocaleString('vi-VN') + 'đ'; }
+  function $(id){ return document.getElementById(id); }
+
+  function showStep(n){
+    form.hidden = n !== 1;
+    pay.hidden  = n !== 2;
+    $('dot2').classList.toggle('is-on', n === 2);
+    modal.querySelector('.modal__box').scrollTop = 0;
+  }
+
+  function openModal(pkg){
+    lastFocus = document.activeElement;
+    if (pkg && !order) {
+      var r = form.querySelector('input[name="pkg"][value="' + pkg + '"]');
+      if (r) r.checked = true;
+    }
+    modal.classList.add('is-open');
     document.body.style.overflow = 'hidden';
-    setTimeout(function () {
-      var first = form.querySelector('.form-input');
-      if (first) first.focus();
-    }, 300);
+    if (!order) setTimeout(function(){ $('f_name').focus({preventScroll:true}); }, 350);
+    if (window.fbq) fbq('track', 'InitiateCheckout');
   }
-
-  /* ─── Close ─── */
-  function closeModal() {
-    overlay.classList.remove('is-open');
+  function closeModal(){
+    modal.classList.remove('is-open');
     document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus({preventScroll:true});
   }
-
-
-  /* ─── Close triggers ─── */
-  closeBtn.addEventListener('click', closeModal);
-
-  overlay.addEventListener('click', function (e) {
-    if (e.target === overlay) closeModal();
+  document.querySelectorAll('[data-open-reg]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-pkg')); });
   });
+  $('regClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal && !order) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal(); });
 
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && overlay.classList.contains('is-open')) closeModal();
-  });
+  form.addEventListener('input', function(e){ e.target.classList.remove('is-error'); });
+  form.addEventListener('change', function(){ document.querySelectorAll('.pkg span').forEach(function(s){ s.classList.remove('is-error'); }); });
 
-  /* ─── Error helpers ─── */
-  function clearAllErrors() {
-    form.querySelectorAll('.is-error').forEach(function (el) {
-      el.classList.remove('is-error');
-    });
-  }
-
-  function setInputError(el) {
-    el.classList.add('is-error');
-  }
-
-  function setGroupError(name) {
-    form.querySelectorAll('input[name="' + name + '"]').forEach(function (inp) {
-      inp.classList.add('is-error');
-      inp.closest('.form-option').classList.add('is-error');
-    });
-  }
-
-  function clearGroupError(name) {
-    form.querySelectorAll('input[name="' + name + '"]').forEach(function (inp) {
-      inp.classList.remove('is-error');
-      inp.closest('.form-option').classList.remove('is-error');
-    });
-  }
-
-  /* ─── Live error clearing ─── */
-  form.addEventListener('input', function (e) {
-    var inp = e.target;
-    if (inp.classList.contains('form-input') && inp.value.trim()) {
-      inp.classList.remove('is-error');
-    }
-  });
-
-  form.addEventListener('change', function (e) {
-    var inp = e.target;
-    if (inp.type === 'radio') {
-      clearGroupError(inp.name);
-    } else if (inp.type === 'checkbox' && inp.name === 'goals') {
-      if (form.querySelectorAll('input[name="goals"]:checked').length > 0) {
-        clearGroupError('goals');
-      }
-      /* Toggle ô text "Khác" */
-      if (inp.id === 'goals_khac') {
-        var wrap = document.getElementById('goals_khac_wrap');
-        if (wrap) wrap.style.display = inp.checked ? 'block' : 'none';
-      }
-    }
-  });
-
-  /* ─── Validate ─── */
-  function validate() {
-    clearAllErrors();
-    var ok = true;
-
-    // Q1 — name
-    var nameEl = document.getElementById('field_name');
-    if (!nameEl.value.trim()) { setInputError(nameEl); ok = false; }
-
-    // Q2 — phone
-    var phoneEl = document.getElementById('field_phone');
-    if (!phoneEl.value.trim()) { setInputError(phoneEl); ok = false; }
-
-    // Q3 — email
-    var emailEl = document.getElementById('field_email');
-    var emailVal = emailEl.value.trim();
-    if (!emailVal) {
-      setInputError(emailEl); ok = false;
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
-      setInputError(emailEl); ok = false;
-    }
-
-    // Q4 — age (radio)
-    if (!form.querySelector('input[name="age"]:checked')) {
-      setGroupError('age'); ok = false;
-    }
-
-    // Q5 — status (radio)
-    if (!form.querySelector('input[name="status"]:checked')) {
-      setGroupError('status'); ok = false;
-    }
-
-    // Q6 — goals (checkboxes, at least one)
-    if (form.querySelectorAll('input[name="goals"]:checked').length === 0) {
-      setGroupError('goals'); ok = false;
-    }
-
-    return ok;
-  }
-
-  /* ─── Submit ─── */
-  form.addEventListener('submit', function (e) {
+  /* ── Bước 1 → lưu Sheet (Chưa thanh toán) → Bước 2 ── */
+  form.addEventListener('submit', function(e){
     e.preventDefault();
+    var ok = true;
+    var name  = $('f_name'), phone = $('f_phone'), email = $('f_email');
+    var pkg   = form.querySelector('input[name="pkg"]:checked');
+    [name, phone, email].forEach(function(el){ el.classList.remove('is-error'); });
 
-    if (!validate()) {
-      var firstErr = form.querySelector('.is-error');
-      if (firstErr) {
-        firstErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
+    if (!name.value.trim()){ ok = false; name.classList.add('is-error'); }
+    if (phone.value.replace(/\D/g,'').length < 9){ ok = false; phone.classList.add('is-error'); }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){ ok = false; email.classList.add('is-error'); }
+    if (!pkg){ ok = false; document.querySelectorAll('.pkg span').forEach(function(s){ s.classList.add('is-error'); }); }
+
+    err.textContent = 'Bạn kiểm tra lại giúp mình các ô đang tô đỏ nhé.';
+    err.classList.toggle('show', !ok);
+    if (!ok) return;
+
+    if (!GAS_URL) {
+      err.textContent = 'Hệ thống thanh toán đang được cập nhật, bạn nhắn Sora qua Fanpage để đăng ký giúp mình nhé.';
+      err.classList.add('show');
       return;
     }
 
-    /* ── Gửi data lên Google Sheets ── */
-    var SHEET_URL = 'https://script.google.com/macros/s/AKfycbwWr2hOVvmwrSwz6Z7iApwIjMCfcKT55sv38V-zVQdinPas-QwumFyayMXO9CCaqRq2lg/exec';
-
-    var goals = Array.from(
-      form.querySelectorAll('input[name="goals"]:checked')
-    ).map(function (i) {
-      if (i.id === 'goals_khac') {
-        var txt = (document.getElementById('field_goals_khac') || {}).value || '';
-        return txt.trim() ? 'Khác: ' + txt.trim() : 'Khác';
-      }
-      return i.value;
-    }).join(' | ');
-
-    var payload = {
-      name:       (document.getElementById('field_name')  || {}).value || '',
-      phone:      (document.getElementById('field_phone') || {}).value || '',
-      email:      (document.getElementById('field_email') || {}).value || '',
-      age:        (form.querySelector('input[name="age"]:checked')    || {}).value || '',
-      status:     (form.querySelector('input[name="status"]:checked') || {}).value || '',
-      goals:      goals,
-      question:   (document.getElementById('field_question')   || {}).value || '',
-      source_url: (document.getElementById('field_source_url') || {}).value || '',
-      ws_package: (document.getElementById('field_ws_package') || {}).value || 'Free'
+    var info = {
+      name: name.value.trim(), phone: phone.value.trim(), email: email.value.trim(),
+      packageKey: pkg.value, note: $('f_note').value.trim(), sourceUrl: location.href
     };
 
-    /* ── Gửi data lên Google Sheets ──
-       Dùng sendBeacon thay fetch để đảm bảo gửi được ngay cả khi
-       browser navigate đi (fix lỗi mobile không lưu data)       */
-    if (SHEET_URL !== 'PASTE_YOUR_APPS_SCRIPT_URL_HERE') {
-      var body = JSON.stringify(payload);
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(SHEET_URL, new Blob([body], { type: 'text/plain' }));
-      } else {
-        fetch(SHEET_URL, {
-          method:  'POST',
-          mode:    'no-cors',
-          headers: { 'Content-Type': 'text/plain' },
-          body:    body
-        }).catch(function () {});
-      }
-    }
+    submit.disabled = true;
+    submit.querySelector('span').textContent = 'Đang xử lý…';
 
-    // Kit.com được xử lý server-side trong GAS — redirect ngay
-    fbq('track', 'Lead');
-    window.location.href = 'https://www.flowleader.vn/ve-vip';
+    fetch(GAS_URL, { method:'POST', body: JSON.stringify({ action:'createOrder', data: info }) })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        if (!res.success) throw new Error(res.error || 'Không tạo được đơn');
+        order = { id: res.orderId, ck: res.ckContent, amount: res.amount, info: info };
+        renderPay();
+        showStep(2);
+        if (window.fbq) fbq('track', 'Lead');
+        startPolling();
+      })
+      .catch(function(ex){
+        err.textContent = 'Có lỗi xảy ra (' + ex.message + '). Bạn thử lại giúp mình nhé.';
+        err.classList.add('show');
+      })
+      .then(function(){
+        submit.disabled = false;
+        submit.querySelector('span').textContent = 'Tiếp tục thanh toán →';
+      });
   });
 
+  function renderPay(){
+    var p = PACKAGES[order.info.packageKey] || { name: order.info.packageKey };
+    $('sumPkg').textContent   = p.name;
+    $('sumName').textContent  = order.info.name;
+    $('sumPhone').textContent = order.info.phone;
+    $('sumEmail').textContent = order.info.email;
+    $('payAmount').textContent = vnd(order.amount);
+    $('bBank').textContent   = BANK.code;
+    $('bAcc').textContent    = BANK.account;
+    $('bOwner').textContent  = BANK.owner;
+    $('bAmount').textContent = vnd(order.amount);
+    $('bRef').textContent    = order.ck;
+    $('payQr').src = 'https://qr.sepay.vn/img?acc=' + encodeURIComponent(BANK.account)
+      + '&bank=' + encodeURIComponent(BANK.code)
+      + '&amount=' + order.amount
+      + '&des=' + encodeURIComponent(order.ck)
+      + '&template=compact';
+    $('payWaiting').hidden = false;
+    $('payOk').hidden = true;
+  }
+
+  /* Sửa thông tin → quay về bước 1 (bấm tiếp tục sẽ tạo đơn mới) */
+  $('payEdit').addEventListener('click', function(){
+    clearInterval(pollTimer);
+    order = null;
+    showStep(1);
+  });
+
+  /* Hỏi trạng thái mỗi 5 giây */
+  function startPolling(){
+    clearInterval(pollTimer);
+    var tries = 0, id = order.id;
+    pollTimer = setInterval(function(){
+      if (++tries > 180 || !order || order.id !== id) { clearInterval(pollTimer); return; }
+      fetch(GAS_URL + '?action=getStatus&orderId=' + encodeURIComponent(id))
+        .then(function(r){ return r.json(); })
+        .then(function(d){ if (d.success && d.status === 'PAID') { clearInterval(pollTimer); onPaid(); } })
+        .catch(function(){});
+    }, 5000);
+  }
+
+  function onPaid(){
+    if (window.fbq) fbq('track', 'Purchase', { value: order.amount, currency: 'VND' });
+    if (!modal.classList.contains('is-open')) openModal();
+    $('payWaiting').hidden = true;
+    $('payOk').hidden = false;
+    setTimeout(function(){
+      window.location.href = THANKYOU_URL + '?pkg=' + encodeURIComponent(order.info.packageKey) + '&amount=' + order.amount;
+    }, 2000);
+  }
+
+  /* Sao chép */
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = $(b.getAttribute('data-copy')).textContent.trim();
+      if (navigator.clipboard) navigator.clipboard.writeText(t).catch(function(){});
+      else { var a = document.createElement('textarea'); a.value = t; a.style.cssText='position:fixed;opacity:0'; document.body.appendChild(a); a.select(); try{document.execCommand('copy');}catch(x){} a.remove(); }
+      var o = b.textContent; b.textContent = 'Đã sao chép!';
+      setTimeout(function(){ b.textContent = o; }, 1500);
+    });
+  });
 })();
 </script>
-
 </body>
 </html>
