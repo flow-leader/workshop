@@ -721,6 +721,43 @@ a{color:var(--sea-600)}
   text-align:center;color:var(--sea-600);font-size:.85rem;padding:16px;
 }
 .video__ph svg{width:62px;height:62px;flex:none}
+.vfacade{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:linear-gradient(150deg,var(--sky-200),var(--sea-400))}
+.vfacade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vfacade::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,rgba(29,58,85,.05),rgba(29,58,85,.28));transition:opacity .3s}
+.vfacade__play{
+  position:absolute;left:50%;top:auto;bottom:64px;z-index:2;transform:translateX(-50%);
+  display:inline-flex;align-items:center;gap:10px;
+  padding:11px 24px 11px 20px;border-radius:14px;
+  background:transparent;border:2px solid rgba(255,255,255,.95);
+  box-shadow:0 0 18px rgba(255,255,255,.3),inset 0 0 12px rgba(255,255,255,.2);
+  color:#fff;font:600 .95rem/1 var(--sans);letter-spacing:.02em;white-space:nowrap;
+  text-shadow:0 1px 4px rgba(0,0,0,.35);
+  transition:transform .3s,background .3s;
+}
+.vfacade__play svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgba(0,0,0,.3))}
+.vfacade__play::before{content:"";position:absolute;inset:-7px;border-radius:19px;border:1.5px solid rgba(246,220,142,.85);animation:ring 2.4s ease-out infinite}
+.vfacade:hover .vfacade__play{transform:translateX(-50%) scale(1.05);background:rgba(255,255,255,.14)}
+.vfacade:hover::after{opacity:.6}
+/* thanh điều khiển giả — cho cảm giác "đây là video" */
+.vfacade__bar{
+  position:absolute;left:0;right:0;bottom:0;z-index:2;
+  display:flex;align-items:center;gap:12px;padding:30px 18px 14px;
+  background:linear-gradient(180deg,transparent,rgba(16,36,56,.55));
+  color:#fff;font:500 .82rem/1 var(--sans);pointer-events:none;
+}
+.vfacade__bar svg{width:16px;height:16px;flex:none;fill:#fff}
+.vfacade__track{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.35);position:relative}
+.vfacade__track::before{content:"";position:absolute;left:0;top:50%;width:11px;height:11px;border-radius:50%;transform:translate(-30%,-50%);background:var(--gold);box-shadow:0 0 10px var(--gold-glow)}
+.vfacade__tag{
+  position:absolute;top:14px;left:14px;z-index:2;
+  display:inline-flex;align-items:center;gap:6px;
+  font:500 .78rem/1 var(--sans);letter-spacing:.06em;color:#fff;
+  background:rgba(16,36,56,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px 6px 10px;
+}
+.vfacade__tag i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold-glow)}
+@media (max-width:640px){.vfacade__play{bottom:46px;padding:8px 16px 8px 13px;font-size:.82rem;gap:7px;border-radius:11px}.vfacade__play::before{inset:-5px;border-radius:14px}.vfacade__play svg{width:14px;height:14px}.vfacade__bar{padding:24px 14px 11px;gap:10px}}
+@keyframes ring{0%{transform:scale(.96);opacity:1}100%{transform:scale(1.12,1.3);opacity:0}}
 .video__ph b{font-family:var(--hand);font-size:1.4rem;font-weight:600}
 
 /* ── Section 10: chia sẻ học viên ── */
@@ -1284,10 +1321,27 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
   /* Phần chia sẻ học viên: chỉ hiện khi đã có link video */
   if (ytId(VIDEO_TESTIMONIAL)) document.getElementById('testiSection').hidden = false;
 
-  [['course', VIDEO_COURSE], ['testimonial', VIDEO_TESTIMONIAL]].forEach(function(v){
+  [['course', VIDEO_COURSE, '17:04'], ['testimonial', VIDEO_TESTIMONIAL, '']].forEach(function(v){
     var id = ytId(v[1]), box = document.querySelector('[data-video="' + v[0] + '"]');
     if (!id || !box) return;
-    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0" title="Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+    /* Ảnh bìa + nút play riêng (ẩn tên video & nút đỏ YouTube); bấm mới tải video */
+    box.innerHTML =
+      '<button type="button" class="vfacade" aria-label="Phát video">' +
+        '<img src="https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg" alt="" loading="lazy" ' +
+          'onerror="if(!this.dataset.f){this.dataset.f=1;this.src=\'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg\'}else{this.remove()}">' +
+        '<span class="vfacade__tag"><i></i>VIDEO</span>' +
+        '<span class="vfacade__play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>Xem video</span>' +
+        '<span class="vfacade__bar">' +
+          '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>' +
+          '<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>' +
+          '<span class="vfacade__track"></span>' +
+          (v[2] ? '<span>' + v[2] + '</span>' : '') +
+          '<svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>' +
+        '</span>' +
+      '</button>';
+    box.querySelector('.vfacade').addEventListener('click', function(){
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&iv_load_policy=3" title="Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    });
   });
 
   /* Lấp lánh ở hero */
