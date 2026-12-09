@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Style 3 — Brand guideline "Lá thư biển xanh"</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style3.css">
+<style>
+/* chỉ dùng cho trang mẫu */
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin:18px 0 10px}
+.sw{border-radius:18px;overflow:hidden;border:1px solid var(--sky-200);background:#fff;font-size:.8rem;line-height:1.4}
+.sw i{display:block;height:64px}
+.sw span{display:block;padding:8px 10px}
+.sw b{color:var(--ink);display:block}
+.label{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin:40px 0 10px !important}
+.fonts div{margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sparkles" id="sparkles"></div>
+  <div class="hero__inner">
+    <p class="hero__greeting">Gửi bạn — lời chào viết tay (.hero__greeting),</p>
+    <p class="hero__pre">Câu dẫn <span class="soft">gạch sóng vàng</span><br class="br-m"> (.hero__pre)</p>
+    <h1 class="hero__title">Tiêu đề lớn <br class="br-d">bằng Lora<br><span class="shimmer">và cụm vàng lấp lánh</span></h1>
+    <a href="#thu" class="hero__scroll">Mở thư đọc nhé
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v15M5 13l7 7 7-7"/></svg>
+    </a>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#cde7f6" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
+  </div>
+</header>
+
+<main class="letter-wrap" id="thu">
+  <div class="blob" style="width:420px;height:420px;background:#b3daf0;top:300px;left:-180px"></div>
+  <div class="blob" style="width:360px;height:360px;background:#f6dc8e;top:1600px;right:-160px;opacity:.35"></div>
+  <div class="blob" style="width:420px;height:420px;background:#d3eaf7;top:3400px;left:-180px"></div>
+
+  <article class="letter">
+
+    <p class="label">Bảng màu</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#f5fbff"></i><span><b>sky-50</b>#f5fbff · nền trang</span></div>
+      <div class="sw"><i style="background:#e8f4fb"></i><span><b>sky-100</b>#e8f4fb</span></div>
+      <div class="sw"><i style="background:#d3eaf7"></i><span><b>sky-200</b>#d3eaf7 · viền</span></div>
+      <div class="sw"><i style="background:#b3daf0"></i><span><b>sky-300</b>#b3daf0</span></div>
+      <div class="sw"><i style="background:#fffdf8"></i><span><b>paper</b>#fffdf8 · giấy thư</span></div>
+      <div class="sw"><i style="background:#7dbde0"></i><span><b>sea-400</b>#7dbde0</span></div>
+      <div class="sw"><i style="background:#4a9fd0"></i><span><b>sea-500</b>#4a9fd0</span></div>
+      <div class="sw"><i style="background:#2f80b5"></i><span><b>sea-600</b>#2f80b5 · nút, link</span></div>
+      <div class="sw"><i style="background:#1d3a55"></i><span><b>ink</b>#1d3a55 · tiêu đề</span></div>
+      <div class="sw"><i style="background:#4d6680"></i><span><b>ink-soft</b>#4d6680 · thân bài</span></div>
+      <div class="sw"><i style="background:#7f93a8"></i><span><b>ink-mute</b>#7f93a8 · ghi chú</span></div>
+      <div class="sw"><i style="background:#e3b23c"></i><span><b>gold</b>#e3b23c · lấp lánh</span></div>
+      <div class="sw"><i style="background:#f6dc8e"></i><span><b>gold-soft</b>#f6dc8e · dạ quang</span></div>
+      <div class="sw"><i style="background:#b5851a"></i><span><b>gold-ink</b>#b5851a · chữ vàng</span></div>
+    </div>
+
+    <p class="label">Font chữ</p>
+    <div class="fonts">
+      <div style="font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--ink)">Lora — tiêu đề, câu chủ chốt, giá</div>
+      <div style="font-size:1.05rem">Be Vietnam Pro — thân bài, form, ghi chú. Dòng cao 1.85, cỡ 17px (mobile 16px).</div>
+      <div style="font-family:var(--hand);font-size:1.9rem;color:var(--sea-600)">Dancing Script — lời chào, thì thầm, chữ ký</div>
+    </div>
+
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div>
+
+    <p class="label">Chữ & nhấn mạnh</p>
+    <p class="ask reveal">.ask — Câu hỏi mở đầu một phần?</p>
+    <p class="reveal">Đoạn thân bài thường. Trong câu có thể <span class="mark">tô dạ quang vàng (.mark)</span> hoặc <span class="mark mark--blue">dạ quang xanh (.mark--blue)</span>, và <strong>chữ đậm</strong>.</p>
+    <p class="key reveal">.key — Câu chủ chốt, có <em>chữ nghiêng xanh</em> và <span class="gold">chữ vàng</span>.</p>
+    <p class="whisper reveal">.whisper — Thật đấy.</p>
+    <p class="sec-title reveal">.sec-title — Tiêu đề đoạn</p>
+    <p class="quote reveal">.quote — “Một câu trích dẫn, viền vàng bên trái.”</p>
+    <p class="bubble reveal">.bubble — Câu hỏi dạng bong bóng?</p>
+    <p class="reveal">Số nổi bật: <span class="hl">.hl giảm giá</span> · <span class="hl hl--big">12 triệu</span></p>
+    <div class="tired reveal">
+      <div class="tired__drops" aria-hidden="true"><i></i><i></i><i></i></div>
+      <span class="tired__sigh">haizz…</span>
+      <p class="tired__text">.tired — Câu than mệt mỏi, <b>nặng nề</b>…</p>
+    </div>
+    <p class="sad reveal">.sad — Câu buồn, chậm rãi,<br><span class="fade">phần mờ dần (.fade)…</span></p>
+
+    <p class="label">Ảnh dán vào thư</p>
+    <figure class="snap snap--l reveal">
+      <div class="snap__img" style="aspect-ratio:1200/671">
+        <img src="assets/images/og-workshop-record.jpg" alt="" onerror="this.remove()">
+        <div class="snap__ph"><b>Ảnh</b>.snap.snap--l</div>
+      </div>
+      <figcaption>Chú thích viết tay…</figcaption>
+    </figure>
+    <div class="pair reveal">
+      <figure class="snap snap--l"><div class="snap__img"><div class="snap__ph"><b>Ảnh A</b>.pair</div></div><figcaption>Trước</figcaption></figure>
+      <figure class="snap snap--r"><div class="snap__img"><div class="snap__ph"><b>Ảnh B</b>.snap--r</div></div><figcaption>Sau</figcaption></figure>
+    </div>
+    <div class="video reveal"><div class="video__ph"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#fff" opacity=".85"/><path d="M26 21l18 11-18 11z" fill="#2f80b5"/></svg><b>.video</b>Dán iframe YouTube vào đây</div></div>
+
+    <p class="label">Khối nội dung</p>
+    <div class="two reveal">
+      <div class="two__item"><div class="two__num">1</div><div class="two__text">.two — ý chính thứ nhất</div></div>
+      <div class="two__item"><div class="two__num">2</div><div class="two__text">ý chính thứ hai</div></div>
+    </div>
+    <div class="river reveal">
+      <p class="river__lead">Sora gọi đó là</p>
+      <p class="river__name shimmer">.river — Tên phương pháp</p>
+      <div class="river__cmp"><div><b>Khi bị tắc nghẽn</b>Mô tả trạng thái trước.</div><div><b>Khi được khai mở</b>Mô tả trạng thái sau.</div></div>
+    </div>
+    <div class="card reveal">
+      <span class="card__tag">.card__tag</span>
+      <h2 class="card__title">.card — Thẻ khoá học / sản phẩm</h2>
+      <p class="card__sub">.card__sub — dòng mô tả nghiêng xanh</p>
+      <div class="metaphor"><div class="metaphor__icon">⛵</div><div><b>.metaphor</b>Ví dụ / ẩn dụ nhỏ kèm icon.</div></div>
+    </div>
+    <div class="step reveal">
+      <div class="step__num">1</div>
+      <div class="step__body"><div class="step__tag">Bước 1</div><h2 class="step__title">.step — Thẻ hướng dẫn từng bước</h2><p>Dùng cho trang cảm ơn, onboarding.</p><a class="btn btn--small" href="#">Nhắn Zalo →</a></div>
+    </div>
+    <div class="detail-head reveal"><span class="detail-head__no">Khoá 1</span><h3>.detail-head — Tiêu đề có nhãn</h3></div>
+    <ul class="lessons reveal">
+      <li><b>.lessons — Bài 1</b>Mô tả ngắn của bài học.</li>
+      <li><b>Bài 2</b>Mô tả ngắn của bài học.</li>
+    </ul>
+    <div class="fit reveal"><p class="fit__title">.fit — Phù hợp với bạn nếu…</p><ul><li>Bạn đang làm Team Lead</li><li>Bạn muốn nhẹ nhàng hơn</li></ul></div>
+    <div class="ways reveal">
+      <div class="way"><div class="way__icon">🎥</div><b>.way</b>Ô thông tin nhỏ</div>
+      <div class="way"><div class="way__icon">💬</div><b>.ways</b>Lưới 2 cột</div>
+    </div>
+    <p class="note reveal">.note — Ghi chú nhỏ viền xanh bên trái.</p>
+    <div class="timeline reveal"><span>.timeline</span><span class="arrow">→</span><span>Mốc 2</span><span class="arrow">→</span><span>Mốc 3</span></div>
+    <div class="sched reveal">
+      <p class="sched__title">.sched — Lịch khai giảng</p>
+      <div class="sched__row"><div class="sched__course"><span>Khoá 1</span>Tên khoá học</div><div class="sched__date">Tối thứ 5<b>24/12/2026</b></div></div>
+      <ul class="sched__notes"><li>Ghi chú có ngôi sao vàng</li></ul>
+    </div>
+
+    <p class="label">Giá & nút</p>
+    <p class="was reveal">Giá trị thật <span class="was__num">12 triệu</span></p>
+    <div class="prices">
+      <button class="price reveal" data-open><div><div class="price__name">.price — Gói thường</div><div class="price__desc">Mô tả ngắn</div></div><div class="price__val">3.690.000đ</div></button>
+      <button class="price price--combo reveal" data-open><span class="price__badge price__badge--blue">trọn gói</span><div><div class="price__name">.price--combo</div></div><div class="price__val">6.930.000đ</div></button>
+      <button class="price price--best reveal" data-open><span class="price__badge">kèm riêng</span><div><div class="price__name">.price--best</div></div><div class="price__val">10.000.000đ</div></button>
+    </div>
+    <div class="cta-wrap"><button class="btn" data-open>.btn — Mở popup mẫu →</button></div>
+    <p class="center"><a class="link-soft" href="#">.link-soft — liên kết nhẹ nhàng</a></p>
+
+    <div class="sign reveal"><div class="sign__hello">.sign — Thân thương,</div><div class="sign__name">Sora</div></div>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="waves" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#f5fbff" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
+  </div>
+  <p class="foot__ps">.foot__ps — P.S. Một lời nhắn cuối thư…</p>
+  <a class="btn" href="#">Nút chân trang →</a>
+  <p class="foot__copy">© Flow Leader · .foot__copy</p>
+</footer>
+
+<div class="modal" id="m">
+  <div class="modal__box">
+    <button class="modal__close" aria-label="Đóng" data-close>×</button>
+    <div class="steps"><span class="steps__dot is-on">1</span><span class="steps__line"></span><span class="steps__dot">2</span></div>
+    <p class="modal__hi">Chào bạn,</p>
+    <h2 class="modal__title">.modal — Popup đăng ký</h2>
+    <p class="modal__sub">.modal__sub — dòng giải thích ngắn.</p>
+    <label class="f-label">Họ tên</label><input class="f-input" placeholder=".f-input">
+    <label class="f-label">Chọn gói</label>
+    <div class="pkgs">
+      <label class="pkg"><input type="radio" name="p" checked><span>.pkg — Gói 1 <i>3.690.000đ</i></span></label>
+      <label class="pkg"><input type="radio" name="p"><span>Gói 2 <i>6.930.000đ</i></span></label>
+    </div>
+    <label class="f-label">Lời nhắn</label><textarea class="f-text" placeholder=".f-text"></textarea>
+    <button class="btn" type="button">Tiếp tục →</button>
+    <p class="modal__fine">.modal__fine — chữ nhỏ cuối popup</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var box = document.getElementById('sparkles');
+  if (box) for (var i = 0; i < 26; i++) {
+    var s = document.createElement('span'), size = 6 + Math.random()*14;
+    s.className = 'spk';
+    s.style.cssText = 'left:'+Math.random()*100+'%;top:'+Math.random()*80+'%;width:'+size+'px;height:'+size+'px;animation-delay:'+(Math.random()*4).toFixed(2)+'s;animation-duration:'+(2.5+Math.random()*3).toFixed(2)+'s';
+    box.appendChild(s);
+  }
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -8% 0px', threshold:.08 }) : null;
+  document.querySelectorAll('.reveal').forEach(function(el){ io ? io.observe(el) : el.classList.add('in'); });
+
+  var m = document.getElementById('m');
+  document.querySelectorAll('[data-open]').forEach(function(b){ b.addEventListener('click', function(){ m.classList.add('is-open'); }); });
+  m.addEventListener('click', function(e){ if (e.target === m || e.target.hasAttribute('data-close')) m.classList.remove('is-open'); });
+})();
+</script>
+</body>
+</html>

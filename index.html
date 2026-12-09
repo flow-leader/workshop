@@ -1149,7 +1149,7 @@ a{color:var(--sea-600)}
   </article>
 
   <!-- ════════════ SECTION 10 — CHIA SẺ HỌC VIÊN ════════════ -->
-  <section class="testi reveal">
+  <section class="testi reveal" id="testiSection" hidden><!-- tự hiện khi có link VIDEO_TESTIMONIAL -->
     <p class="testi__kicker" style="margin-bottom:6px">Kèm theo thư là một lời chia sẻ ✦</p>
     <div class="video" data-video="testimonial">
       <div class="video__ph"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" fill="#fff" opacity=".8"/><path d="M26 21l18 11-18 11z" fill="#2f80b5"/></svg><b>Video YouTube</b>Dán link vào VIDEO_TESTIMONIAL trong phần cấu hình cuối file</div>
@@ -1267,7 +1267,7 @@ var PACKAGES = {   // phải khớp với PACKAGES trong Code-COURSE.gs
   'combo':          { name: 'Combo 2 khoá học',                                 amount: 6930000 },
   'combo-coaching': { name: 'Combo 2 khoá học + 3 buổi coaching 1-1',           amount: 10000000 }
 };
-var VIDEO_COURSE      = '';   // Link YouTube video giới thiệu khoá học (phần "Chi tiết chúng ta sẽ học gì")
+var VIDEO_COURSE      = 'https://youtu.be/U1a_HhoPQns';   // Link YouTube video giới thiệu khoá học (phần "Chi tiết chúng ta sẽ học gì")
 var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
 
 (function(){
@@ -1281,6 +1281,9 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
     var m = String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
     return m ? m[1] : (/^[\w-]{11}$/.test(u) ? u : '');
   }
+  /* Phần chia sẻ học viên: chỉ hiện khi đã có link video */
+  if (ytId(VIDEO_TESTIMONIAL)) document.getElementById('testiSection').hidden = false;
+
   [['course', VIDEO_COURSE], ['testimonial', VIDEO_TESTIMONIAL]].forEach(function(v){
     var id = ytId(v[1]), box = document.querySelector('[data-video="' + v[0] + '"]');
     if (!id || !box) return;

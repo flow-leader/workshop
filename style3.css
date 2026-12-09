@@ -1,0 +1,758 @@
+/* ════════════════════════════════════════════════════════════════════
+   STYLE 3 — "LÁ THƯ BIỂN XANH"
+   Brand guideline + design system dùng chung (rút ra từ index.html)
+   ════════════════════════════════════════════════════════════════════
+
+   1. TINH THẦN THIẾT KẾ
+   ─────────────────────
+   • Như một LÁ THƯ DÀI gửi riêng người đọc: chân thành, tâm sự, không ép bán.
+   • Nền xanh biển nhạt, dịu dàng. Sóng nước chuyển động, đường cong mềm mại
+     (bo góc lệch, không vuông vức). Điểm xuyết vàng lấp lánh như ánh nắng trên mặt nước.
+   • Người đọc lướt vẫn nắm được ý: mỗi đoạn có 1 câu nhấn (.key / .whisper / .mark).
+   • Ảnh như ảnh polaroid DÁN vào thư (.snap): nghiêng nhẹ, có băng dính.
+
+   2. CÀI ĐẶT TRÊN TRANG MỚI
+   ─────────────────────────
+   Trong <head>:
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style3.css">
+
+   Trước </body> (cần cho lấp lánh ở hero + hiệu ứng hiện dần khi cuộn):
+     <script>
+     (function(){
+       var box = document.getElementById('sparkles');
+       if (box) for (var i = 0; i < 26; i++) {
+         var s = document.createElement('span'), size = 6 + Math.random()*14;
+         s.className = 'spk';
+         s.style.cssText = 'left:'+Math.random()*100+'%;top:'+Math.random()*80+'%;width:'+size+'px;height:'+size+'px;animation-delay:'+(Math.random()*4).toFixed(2)+'s;animation-duration:'+(2.5+Math.random()*3).toFixed(2)+'s';
+         box.appendChild(s);
+       }
+       var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){
+         es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+       }, { rootMargin:'0px 0px -8% 0px', threshold:.08 }) : null;
+       document.querySelectorAll('.reveal').forEach(function(el){ io ? io.observe(el) : el.classList.add('in'); });
+     })();
+     </script>
+   Xem mẫu đầy đủ mọi thành phần: style3-demo.html
+
+   3. KHUNG TRANG CHUẨN
+   ────────────────────
+     <header class="hero">               ← màn đầu: chữ to, sóng, lấp lánh
+       <div class="sparkles" id="sparkles"></div>
+       <div class="hero__inner"> greeting · pre · title · scroll </div>
+       <div class="waves" aria-hidden="true"> 3 svg .w1 .w2 .w3 </div>
+     </header>
+     <main class="letter-wrap">          ← nền chuyển từ xanh sang trắng ngà
+       <div class="blob" style="…"></div> ← đốm màu mờ trang trí 2 bên
+       <article class="letter"> …nội dung… </article>
+     </main>
+     <footer class="foot"> sóng úp ngược · P.S. · nút · bản quyền </footer>
+
+   4. GIỌNG CHỮ & CẤP ĐỘ NHẤN MẠNH (dùng đúng vai, đừng lạm dụng)
+   ────────────────────────────────────────────────────────────
+     Lora (serif)          → tiêu đề, câu chủ chốt, số, giá     var(--serif)
+     Be Vietnam Pro (sans) → thân bài, form, ghi chú            var(--sans)
+     Dancing Script (tay)  → lời chào, câu thì thầm, chữ ký,    var(--hand)
+                              chú thích ảnh, nhãn nhỏ
+     .key       câu chủ chốt (to, đậm). Trong đó: <em> xanh nghiêng, .gold vàng nghiêng
+     .whisper   câu ngắn đứng riêng, viết tay ("Thật đấy.")
+     .mark      bút dạ quang vàng trong câu · .mark--blue dạ quang xanh
+     .shimmer   chữ vàng lấp lánh chạy sáng (dùng 1–2 chỗ / trang)
+     .ask       câu hỏi mở đầu một phần (nghiêng, xanh)
+     .sec-title tiêu đề đoạn thường
+     .quote     trích dẫn, viền vàng bên trái
+     .tired     câu than mệt mỏi (xám, giọt mưa)   · .sad câu buồn, chậm rãi
+     Quy tắc: mỗi 3–5 đoạn thường có 1 điểm nhấn; không đặt 2 .key liền nhau.
+
+   5. BẢNG MÀU
+   ───────────
+     Nền:     --sky-50 #f5fbff · --sky-100 #e8f4fb · --sky-200 #d3eaf7 · --sky-300 #b3daf0
+              --paper #fffdf8 (giấy thư)
+     Nhấn:    --sea-400 #7dbde0 · --sea-500 #4a9fd0 · --sea-600 #2f80b5 (link, nút, nhãn)
+     Chữ:     --ink #1d3a55 (đậm/tiêu đề) · --ink-soft #4d6680 (thân bài) · --ink-mute #7f93a8 (ghi chú)
+     Vàng:    --gold #e3b23c · --gold-soft #f6dc8e · --gold-ink #b5851a (chữ vàng đọc được)
+     Tỷ lệ:   ~70% xanh nhạt/trắng · ~25% chữ xanh đậm · ≤5% vàng (chỉ để lấp lánh, nhấn)
+
+   6. HÌNH KHỐI
+   ────────────
+     Bo góc lớn và LỆCH (vd 40px 40px 40px 12px) → cảm giác mềm, viết tay.
+     Bóng đổ xanh, mờ, thấp: var(--shadow-soft). Viền mảnh var(--sky-200).
+     Nút: viên thuốc (999px), gradient xanh, vệt sáng vàng chạy qua.
+   ════════════════════════════════════════════════════════════════════ */
+
+
+/* ════════════ 1. TOKENS ════════════ */
+:root{
+  --sky-50:#f5fbff;
+  --sky-100:#e8f4fb;
+  --sky-200:#d3eaf7;
+  --sky-300:#b3daf0;
+  --sea-400:#7dbde0;
+  --sea-500:#4a9fd0;
+  --sea-600:#2f80b5;
+  --ink:#1d3a55;
+  --ink-soft:#4d6680;
+  --ink-mute:#7f93a8;
+  --gold:#e3b23c;
+  --gold-soft:#f6dc8e;
+  --gold-ink:#b5851a;
+  --gold-glow:rgba(240,196,80,.55);
+  --paper:#fffdf8;
+  --serif:'Lora', Georgia, serif;
+  --sans:'Be Vietnam Pro', system-ui, sans-serif;
+  --hand:'Dancing Script', cursive;
+  --shadow-soft:0 20px 50px -30px rgba(47,128,181,.45);
+  --shadow-paper:0 30px 80px -30px rgba(47,128,181,.35);
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+
+/* ════════════ 2. NỀN TẢNG ════════════ */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:var(--sans);font-weight:400;
+  color:var(--ink-soft);background:var(--sky-50);
+  line-height:1.85;font-size:17px;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:var(--sea-600)}
+.center{text-align:center}
+.br-m{display:none}                     /* <br class="br-m"> chỉ xuống dòng trên mobile */
+.br-d{display:none}                     /* <br class="br-d"> chỉ xuống dòng trên desktop */
+@media (min-width:641px){.br-d{display:inline}}
+
+/* ════════════ 3. HERO — màn đầu tiên ════════════ */
+.hero{
+  position:relative;
+  min-height:78vh;min-height:78svh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:80px 22px 120px;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(255,255,255,.9), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 30%, rgba(246,220,142,.35), transparent 70%),
+    linear-gradient(180deg, #f7fcff 0%, #e3f2fb 55%, #cde7f6 100%);
+  overflow:hidden;
+}
+.hero--short{min-height:0;padding:70px 22px 110px}   /* trang cảm ơn, trang phụ */
+.hero__inner{position:relative;z-index:3;max-width:1080px}
+.hero__greeting{
+  font-family:var(--hand);font-size:clamp(1.5rem,3.4vw,2.1rem);
+  color:var(--sea-600);margin-bottom:18px;
+  opacity:0;animation:rise 1.2s .2s ease forwards;
+}
+.hero__pre{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.3rem,3vw,1.85rem);line-height:1.5;
+  color:var(--ink-soft);margin-bottom:22px;
+  opacity:0;animation:rise 1.2s .45s ease forwards;
+}
+.hero__pre .soft{position:relative;white-space:nowrap;display:inline-block;color:var(--ink);font-weight:600}
+.hero__pre .soft::after{ /* gạch chân gợn sóng vàng */
+  content:"";position:absolute;left:-2%;right:-2%;bottom:-.12em;height:.32em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 20 1, 40 13, 60 6 S 100 1, 118 7' fill='none' stroke='%23e3b23c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;
+}
+.hero__title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(2.2rem,5.2vw,4rem);line-height:1.2;
+  color:var(--ink);letter-spacing:-.01em;
+  max-width:1060px;margin:0 auto;
+  opacity:0;animation:rise 1.2s .8s ease forwards;
+}
+.hero__title .shimmer{display:inline-block;margin-top:.12em}
+@media (min-width:641px){.hero__title .shimmer{white-space:nowrap}}
+.hero__scroll{
+  display:inline-flex;flex-direction:column;align-items:center;gap:6px;
+  margin-top:30px;
+  font-family:var(--hand);font-size:1.35rem;color:var(--sea-600);text-decoration:none;
+  opacity:0;animation:rise 1.2s 1.4s ease forwards;
+}
+.hero__scroll svg{animation:bob 2.4s ease-in-out infinite}
+.eyebrow{ /* nhãn nhỏ viên thuốc phía trên tiêu đề */
+  display:inline-block;margin-bottom:14px;
+  font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sea-600);
+  background:rgba(255,255,255,.7);border:1px solid var(--sky-200);border-radius:999px;padding:5px 16px;
+}
+.check{ /* huy hiệu tròn vàng (trang cảm ơn / thành công) */
+  width:84px;height:84px;margin:0 auto 22px;border-radius:50%;
+  display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+  box-shadow:0 0 0 8px rgba(246,220,142,.3),0 0 34px var(--gold-glow);
+  animation:pop .9s cubic-bezier(.2,1.4,.4,1) both;
+}
+.check svg{width:38px;height:38px}
+
+/* Sóng chuyển động — markup:
+   <div class="waves" aria-hidden="true">
+     <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+     <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+     <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#cde7f6" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
+   </div>
+   (w3 phải cùng màu với đầu nền .letter-wrap: #cde7f6) */
+.waves{position:absolute;left:0;right:0;bottom:-2px;height:150px;z-index:2;pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.waves .w1{animation:drift 22s linear infinite;opacity:.45}
+.waves .w2{animation:drift 15s linear infinite reverse;opacity:.6;height:80%}
+.waves .w3{animation:drift 30s linear infinite;height:58%}
+
+/* Lấp lánh — <div class="sparkles" id="sparkles"></div>, script tự rải .spk */
+.sparkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.spk{
+  position:absolute;width:14px;height:14px;
+  background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:var(--star);
+  filter:drop-shadow(0 0 6px var(--gold-glow));
+  animation:twinkle 3.5s ease-in-out infinite;
+}
+
+/* ════════════ 4. LÁ THƯ — khung nội dung ════════════ */
+.letter-wrap{
+  position:relative;overflow:hidden;padding:0 18px 80px;
+  background:linear-gradient(180deg,#cde7f6 0px,var(--sky-100) 260px,var(--sky-50) 900px);
+}
+/* đốm màu mờ: <div class="blob" style="width:420px;height:420px;background:#b3daf0;top:300px;left:-180px"></div>
+   xen kẽ xanh #b3daf0 / #d3eaf7 và vàng #f6dc8e (opacity:.3), trái–phải, cách nhau ~1500–2000px */
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:0}
+.letter{
+  position:relative;z-index:1;
+  max-width:760px;margin:-70px auto 0;
+  background:var(--paper);
+  border-radius:38px 38px 46px 46px / 30px 30px 40px 40px;
+  padding:104px clamp(22px,6vw,76px) 80px;
+  box-shadow:var(--shadow-paper), 0 2px 0 rgba(255,255,255,.8) inset;
+}
+.letter::before{ /* gợn sóng nhỏ trên đầu thư */
+  content:"";position:absolute;top:44px;left:50%;transform:translateX(-50%);
+  width:120px;height:14px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 7 q 9 -7 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0' fill='none' stroke='%237dbde0' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;
+}
+.letter--narrow{max-width:720px;padding-top:78px}
+.letter--narrow::before{top:34px}
+.letter p{margin:0 0 1.15em}
+.letter strong{color:var(--ink);font-weight:600}
+
+/* Khung giấy thứ 2 tách riêng bên dưới thư (chia sẻ học viên, FAQ…) */
+.card-paper{
+  position:relative;z-index:1;
+  max-width:760px;margin:60px auto 0;
+  background:var(--paper);border-radius:38px;
+  padding:56px clamp(22px,6vw,70px) 50px;
+  box-shadow:var(--shadow-paper);text-align:center;
+}
+.card-paper__kicker{font-family:var(--hand);font-size:1.6rem;color:var(--sea-600);line-height:1.2}
+.card-paper__title{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.6vw,2rem);color:var(--ink);line-height:1.35;margin:6px 0 4px}
+
+/* Đường cong phân cách giữa các phần — markup:
+   <div class="divider" aria-hidden="true"><svg viewBox="0 0 320 34"><path d="M4 18 C 50 2, 90 32, 140 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path d="M180 18 C 230 4, 270 32, 316 18" fill="none" stroke="#7dbde0" stroke-width="2" stroke-linecap="round"/><path class="star" d="M160 6 L163 15 L172 18 L163 21 L160 30 L157 21 L148 18 L157 15Z" fill="#e3b23c"/></svg></div> */
+.divider{display:flex;justify-content:center;margin:64px 0 56px}
+.divider svg{width:min(320px,80%);height:34px;overflow:visible}
+.divider .star{animation:twinkle 3s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+
+/* ════════════ 5. CHỮ & NHẤN MẠNH ════════════ */
+.key{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.45rem,3.4vw,1.95rem);line-height:1.4;
+  color:var(--ink);margin:1.4em 0 1em !important;position:relative;
+}
+.key--center{text-align:center}
+.key em{font-style:italic;color:var(--sea-600)}
+.key .gold,.gold{color:#c28f1c;font-style:italic}
+.whisper{
+  font-family:var(--hand);font-size:clamp(1.7rem,4vw,2.3rem);
+  color:var(--sea-600);line-height:1.3;margin:.6em 0 1em !important;
+}
+.whisper--center{text-align:center}
+.mark{
+  color:var(--ink);font-weight:500;
+  background:linear-gradient(180deg,transparent 58%,rgba(246,220,142,.75) 58%,rgba(246,220,142,.75) 92%,transparent 92%);
+  padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+.mark--blue{background:linear-gradient(180deg,transparent 58%,rgba(179,218,240,.85) 58%,rgba(179,218,240,.85) 92%,transparent 92%)}
+.shimmer{
+  font-style:italic;font-weight:600;
+  background:linear-gradient(100deg,#b07c10 0%,#d6a536 30%,#ecc65e 45%,#c99420 60%,#a8740c 100%);
+  background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 5s linear infinite;
+}
+.ask{
+  font-family:var(--serif);font-style:italic;font-weight:500;
+  font-size:clamp(1.3rem,3vw,1.6rem);color:var(--sea-600);
+  margin:0 0 .8em !important;line-height:1.45;
+}
+.sec-title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(1.4rem,3.4vw,1.85rem);line-height:1.4;color:var(--ink);
+  margin:0 0 .7em !important;
+}
+.intro{font-family:var(--serif);font-size:clamp(1.2rem,2.8vw,1.45rem);line-height:1.55;color:var(--ink);text-align:center;margin-bottom:34px}
+.quote{
+  position:relative;margin:30px 0 !important;padding:6px 0 6px 28px;
+  border-left:3px solid var(--gold);
+  font-family:var(--serif);font-style:italic;font-size:1.22rem;line-height:1.6;color:var(--ink);
+}
+.bubble{ /* câu hỏi dạng bong bóng chat */
+  font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ink);
+  background:var(--sky-100);border-radius:26px 26px 26px 6px;
+  padding:18px 22px;margin:0 0 20px !important;display:inline-block;
+}
+/* Số / chữ nổi bật có dải vàng phía dưới: <span class="hl">12 triệu</span> */
+.hl{
+  position:relative;display:inline-block;isolation:isolate;
+  font-family:var(--serif);font-weight:700;color:var(--sea-600);
+}
+.hl::after{
+  content:"";position:absolute;left:-4%;right:-4%;bottom:.1em;height:.28em;z-index:-1;
+  background:rgba(246,220,142,.8);border-radius:4px;
+}
+.hl--big{font-size:1.6em;margin:0 .15em}
+
+/* Câu than mệt mỏi — markup:
+   <div class="tired"><div class="tired__drops" aria-hidden="true"><i></i><i></i><i></i></div>
+     <span class="tired__sigh">haizz…</span><p class="tired__text">…</p></div> */
+.tired{
+  position:relative;margin:1.6em 0 1.4em;padding:34px 30px 30px;
+  border-radius:30px 30px 30px 8px;
+  background:linear-gradient(160deg,#eef1f4,#e3e8ee);
+  box-shadow:inset 0 2px 12px rgba(29,58,85,.06);
+}
+.tired::before{content:"“";position:absolute;top:-28px;left:18px;font-family:var(--serif);font-size:6rem;line-height:1;color:#c7d0da}
+.tired__sigh{display:block;font-family:var(--hand);font-size:1.45rem;color:#8a98a8;margin-bottom:6px}
+.tired__text{
+  font-family:var(--serif);font-style:italic;font-weight:500;
+  font-size:clamp(1.35rem,3.3vw,1.8rem);line-height:1.5;color:#56677a;
+  margin:0 !important;animation:heavy 5s ease-in-out infinite;
+}
+.tired__text b{font-weight:600;color:#3e4f61}
+.tired__drops{position:absolute;top:16px;right:24px;opacity:.55}
+.tired__drops i{display:inline-block;width:3px;height:14px;margin-left:7px;border-radius:2px;background:#9fb0c2;animation:drop 2.6s ease-in infinite}
+.tired__drops i:nth-child(2){animation-delay:.9s;height:10px}
+.tired__drops i:nth-child(3){animation-delay:1.7s}
+.tired__who{display:block;text-align:right;margin-top:10px;font-size:.9rem;color:#8a98a8}
+
+/* Câu buồn, chậm rãi — <p class="sad">… <span class="fade">…</span></p> */
+.sad{
+  position:relative;text-align:center;
+  margin:2.2em 0 2em !important;padding:30px 10px;
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(1.3rem,3.2vw,1.65rem);line-height:1.75;color:#6c7b8b;letter-spacing:.01em;
+}
+.sad::before,.sad::after{content:"";display:block;width:60px;height:1px;margin:0 auto;background:linear-gradient(90deg,transparent,#a9b6c4,transparent)}
+.sad::before{margin-bottom:22px}
+.sad::after{margin-top:22px}
+.sad .fade{color:#9aa7b5}
+
+/* ════════════ 6. ẢNH DÁN VÀO THƯ ════════════
+   <figure class="snap snap--l reveal">
+     <div class="snap__img" style="aspect-ratio:1200/671">   ← đặt đúng tỷ lệ ảnh thật
+       <img src="…" alt="" onerror="this.remove()">
+       <div class="snap__ph"><b>Ảnh 01</b>tên-file.jpg</div>  ← hiện khi chưa có ảnh
+     </div>
+     <figcaption>Chú thích viết tay…</figcaption>
+   </figure>
+   Biến thể: snap--l (nghiêng trái, băng dính xanh) · snap--r (nghiêng phải, băng dính vàng)
+             snap--wide (rộng 100%, 16:9) · snap--small (360px) · snap__img.snap--tall (4:5)
+   Hai ảnh cạnh nhau: bọc 2 .snap trong <div class="pair"> */
+.snap{
+  position:relative;margin:46px auto 50px;width:min(100%,520px);
+  background:#fff;padding:12px 12px 16px;border-radius:6px;
+  box-shadow:0 18px 40px -18px rgba(29,58,85,.35),0 2px 6px rgba(29,58,85,.06);
+  transition:transform .6s cubic-bezier(.2,.8,.2,1);
+}
+.snap--l{transform:rotate(-2.2deg)}
+.snap--r{transform:rotate(1.8deg)}
+.snap--wide{width:100%}
+.snap--small{width:min(100%,360px)}
+.snap:hover{transform:rotate(0) scale(1.015)}
+.snap::before{ /* băng dính */
+  content:"";position:absolute;top:-13px;left:50%;
+  width:110px;height:28px;transform:translateX(-50%) rotate(-3deg);
+  background:rgba(179,218,240,.65);
+  border-left:2px dashed rgba(255,255,255,.7);border-right:2px dashed rgba(255,255,255,.7);
+  backdrop-filter:blur(2px);
+}
+.snap--r::before{background:rgba(246,220,142,.6);transform:translateX(-50%) rotate(4deg)}
+.snap__img{
+  position:relative;aspect-ratio:4/3;border-radius:3px;overflow:hidden;
+  background:
+    repeating-linear-gradient(135deg,rgba(125,189,224,.08) 0 12px,transparent 12px 24px),
+    linear-gradient(160deg,var(--sky-100),var(--sky-200));
+}
+.snap--wide .snap__img{aspect-ratio:16/9}
+.snap__img.snap--tall{aspect-ratio:4/5}
+.snap__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.snap__ph{
+  position:absolute;inset:14px;z-index:1;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  border:2px dashed rgba(47,128,181,.3);border-radius:4px;
+  text-align:center;padding:16px;font-size:.82rem;line-height:1.5;color:var(--sea-600);
+  word-break:break-word;
+}
+.snap__ph b{font-family:var(--hand);font-size:1.35rem;font-weight:600}
+.snap figcaption{font-family:var(--hand);font-size:1.3rem;color:var(--ink-soft);text-align:center;margin-top:10px;line-height:1.3}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:46px 0 50px}
+.pair .snap{margin:0;width:100%}
+.pair .snap__img{aspect-ratio:4/5}
+
+/* Video YouTube — <div class="video"><iframe …></iframe></div> hoặc để .video__ph khi chưa có link */
+.video{
+  position:relative;aspect-ratio:16/9;margin:26px 0 34px;
+  border-radius:24px;overflow:hidden;
+  background:linear-gradient(150deg,var(--sky-100),var(--sky-200));
+  box-shadow:0 20px 50px -26px rgba(47,128,181,.55);
+}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video__ph{
+  position:absolute;inset:14px;border:2px dashed rgba(47,128,181,.3);border-radius:16px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  text-align:center;color:var(--sea-600);font-size:.85rem;padding:16px;
+}
+.video__ph svg{width:62px;height:62px;flex:none}
+.video__ph b{font-family:var(--hand);font-size:1.4rem;font-weight:600}
+
+/* ════════════ 7. KHỐI NỘI DUNG ════════════ */
+
+/* Danh sách đánh số tròn vàng (2–3 ý chính) —
+   <div class="two"><div class="two__item"><div class="two__num">1</div><div class="two__text">…</div></div>…</div> */
+.two{display:grid;gap:18px;margin:28px 0 30px}
+.two__item{
+  position:relative;display:flex;align-items:center;gap:20px;padding:22px 26px;
+  border-radius:28px 60px 28px 60px / 40px 28px 40px 28px;
+  background:linear-gradient(120deg,var(--sky-100),#fff 85%);
+  border:1px solid var(--sky-200);
+}
+.two__item:nth-child(even){border-radius:60px 28px 60px 28px / 28px 40px 28px 40px;background:linear-gradient(240deg,var(--sky-100),#fff 85%)}
+.two__num,.step__num{
+  flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-size:1.7rem;font-weight:700;color:#fff;
+  background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+  box-shadow:0 0 0 6px rgba(246,220,142,.3),0 0 24px var(--gold-glow);
+}
+.two__text{font-family:var(--serif);font-size:clamp(1.2rem,2.8vw,1.45rem);font-weight:600;color:var(--ink);line-height:1.4}
+
+/* Khung "dòng sông" — giới thiệu một khái niệm / phương pháp có tên riêng
+   <div class="river"><p class="river__lead">Sora gọi đó là</p><p class="river__name shimmer">Tên</p>
+     <div class="river__cmp"><div><b>Trước</b>…</div><div><b>Sau</b>…</div></div></div> */
+.river{
+  position:relative;margin:40px -10px;padding:44px 28px 40px;
+  border-radius:50px 50px 50px 50px / 70px 70px 40px 40px;
+  background:linear-gradient(160deg,#e9f5fc 0%,#d6ecf8 60%,#cbe6f5 100%);
+  overflow:hidden;text-align:center;
+}
+.river__lead{font-family:var(--hand);font-size:1.5rem;color:var(--sea-600);margin:0 !important}
+.river__name{position:relative;font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3rem);line-height:1.2;margin:6px 0 4px !important}
+.river__cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px;position:relative;z-index:1;text-align:left}
+.river__cmp > div,.river__cmp > figure{background:rgba(255,255,255,.7);border-radius:22px;padding:16px 18px;font-size:.95rem;line-height:1.65}
+.river__cmp b{display:block;font-family:var(--serif);color:var(--ink);font-size:1.05rem;margin-bottom:4px}
+
+/* Thẻ lớn (khoá học, sản phẩm, bước) — bo lệch 1 góc
+   <div class="card"><span class="card__tag">Khoá học 1</span><h2 class="card__title">…</h2><p class="card__sub">…</p></div> */
+.card{
+  position:relative;margin:30px 0 34px;padding:34px 30px 30px;
+  border-radius:40px 40px 40px 12px;
+  background:#fff;border:1.5px solid var(--sky-200);box-shadow:var(--shadow-soft);
+}
+.card--alt{border-radius:40px 40px 12px 40px}
+.card__tag{display:inline-block;font-family:var(--hand);font-size:1.35rem;color:var(--gold-ink);margin-bottom:6px}
+.card__title{font-family:var(--serif);font-weight:700;font-size:clamp(1.4rem,3.4vw,1.85rem);line-height:1.3;color:var(--ink);margin-bottom:10px}
+.card__sub{font-style:italic;color:var(--sea-600);margin-bottom:16px !important}
+
+/* Thẻ bước (trang cảm ơn, hướng dẫn) — số tròn vàng bên trái
+   <div class="step"><div class="step__num">1</div><div class="step__body"><div class="step__tag">Bước 1</div><h2 class="step__title">…</h2><p>…</p></div></div> */
+.step{
+  position:relative;display:flex;gap:20px;align-items:flex-start;
+  padding:28px 28px 26px;margin-bottom:22px;
+  border:1.5px solid var(--sky-200);background:#fff;
+  border-radius:40px 40px 40px 12px;box-shadow:var(--shadow-soft);
+}
+.step:nth-of-type(even){border-radius:40px 40px 12px 40px}
+.step__num{width:52px;height:52px;font-size:1.5rem}
+.step__body{flex:1;min-width:0}
+.step__tag{font-family:var(--hand);font-size:1.3rem;color:var(--gold-ink);line-height:1.2}
+.step__title{font-family:var(--serif);font-weight:700;font-size:clamp(1.25rem,3vw,1.5rem);color:var(--ink);line-height:1.35;margin:2px 0 10px}
+.step p{margin-bottom:12px;font-size:.98rem;line-height:1.75}
+
+/* Ẩn dụ / ví dụ nhỏ có icon tròn */
+.metaphor{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:16px 18px;background:var(--sky-50);border-radius:20px;font-size:.97rem}
+.metaphor__icon{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sky-200);display:grid;place-items:center}
+.metaphor b{color:var(--ink);font-family:var(--serif);font-size:1.08rem;display:block}
+
+/* Tiêu đề có số thứ tự viên thuốc — <div class="detail-head"><span class="detail-head__no">Khoá 1</span><h3>…</h3></div> */
+.detail-head{display:flex;align-items:center;gap:16px;margin:10px 0 22px}
+.detail-head__no{flex:none;font-family:var(--hand);font-size:1.25rem;color:#fff;background:linear-gradient(135deg,var(--sea-400),var(--sea-600));padding:6px 16px 8px;border-radius:999px}
+.detail-head h3{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.6rem);color:var(--ink);line-height:1.3}
+
+/* Danh sách bài học có ngôi sao vàng — <ul class="lessons"><li><b>Tiêu đề</b>Mô tả</li></ul> */
+.lessons{list-style:none;margin:0 0 30px;display:grid;gap:14px}
+.lessons li{
+  position:relative;padding:18px 20px 18px 60px;
+  background:linear-gradient(100deg,var(--sky-50),#fff);
+  border-radius:24px;border:1px solid var(--sky-100);line-height:1.7;font-size:.98rem;
+}
+.lessons li::before{
+  content:"";position:absolute;left:20px;top:22px;width:24px;height:24px;
+  background:radial-gradient(circle,#fff6cf 0%,var(--gold) 45%,transparent 72%);clip-path:var(--star);
+}
+.lessons li b{display:block;font-family:var(--serif);font-weight:600;font-size:1.14rem;line-height:1.45;color:var(--ink);margin-bottom:4px}
+
+/* Hộp "Phù hợp với bạn nếu…" có dấu tick — <div class="fit"><p class="fit__title">…</p><ul><li>…</li></ul></div> */
+.fit{margin:8px 0 10px;padding:26px 26px 18px;border-radius:30px;background:linear-gradient(150deg,#fffaf0,#fff6e0);border:1px dashed rgba(227,178,60,.55)}
+.fit__title{font-family:var(--hand);font-size:1.6rem;color:var(--gold-ink);margin-bottom:8px !important;line-height:1.2}
+.fit ul{list-style:none;display:grid;gap:8px}
+.fit li{position:relative;padding-left:32px;line-height:1.6}
+.fit li::before{
+  content:"";position:absolute;left:0;top:.3em;width:20px;height:20px;border-radius:50%;
+  background:var(--sea-500) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;
+}
+
+/* Lưới ô nhỏ 2 cột (hình thức, quyền lợi…) — <div class="ways"><div class="way"><div class="way__icon">svg</div><b>…</b>…</div></div> */
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:24px 0 20px}
+.way{background:#fff;border:1px solid var(--sky-200);border-radius:26px;padding:18px 18px 16px;font-size:.95rem;line-height:1.6}
+.way__icon{width:40px;height:40px;border-radius:14px;background:var(--sky-100);display:grid;place-items:center;margin-bottom:10px}
+.way b{display:block;color:var(--ink);font-family:var(--serif);font-size:1.05rem;margin-bottom:2px;line-height:1.4}
+
+/* Ghi chú nhỏ viền xanh trái */
+.note{font-size:.95rem;background:var(--sky-100);border-radius:18px;padding:14px 18px;border-left:4px solid var(--sea-400)}
+
+/* Dải viên thuốc nối bằng mũi tên (hành trình, mốc thời gian) */
+.timeline{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 26px}
+.timeline span{font-family:var(--serif);font-size:.95rem;color:var(--ink);background:#fff;border:1px solid var(--sky-200);border-radius:999px;padding:6px 16px}
+.timeline span.arrow{border:none;background:none;padding:6px 0;color:var(--sea-400)}
+
+/* Lịch khai giảng / sự kiện — viền nét đứt
+   <div class="sched"><p class="sched__title">…</p>
+     <div class="sched__row"><div class="sched__course"><span>Khoá 1</span>Tên</div><div class="sched__date">Tối thứ 5<b>24/12</b></div></div>
+     <ul class="sched__notes"><li>…</li></ul></div> */
+.sched{margin:34px 0 10px;padding:28px 28px 24px;border-radius:30px;background:var(--sky-50);border:1.5px dashed var(--sea-400)}
+.sched__title{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.3rem;color:var(--ink);margin-bottom:14px !important}
+.sched__title svg{color:var(--sea-600)}
+.sched__row{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:14px 18px;margin-bottom:10px}
+.sched__course{font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1.4}
+.sched__course span{display:block;font-family:var(--hand);font-weight:600;font-size:1.15rem;color:var(--gold-ink)}
+.sched__date{text-align:right;font-size:.9rem;color:var(--ink-mute);white-space:nowrap;line-height:1.3}
+.sched__date b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--sea-600)}
+.sched__notes{list-style:none;margin:16px 0 6px;display:grid;gap:8px;font-size:.95rem;line-height:1.65}
+.sched__notes li{position:relative;padding-left:22px}
+.sched__notes li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold);font-size:.9rem}
+.sched__cta{text-align:center;margin-top:20px}
+
+/* ════════════ 8. GIÁ ════════════
+   <div class="prices">
+     <button class="price"><div><div class="price__name">…</div><div class="price__desc">…</div></div><div class="price__val">3.690.000đ</div></button>
+     <button class="price price--combo"><span class="price__badge price__badge--blue">trọn gói</span>…</button>
+     <button class="price price--best"><span class="price__badge">kèm riêng</span>…</button>
+   </div>
+   Giá gốc gạch: <p class="was">Giá trị thật <span class="was__num">12 triệu</span></p> */
+.prices{display:grid;gap:16px;margin:30px 0}
+.price{
+  position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:22px 26px;background:#fff;border:1.5px solid var(--sky-200);border-radius:30px;
+  cursor:pointer;transition:transform .3s, box-shadow .3s, border-color .3s;
+  text-align:left;font:inherit;color:inherit;width:100%;
+}
+.price:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(47,128,181,.55);border-color:var(--sea-400)}
+.price__name{font-family:var(--serif);font-weight:600;font-size:1.12rem;color:var(--ink);line-height:1.4}
+.price__desc{font-size:.88rem;color:var(--ink-mute);line-height:1.5;margin-top:2px}
+.price__val{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--sea-600);white-space:nowrap}
+.price--combo{border:2.5px solid var(--sea-600);box-shadow:0 0 0 5px rgba(74,159,208,.14)}
+.price--best{border:2px solid var(--gold);background:linear-gradient(135deg,#fffdf5,#fff6dc);box-shadow:0 0 0 6px rgba(246,220,142,.25)}
+.price--best .price__val{color:var(--gold-ink)}
+.price__badge{
+  position:absolute;top:-13px;left:24px;
+  font-family:var(--hand);font-size:1.05rem;
+  background:var(--gold);color:#fff;padding:1px 14px 3px;border-radius:999px;box-shadow:0 0 14px var(--gold-glow);
+}
+.price__badge--blue{background:var(--sea-600);box-shadow:0 6px 14px -6px rgba(47,128,181,.8)}
+.was{text-align:center;margin:10px 0 26px !important;font-family:var(--serif);font-size:clamp(1.2rem,3vw,1.5rem);line-height:1.6;color:var(--ink)}
+.was__num{display:inline-block;isolation:isolate;margin:0 .15em;font-weight:700;font-size:1.6em;color:var(--sea-600);position:relative}
+.was__num::after{content:"";position:absolute;left:-4%;right:-4%;bottom:.05em;height:.28em;z-index:-1;background:rgba(246,220,142,.8);border-radius:4px}
+
+/* ════════════ 9. NÚT & LIÊN KẾT ════════════
+   <div class="cta-wrap"><a class="btn" href="#">Giữ chỗ tham gia khoá học →</a></div>
+   Liên kết nhẹ: <a class="link-soft" href="#">…</a> */
+.cta-wrap{text-align:center;margin:40px 0 18px}
+.btn{
+  position:relative;display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--serif);font-weight:600;font-size:1.15rem;
+  color:#fff;text-decoration:none;padding:18px 40px 19px;
+  border:none;border-radius:999px;cursor:pointer;
+  background:linear-gradient(120deg,var(--sea-500),var(--sea-600));
+  box-shadow:0 14px 30px -12px rgba(47,128,181,.7);
+  overflow:hidden;transition:transform .3s, box-shadow .3s;
+}
+.btn::after{ /* vệt sáng vàng chạy qua */
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,240,190,.55),transparent);
+  transform:skewX(-20deg);animation:sweep 4.5s ease-in-out infinite;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(47,128,181,.8)}
+.btn:disabled{opacity:.7;cursor:wait}
+.btn .spark{width:16px;height:16px;fill:var(--gold-soft)}
+.btn--block{width:100%;justify-content:center}
+.btn--small{padding:12px 24px 13px;font-size:1rem}
+.link-soft{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--serif);font-style:italic;font-size:1.02rem;
+  color:var(--sea-600);text-decoration:none;border-bottom:1px dashed var(--sea-400);
+}
+.link-soft:hover{color:var(--ink)}
+
+/* ════════════ 10. CHỮ KÝ & CHÂN TRANG ════════════
+   <div class="sign"><div class="sign__hello">Thân thương,</div><div class="sign__name">Sora</div></div>
+   <footer class="foot"><div class="waves">…</div><p class="foot__ps">P.S. …</p><a class="btn">…</a><p class="foot__copy">© …</p></footer> */
+.sign{margin-top:50px;text-align:right}
+.sign__hello{font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:1.08rem}
+.sign__name{font-family:var(--hand);font-size:3.4rem;line-height:1;color:var(--sea-600);display:inline-block;margin-top:6px;position:relative}
+.sign__name::after{
+  content:"";position:absolute;right:-26px;top:-6px;width:22px;height:22px;
+  background:radial-gradient(circle,#fff6cf 0%,var(--gold) 45%,transparent 72%);clip-path:var(--star);
+  animation:twinkle 2.8s ease-in-out infinite;
+}
+.foot{
+  position:relative;text-align:center;padding:120px 20px 50px;
+  background:linear-gradient(180deg,var(--sky-50),#cfe8f6);
+  overflow:hidden;font-size:.9rem;color:var(--ink-mute);
+}
+.foot .waves{top:-2px;bottom:auto;height:110px;transform:scaleY(-1)}
+.foot__ps{font-family:var(--hand);font-size:1.7rem;color:var(--sea-600);margin-bottom:22px;position:relative;z-index:3}
+.foot .btn{z-index:3}
+.foot__copy{margin-top:46px;position:relative;z-index:3}
+
+/* ════════════ 11. POPUP & FORM ════════════
+   <div class="modal" id="m"><div class="modal__box">
+     <button class="modal__close" aria-label="Đóng">×</button>
+     <p class="modal__hi">Chào bạn,</p><h2 class="modal__title">…</h2><p class="modal__sub">…</p>
+     <label class="f-label">Họ tên</label><input class="f-input">
+     <button class="btn btn--block">Gửi →</button>
+   </div></div>
+   Mở/đóng: thêm/bỏ class "is-open" trên .modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:18px;
+  background:rgba(29,58,85,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;
+}
+.modal.is-open{opacity:1;visibility:visible}
+.modal__box{
+  position:relative;width:100%;max-width:520px;max-height:92vh;overflow:auto;
+  background:var(--paper);border-radius:34px;padding:38px 30px 30px;
+  box-shadow:0 40px 90px -30px rgba(29,58,85,.6);
+  transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.modal.is-open .modal__box{transform:none}
+.modal__close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:none;background:var(--sky-100);color:var(--ink);cursor:pointer;font-size:1.4rem;line-height:1}
+.modal__close:hover{background:var(--sky-200)}
+.modal__hi{font-family:var(--hand);font-size:1.5rem;color:var(--sea-600);line-height:1.2}
+.modal__title{font-family:var(--serif);font-size:1.55rem;color:var(--ink);line-height:1.3;margin:4px 0 6px}
+.modal__sub{font-size:.92rem;color:var(--ink-mute);line-height:1.6;margin-bottom:20px}
+.modal__fine{font-size:.82rem;color:var(--ink-mute);text-align:center;margin-top:12px;line-height:1.5}
+.modal .btn{width:100%;justify-content:center;margin-top:22px}
+.modal [hidden]{display:none !important}
+.f-label{display:block;font-weight:500;color:var(--ink);font-size:.92rem;margin:16px 0 8px}
+.f-input,.f-text{
+  width:100%;font:inherit;font-size:1rem;color:var(--ink);
+  padding:13px 18px;border-radius:16px;border:1.5px solid var(--sky-200);background:#fff;
+  transition:border-color .2s, box-shadow .2s;
+}
+.f-text{min-height:80px;resize:vertical;border-radius:18px}
+.f-input:focus,.f-text:focus{outline:none;border-color:var(--sea-500);box-shadow:0 0 0 4px rgba(74,159,208,.15)}
+.is-error{border-color:#e07a6b !important;background:#fff6f4 !important}
+.f-err{display:none;color:#c55b4b;font-size:.85rem;margin-top:12px}
+.f-err.show{display:block}
+/* Lựa chọn dạng thẻ radio — <label class="pkg"><input type="radio" name="p"><span>Tên <i>Giá</i></span></label> */
+.pkgs{display:grid;gap:8px}
+.pkg{position:relative;display:block;cursor:pointer}
+.pkg input{position:absolute;opacity:0;pointer-events:none}
+.pkg span{
+  display:flex;justify-content:space-between;gap:10px;align-items:center;
+  padding:12px 16px;border-radius:18px;border:1.5px solid var(--sky-200);background:#fff;
+  font-size:.93rem;line-height:1.4;color:var(--ink);transition:border-color .2s,background .2s;
+}
+.pkg span i{font-style:normal;font-family:var(--serif);font-weight:700;color:var(--sea-600);white-space:nowrap}
+.pkg input:checked + span{border-color:var(--sea-500);background:var(--sky-100);box-shadow:0 0 0 3px rgba(74,159,208,.15)}
+.pkg input:focus-visible + span{outline:2px solid var(--sea-500);outline-offset:2px}
+/* Chấm bước 1 — 2 */
+.steps{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.steps__dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:600;background:var(--sky-100);color:var(--ink-mute)}
+.steps__dot.is-on{background:var(--sea-500);color:#fff;box-shadow:0 0 0 4px rgba(74,159,208,.18)}
+.steps__line{width:40px;height:2px;border-radius:2px;background:var(--sky-200)}
+/* Thanh toán QR (Sepay) */
+.pay__sum{background:var(--sky-50);border-radius:18px;padding:12px 16px;margin:14px 0;font-size:.9rem}
+.pay__sum div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed var(--sky-200)}
+.pay__sum div:last-child{border:none}
+.pay__sum span{color:var(--ink-mute)}
+.pay__sum b{color:var(--ink);font-weight:600;text-align:right;word-break:break-word}
+.pay__total{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:18px;background:linear-gradient(135deg,#fffdf5,#fff6dc);border:1.5px solid var(--gold-soft);color:var(--ink);font-weight:500}
+.pay__total b{font-family:var(--serif);font-size:1.5rem;color:var(--sea-600)}
+.pay__qr{width:min(100%,280px);margin:0 auto 16px;border-radius:18px;overflow:hidden;border:1.5px solid var(--sky-200);background:#fff;aspect-ratio:1/1.12}
+.pay__qr img{width:100%;height:100%;object-fit:contain}
+.pay__bank{width:100%;border-collapse:collapse;font-size:.9rem;margin-bottom:14px}
+.pay__bank td{padding:8px 4px;border-bottom:1px solid var(--sky-100);vertical-align:middle}
+.pay__bank td:first-child{color:var(--ink-mute);width:38%}
+.pay__bank td:last-child{color:var(--ink);font-weight:600}
+.pay__ref{color:var(--gold-ink);font-family:var(--serif);font-size:1.05rem;letter-spacing:.03em}
+.copy{margin-left:6px;font:inherit;font-size:.75rem;font-weight:500;color:var(--sea-600);background:var(--sky-100);border:none;border-radius:999px;padding:3px 10px;cursor:pointer}
+.pay__status{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px;border-radius:16px;background:var(--sky-50);color:var(--sea-600);font-size:.92rem;font-weight:500}
+.pay__status--ok{background:#ecf9f0;color:#1f8a4c}
+.spinner{width:16px;height:16px;border-radius:50%;border:2.5px solid var(--sky-200);border-top-color:var(--sea-500);animation:spin .9s linear infinite}
+
+/* ════════════ 12. HIỆU ỨNG ════════════ */
+/* Thêm class "reveal" để khối hiện dần khi cuộn tới (cần script ở đầu file) */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+.snap.reveal.in.snap--l{transform:rotate(-2.2deg)}
+.snap.reveal.in.snap--r{transform:rotate(1.8deg)}
+.snap.reveal.in:hover{transform:rotate(0) scale(1.015)}
+
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@keyframes sweep{0%,60%{left:-60%}100%{left:130%}}
+@keyframes heavy{0%,100%{opacity:1}50%{opacity:.72}}
+@keyframes drop{0%{transform:translateY(-6px);opacity:0}30%{opacity:1}100%{transform:translateY(16px);opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero__greeting,.hero__pre,.hero__title,.hero__scroll{opacity:1}
+}
+
+/* ════════════ 13. MOBILE ════════════ */
+@media (max-width:640px){
+  body{font-size:16px}
+  .br-m{display:inline}
+  .hero{min-height:0;padding:56px 18px 96px}
+  .hero__scroll{margin-top:22px}
+  .hero__pre{margin-bottom:16px}
+  .hero__title .shimmer{margin-top:.4em}
+  .letter{margin-top:-56px;padding:78px 22px 60px;border-radius:28px}
+  .card-paper{padding:46px 20px 40px;border-radius:28px}
+  .river{margin:34px -6px;padding:36px 18px 34px}
+  .river__cmp{grid-template-columns:1fr}
+  .pair{gap:12px}
+  .pair .snap{padding:8px 8px 10px}
+  .pair figcaption{font-size:1.05rem}
+  .tired{padding:30px 20px 24px}
+  .sched{padding:22px 16px 18px;border-radius:24px}
+  .sched__title{font-size:1.15rem}
+  .sched__row{flex-direction:column;align-items:flex-start;gap:6px}
+  .sched__date{text-align:left;display:flex;align-items:baseline;gap:8px}
+  .sched__date b{display:inline}
+  .ways{grid-template-columns:1fr}
+  .two__item{padding:18px;gap:14px}
+  .two__num{width:48px;height:48px;font-size:1.4rem}
+  .card{padding:28px 20px 22px}
+  .step{flex-direction:column;gap:12px;padding:24px 20px 22px}
+  .step__num{width:44px;height:44px;font-size:1.25rem}
+  .lessons li{padding:16px 16px 16px 50px}
+  .lessons li::before{left:15px}
+  .price{padding:20px}
+  .btn{padding:16px 30px 17px;font-size:1.05rem}
+  .modal__box{padding:34px 20px 24px;border-radius:28px}
+  .sign__name{font-size:2.8rem}
+}
