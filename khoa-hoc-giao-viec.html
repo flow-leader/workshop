@@ -18,7 +18,10 @@
   <meta name="twitter:description" content="Hệ Thống Giao Việc Giúp Bạn Giao 1 Lần, Nhân Viên Hiểu Đúng Ngay.">
   <meta name="twitter:image" content="https://www.flowleader.vn/assets/images/khoa-hoc-giao-viec-preview.jpg">
 
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style3.css">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J7VEM7L844"></script>
@@ -30,213 +33,187 @@
   </script>
 
   <style>
-    :root{
-      --ink:#14213d;
-      --muted:#5a6b88;
-      --primary:#024dc2;
-      --primary-dark:#0444bb;
-      --sky:#f0f6fe;
-      --sky-2:#dfedfc;
-      --line:#cfe0f5;
-      --ok:#1f8f52;
-      --fd:'Lora', Georgia, serif;
-      --fb:'Roboto', Arial, sans-serif;
-    }
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    html{scroll-behavior:smooth;}
+    /* Giao diện dùng chung lấy từ style3.css ("Lá thư biển xanh").
+       Ở đây chỉ còn bố cục riêng của trang khoá học. */
     body{
-      font-family:var(--fb);
-      background:#fff;
-      color:var(--ink);
-      -webkit-font-smoothing:antialiased;
-      line-height:1.6;
+      font-size:15px;line-height:1.6;overflow-x:clip;   /* clip để danh sách bài vẫn dính khi cuộn */
+      background:
+        radial-gradient(ellipse 380px 300px at 100% 520px,rgba(246,220,142,.28),transparent 70%),
+        radial-gradient(ellipse 420px 340px at 0% 820px,rgba(179,218,240,.5),transparent 70%),
+        linear-gradient(180deg,#cde7f6 0px,var(--sky-100) 300px,var(--sky-50) 800px);
     }
-    img{display:block;max-width:100%;}
-    a{color:var(--primary);}
 
-    /* ─────────── HEADER (dark) ─────────── */
-    .site-head{
-      background:linear-gradient(180deg,#0e1430,#121936);
-      border-bottom:1px solid rgba(255,255,255,.10);
-      padding:8px 12px;
+    /* ─────────── HEADER ─────────── */
+    .top{
+      position:relative;overflow:hidden;padding:7px 12px 17px;
+      background:
+        radial-gradient(ellipse 40% 120% at 82% 0%,rgba(246,220,142,.55),transparent 70%),
+        linear-gradient(180deg,#f7fcff 0%,#e3f2fb 100%);
     }
-    .site-head__inner{
-      max-width:1320px;margin:0 auto;
+    .top__inner{
+      position:relative;z-index:3;max-width:1320px;margin:0 auto;
       display:flex;align-items:center;justify-content:space-between;gap:14px;
     }
-    .course-title{text-align:left;min-width:0;}
-    .course-title h1{
-      font-family:var(--fd);font-size:clamp(15px,1.7vw,19px);font-weight:700;line-height:1.25;color:#fff;
-    }
-    .course-title p{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:1px;}
-    .brand{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+    .top .waves{height:20px;}
+    .course-title{min-width:0;}
+    .course-title h1{font-family:var(--serif);font-size:clamp(16px,1.8vw,20px);font-weight:700;line-height:1.25;color:var(--ink);}
+    .course-title p{font-family:var(--sans);font-size:12.5px;line-height:1.45;color:var(--ink-soft);}
+    .brand{display:flex;align-items:center;gap:9px;flex-shrink:0;}
     .brand__mark{
-      width:26px;height:26px;border-radius:7px;flex-shrink:0;
-      background:linear-gradient(135deg,#c9a84c,#E2C27A,#f0d898);
-      display:flex;align-items:center;justify-content:center;
-      font-family:var(--fd);font-weight:700;color:#121936;font-size:14px;
+      width:32px;height:32px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;
+      font-family:var(--serif);font-weight:700;font-size:15px;color:#fff;
+      background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+      box-shadow:0 0 0 4px rgba(246,220,142,.35),0 0 18px var(--gold-glow);
     }
-    .brand__name{
-      font-family:var(--fd);font-weight:700;font-size:12px;letter-spacing:.12em;color:#E2C27A;line-height:1.2;
-    }
-    .brand__by{font-size:10px;color:rgba(255,255,255,.5);letter-spacing:.04em;}
+    .brand__name{font-family:var(--serif);font-weight:700;font-size:12px;letter-spacing:.12em;color:var(--gold-ink);line-height:1.2;}
+    .brand__by{font-family:var(--hand);font-size:14px;font-weight:600;color:var(--sea-600);line-height:1.2;}
 
-    /* ─────────── LAYOUT ─────────── */
+    /* ─────────── BỐ CỤC ─────────── */
     .layout{
-      max-width:1320px;margin:0 auto;padding:14px 10px 56px;
-      display:grid;
-      grid-template-columns:300px minmax(0,1fr);
-      gap:16px;
-      align-items:start;
+      max-width:1320px;margin:0 auto;padding:8px 10px 48px;
+      display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start;
     }
-    .panel{
-      background:var(--sky);
-      border:1px solid var(--line);
-      border-radius:14px;
-    }
-    .panel__head{padding:14px 18px;border-bottom:1px solid var(--line);}
-    .panel__head h2{font-family:var(--fd);font-size:15px;font-weight:700;color:var(--ink);}
-    .panel__head span{font-size:12px;color:var(--muted);}
 
-    /* ─────────── PLAYLIST ─────────── */
+    /* ─────────── DANH SÁCH BÀI ─────────── */
+    .panel{
+      background:var(--paper);border:1.5px solid var(--sky-200);
+      border-radius:30px 30px 30px 10px;box-shadow:var(--shadow-soft);overflow:hidden;
+    }
+    .panel__head{padding:14px 20px 12px;border-bottom:1px dashed var(--sky-300);}
+    .panel__head h2{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);}
     .playlist{position:sticky;top:12px;}
     .playlist__scroll{max-height:calc(100vh - 100px);overflow-y:auto;padding:8px;}
     .lesson{
-      display:flex;gap:12px;align-items:center;
-      width:100%;text-align:left;
-      padding:11px 12px;border-radius:11px;
-      background:transparent;border:1px solid transparent;
-      color:var(--ink);font-family:var(--fb);cursor:pointer;
+      display:flex;gap:12px;align-items:center;width:100%;text-align:left;
+      padding:10px 12px;border-radius:20px 20px 20px 6px;
+      background:transparent;border:1.5px solid transparent;
+      color:var(--ink);font-family:var(--sans);cursor:pointer;
       transition:background .15s,border-color .15s;
     }
-    .lesson:hover{background:#e6f0fc;}
-    .lesson.is-active{background:var(--sky-2);border-color:#8db8ee;}
+    .lesson:hover{background:var(--sky-100);}
+    .lesson.is-active{background:linear-gradient(120deg,var(--sky-200),var(--sky-50));border-color:var(--sea-400);}
     .lesson__num{
-      flex-shrink:0;width:26px;height:26px;border-radius:7px;
-      background:#fff;border:1px solid var(--line);
-      display:flex;align-items:center;justify-content:center;
-      color:var(--primary);
+      flex-shrink:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+      background:var(--sky-100);color:var(--sea-600);
     }
-    .lesson__num svg{width:13px;height:13px;display:block;}
-    .lesson.is-active .lesson__num{background:var(--primary);border-color:var(--primary);color:#fff;}
-    .lesson.is-done .lesson__num{background:var(--ok);border-color:var(--ok);color:#fff;}
+    .lesson__num svg{width:12px;height:12px;display:block;margin-left:1px;}
+    .lesson.is-active .lesson__num{
+      color:#fff;background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+      box-shadow:0 0 0 4px rgba(246,220,142,.35),0 0 18px var(--gold-glow);
+    }
     .lesson__body{flex:1;min-width:0;}
-    .lesson__title{font-size:13.5px;line-height:1.4;font-weight:500;color:var(--ink);}
-    .lesson.is-active .lesson__title{font-weight:700;}
+    .lesson__title{font-size:13.5px;line-height:1.45;font-weight:400;color:var(--ink);}
+    .lesson.is-active .lesson__title{font-weight:600;}
 
-    /* ─────────── STAGE ─────────── */
-    .stage{display:flex;flex-direction:column;gap:12px;min-width:0;width:100%;}
+    /* ─────────── VIDEO ─────────── */
+    .stage{display:flex;flex-direction:column;gap:11px;min-width:0;width:100%;}
+    /* video, dòng workbook và khung mời học rộng bằng nhau */
+    .video-wrap,.wb-line,.info-card{width:100%;max-width:clamp(440px,calc((100vh - 300px) * 1.6),100%);}
     .video-wrap{
-      position:relative;width:100%;aspect-ratio:16/10;
-      max-width:clamp(440px,calc((100vh - 300px) * 1.6),100%);
-      background:#000;border-radius:14px;overflow:hidden;
-      border:1px solid var(--line);
+      position:relative;aspect-ratio:16/10;overflow:hidden;
+      background:#000;border:5px solid #fff;border-radius:26px;box-shadow:var(--shadow-paper);
     }
     .video-wrap iframe,.video-wrap video{position:absolute;inset:0;width:100%;height:100%;border:0;}
     .video-empty{
       position:absolute;inset:0;display:flex;flex-direction:column;
       align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;
-      background:radial-gradient(circle at 50% 40%,#f4f9ff,#dfedfc);color:var(--muted);
+      background:linear-gradient(150deg,var(--sky-100),var(--sky-200));color:var(--sea-600);
     }
-    .video-empty svg{width:52px;height:52px;opacity:.55;color:var(--primary);}
-    .video-empty p{font-size:14px;max-width:320px;}
-    .stage__desc{font-size:14.5px;color:var(--muted);line-height:1.7;padding:0 2px;}
+    .video-empty svg{width:52px;height:52px;}
+    .stage__desc{font-size:14.5px;line-height:1.7;padding:0 2px;}
 
-    .stage__nav{display:flex;justify-content:space-between;gap:12px;}
-    .navbtn{
-      display:inline-flex;align-items:center;gap:8px;
-      padding:10px 18px;border-radius:10px;
-      background:#fff;border:1px solid var(--line);
-      color:var(--ink);font-family:var(--fb);font-size:13.5px;font-weight:500;cursor:pointer;
-      transition:background .15s;
-    }
-    .navbtn:hover:not(:disabled){background:var(--sky-2);}
-    .navbtn:disabled{opacity:.4;cursor:not-allowed;}
-    .navbtn--done{background:#e8f7ee;border-color:#9fd8b7;color:var(--ok);}
-    .navbtn--done:hover:not(:disabled){background:#d8f0e2;}
-
-    /* ─────────── INFO BELOW VIDEO ─────────── */
-    .wb-line{font-size:15px;line-height:1.6;color:var(--ink);padding:0 2px;}
-    .wb-line__label{font-weight:700;}
+    /* ─────────── WORKBOOK ─────────── */
+    .wb-line{font-size:14px;line-height:1.7;color:var(--ink);padding:0 6px;}
+    .wb-line__label{font-family:var(--serif);font-weight:700;font-size:15px;}
+    .workbook-link{color:var(--sea-600);font-weight:500;text-decoration:none;border-bottom:1px dashed var(--sea-500);word-break:break-word;}
+    .workbook-link:hover{color:var(--ink);}
     .wb-line details{margin-top:6px;}
-    .wb-line summary{cursor:pointer;font-size:13.5px;color:var(--primary);}
-    .workbook-text{margin-top:8px;font-size:14.5px;color:var(--ink);line-height:1.75;white-space:pre-wrap;
-      background:var(--sky);border:1px solid var(--line);border-radius:12px;padding:14px 16px;}
-    .workbook-link,.call-link,.mastery-link{
-      color:var(--primary);font-weight:500;text-decoration:underline;text-underline-offset:3px;word-break:break-word;
+    .wb-line summary{cursor:pointer;font-size:13.5px;color:var(--sea-600);}
+    .workbook-text{
+      margin-top:8px;font-size:14px;line-height:1.75;white-space:pre-wrap;
+      background:var(--sky-100);border-radius:18px;border-left:4px solid var(--sea-400);padding:14px 18px;
     }
-    .workbook-link:hover,.call-link:hover,.mastery-link:hover{color:var(--primary-dark);}
 
+    /* ─────────── KHUNG MỜI HỌC ─────────── */
     .info-card{
-      background:#fff;
-      border:1px solid var(--line);
-      border-radius:14px;
-      box-shadow:0 4px 18px rgba(2,77,194,.08);
-      padding:6px 20px;
-      font-size:14.5px;line-height:1.6;color:var(--ink);
+      position:relative;overflow:hidden;padding:14px 18px 20px;
+      border-radius:34px 34px 34px 12px;border:1.5px solid var(--sky-300);
+      background:
+        radial-gradient(ellipse 42% 75% at 94% 0%,rgba(246,220,142,.8),transparent 70%),
+        radial-gradient(ellipse 30% 60% at 0% 100%,rgba(246,220,142,.45),transparent 70%),
+        linear-gradient(160deg,#fff 0%,var(--sky-100) 55%,#cde7f6 100%);
+      box-shadow:var(--shadow-soft);color:var(--ink);
     }
-    .info-row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;}
-    .info-row+.info-row{border-top:1px dashed var(--line);}
-    .info-ic{
-      flex-shrink:0;width:32px;height:32px;border-radius:50%;
-      background:var(--sky-2);color:var(--primary);
-      display:flex;align-items:center;justify-content:center;
+    .info-card::after{ /* gợn sóng đáy khung */
+      content:"";position:absolute;left:0;right:0;bottom:0;height:22px;pointer-events:none;
+      background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 30' preserveAspectRatio='none'%3E%3Cpath d='M0 16 C 70 2 140 30 220 16 S 370 2 450 16 S 600 30 680 16 S 760 6 800 12 V30 H0Z' fill='%23b3daf0' fill-opacity='.65'/%3E%3C/svg%3E") no-repeat center/100% 100%;
     }
-    .info-ic svg{width:17px;height:17px;}
-    .info-row p{flex:1;min-width:0;}
-    .info-card strong{color:var(--ink);}
-    .info-card mark{
-      background:#ffe98a;
-      color:var(--ink);font-weight:700;padding:1px 4px;border-radius:4px;
-      -webkit-box-decoration-break:clone;box-decoration-break:clone;
+    .info-card__lead{position:relative;z-index:1;font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.55;text-align:center;}
+    .info-card__lead em{color:var(--sea-600);font-style:italic;}
+    .info-card__lead .mark{font-weight:700;white-space:nowrap;}
+    .info-card__row{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;}
+    .course-tile{
+      flex:3 1 220px;align-self:stretch;display:flex;align-items:center;gap:12px;
+      background:#fff;border:1.5px solid var(--sky-200);border-radius:24px 24px 24px 8px;padding:7px 12px;
     }
+    .course-tile + .course-tile{border-radius:24px 24px 8px 24px;}
+    .course-tile__num{
+      flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+      font-family:var(--serif);font-size:18px;font-weight:700;color:#fff;
+      background:radial-gradient(circle at 30% 30%,#f9e3a0,var(--gold) 70%);
+      box-shadow:0 0 0 4px rgba(246,220,142,.35),0 0 18px var(--gold-glow);
+    }
+    .course-tile small{display:block;font-family:var(--hand);font-size:17px;font-weight:700;color:var(--gold-ink);line-height:1.2;}
+    .course-tile b{display:block;font-family:var(--serif);font-size:14px;font-weight:600;line-height:1.4;}
+    .cta-btn{flex:1 0 auto;justify-content:center;padding:15px 24px 16px;font-size:16px;}
 
-    /* ─────────── FOOTER (dark) ─────────── */
-    .site-foot{
-      border-top:1px solid rgba(255,255,255,.10);
-      background:linear-gradient(180deg,#121936,#0e1430);
-      padding:26px 20px 34px;
-      text-align:center;
-    }
-    .site-foot p{font-size:13.5px;color:rgba(255,255,255,.7);line-height:1.7;}
-    .site-foot p.site-foot__help{font-size:15.5px;color:rgba(255,255,255,.85);}
-    .site-foot a{color:#E2C27A;text-decoration:underline;text-underline-offset:2px;}
-    .site-foot a:hover{color:#f0d898;}
-    .site-foot__copy{margin-top:8px;font-size:11.5px;color:rgba(255,255,255,.4)!important;font-family:var(--fd);letter-spacing:.08em;}
+    /* ─────────── FOOTER ─────────── */
+    .foot{padding:58px 20px 30px;}
+    .foot .waves{height:40px;}
+    .foot .foot__ps{font-family:var(--sans);font-size:15.5px;line-height:1.7;color:var(--ink);margin-bottom:0;}
+    .foot__ps a{color:var(--gold-ink);}
+    .foot .foot__copy{margin-top:10px;font-family:var(--serif);font-size:12px;letter-spacing:.08em;}
 
-    /* ─────────── MOBILE PLAYLIST TOGGLE ─────────── */
+    /* ─────────── DANH SÁCH BÀI TRÊN ĐIỆN THOẠI ─────────── */
     .mob-toggle{display:none;}
 
-    /* ─────────── RESPONSIVE ─────────── */
     @media (max-width:900px){
       .layout{grid-template-columns:minmax(0,1fr);gap:14px;}
       .stage{grid-column:1;grid-row:1;}
-      .video-wrap{max-width:none;}
+      .video-wrap,.wb-line,.info-card{max-width:none;}
+      .video-wrap{border-width:4px;border-radius:20px;}
       .playlist{grid-column:1;grid-row:2;position:static;}
       .playlist__scroll{max-height:none;}
       .playlist.is-collapsed .playlist__scroll{display:none;}
       .mob-toggle{
         display:flex;align-items:center;justify-content:space-between;width:100%;
-        padding:16px 18px;background:none;border:0;color:var(--ink);cursor:pointer;font-family:var(--fd);
-        font-size:15px;font-weight:700;
+        padding:16px 20px;background:none;border:0;color:var(--ink);cursor:pointer;
+        font-family:var(--serif);font-size:15px;font-weight:700;
       }
       .mob-toggle svg{transition:transform .2s;}
       .playlist.is-collapsed .mob-toggle svg{transform:rotate(-90deg);}
       .panel__head.is-mobhead{display:none;}
-      .info-card{padding:18px 18px;}
-      .stage-block{padding:16px 16px;}
-      .info-card{padding:4px 14px;}
+      .info-card{padding:20px 14px 26px;border-radius:28px 28px 28px 10px;}
+      .info-card__lead{padding:0 10px;}
+      .course-tile,.cta-btn{flex-basis:100%;}
       .brand__name{font-size:10.5px;letter-spacing:.08em;}
-      .brand__by{font-size:9.5px;}
-      .site-head__inner{align-items:flex-start;}
+      .brand__by{font-size:13px;}
+      .foot .foot__ps{font-size:15px;}
+      .top__inner{align-items:flex-start;}
     }
   </style>
 </head>
 <body>
 
   <!-- ═══════════ HEADER ═══════════ -->
-  <header class="site-head">
-    <div class="site-head__inner">
+  <header class="top">
+    <div class="sparkles" aria-hidden="true">
+      <span class="spk" style="left:38%;top:14%;width:12px;height:12px"></span>
+      <span class="spk" style="left:55%;top:48%;width:9px;height:9px;animation-delay:1.2s"></span>
+      <span class="spk" style="left:70%;top:18%;width:15px;height:15px;animation-delay:2.1s"></span>
+      <span class="spk" style="left:79%;top:52%;width:8px;height:8px;animation-delay:.6s"></span>
+    </div>
+    <div class="top__inner">
       <div class="course-title">
         <h1>Khoá Học Giao Việc Hiệu Quả Trong 7 Ngày</h1>
         <p>10 video bài học · Học theo tốc độ riêng · Áp dụng ngay</p>
@@ -248,6 +225,11 @@
           <div class="brand__by">by Sora Flow</div>
         </div>
       </div>
+    </div>
+    <div class="waves" aria-hidden="true">
+      <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+      <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+      <svg class="w3" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#cde7f6" d="M0 100 C 200 50 520 150 720 100 S 1240 50 1440 100 S 1960 150 2160 100 S 2680 50 2880 100 V220 H0Z"/></svg>
     </div>
   </header>
 
@@ -276,18 +258,17 @@
         <span class="wb-line__label">Link Workbook:</span> <span id="workbookSlot"></span>
       </div>
 
-      <!-- Mời đặt cuộc gọi + giới thiệu Mastery (below video) -->
+      <!-- Mời tìm hiểu 2 khoá học (below video) -->
       <div class="info-card" id="callCard">
-        <div class="info-row">
-          <span class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-          <p><strong>Bạn muốn nhận góp ý trực tiếp từ Sora về vấn đề cụ thể của bạn trong giao việc và làm Team Lead?</strong><br>
-            Hãy làm bài tập và đăng ký cuộc gọi 1-1 miễn phí với Sora tại đây:
-            <a class="call-link" href="https://calendly.com/sora-flowleader/cuoc-goi" target="_blank" rel="noopener">https://calendly.com/sora-flowleader/cuoc-goi</a></p>
-        </div>
-        <div class="info-row">
-          <span class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg></span>
-          <p>Nếu sau khi học bạn muốn được Sora đồng hành trực tiếp trong <mark>12 Tuần Để Trở Thành Team Lead Truyền Cảm Hứng - Đội Ngũ Đồng Lòng - Cấp Trên Tin Tưởng</mark>, bạn có thể tìm hiểu thêm chương trình Flow Leader Mastery tại đây:
-            <a class="mastery-link" href="https://www.flowleader.vn/12-tuan-mastery" target="_blank" rel="noopener">https://www.flowleader.vn/12-tuan-mastery</a></p>
+        <i class="spk" style="top:12px;right:16px;" aria-hidden="true"></i>
+        <i class="spk" style="top:30px;right:34px;width:9px;height:9px;animation-delay:1.1s;" aria-hidden="true"></i>
+        <i class="spk" style="top:14px;left:18px;width:11px;height:11px;animation-delay:2s;" aria-hidden="true"></i>
+        <p class="info-card__lead">Nếu bạn muốn trở thành một Team Lead <em>dễ dàng, hiệu quả và sống động</em>, hãy tìm hiểu ngay <span class="mark">2 khoá học cùng Sora</span> tại đây:</p>
+        <div class="info-card__row">
+          <div class="course-tile"><span class="course-tile__num" aria-hidden="true">1</span><div><small>Khoá học 1</small><b>Xây dựng hệ thống nhân sự chạy chủ động</b></div></div>
+          <div class="course-tile"><span class="course-tile__num" aria-hidden="true">2</span><div><small>Khoá học 2</small><b>Dẫn dắt con người bằng Nội tâm</b></div></div>
+          <a class="btn cta-btn" href="https://www.flowleader.vn" target="_blank" rel="noopener">Tìm hiểu tại đây
+            <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z"/></svg></a>
         </div>
       </div>
     </section>
@@ -295,12 +276,16 @@
   </main>
 
   <!-- ═══════════ FOOTER ═══════════ -->
-  <footer class="site-foot">
-    <p class="site-foot__help">
+  <footer class="foot">
+    <div class="waves" aria-hidden="true">
+      <svg class="w1" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#b3daf0" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 S 1920 180 2160 120 S 2640 60 2880 120 V220 H0Z"/></svg>
+      <svg class="w2" viewBox="0 0 2880 220" preserveAspectRatio="none"><path fill="#d3eaf7" d="M0 110 C 300 170 420 50 720 110 S 1140 170 1440 110 S 1860 50 2160 110 S 2580 170 2880 110 V220 H0Z"/></svg>
+    </div>
+    <p class="foot__ps">
       Sora luôn sẵn sàng hỗ trợ bạn. Vui lòng liên hệ với Sora qua
       <a href="https://www.facebook.com/profile.php?id=61575346547617" target="_blank" rel="noopener">Fanpage</a> nhé.
     </p>
-    <p class="site-foot__copy">FLOW LEADER™ · by Sora Flow</p>
+    <p class="foot__copy">FLOW LEADER™ · by Sora Flow</p>
   </footer>
 
   <script>
@@ -312,7 +297,7 @@
      • workbookTitle  : tên bài tập hiển thị trên dòng đó
      • workbookLink   : nếu có → tên bài tập thành hyperlink; nếu để "" → chỉ hiện chữ
      • workbookDetail : (tuỳ chọn) hướng dẫn chi tiết, hiện khi bấm "Xem hướng dẫn"
-     • showCall       : true = hiện khung mời đặt cuộc gọi + Mastery · false = ẩn
+     • showCall       : true = hiện khung mời tìm hiểu 2 khoá học · false = ẩn
      ══════════════════════════════════════════════════════════ */
   const LESSONS = [
     {
@@ -539,7 +524,7 @@
   }
 
   /* ─────────── GOOGLE ANALYTICS EVENT TRACKING ───────────
-     Bắt sự kiện bấm nút Workbook và nút Đặt cuộc gọi ở TẤT CẢ các bài.
+     Bắt sự kiện bấm link Workbook và nút Tìm hiểu 2 khoá học ở TẤT CẢ các bài.
      Dùng event delegation trên document nên hoạt động cả với nút
      workbook được render lại mỗi lần đổi bài. */
   function trackClick(eventName, extra) {
@@ -557,14 +542,9 @@
       trackClick('click_workbook', { link_url: wbLink.href });
       return;
     }
-    const callLink = e.target.closest('.call-link');
-    if (callLink) {
-      trackClick('click_book_call', { link_url: callLink.href });
-      return;
-    }
-    const masteryLink = e.target.closest('.mastery-link');
-    if (masteryLink) {
-      trackClick('click_mastery', { link_url: masteryLink.href });
+    const ctaBtn = e.target.closest('.cta-btn');
+    if (ctaBtn) {
+      trackClick('click_khoa_hoc', { link_url: ctaBtn.href });
     }
   });
 
