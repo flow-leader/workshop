@@ -529,8 +529,11 @@ a{color:var(--sea-600)}
   box-shadow:0 16px 40px -28px rgba(47,128,181,.5);
   animation:rise .6s ease both;
 }
-.calbox__frame{position:relative;min-height:1060px;border-radius:22px;overflow:hidden}
-.calbox__frame .calendly-inline-widget{position:relative;z-index:1;min-width:280px;height:1060px}
+.calbox__frame{position:relative;min-height:320px;border-radius:22px;overflow:hidden;background:#fff}
+.calbox__frame .calendly-inline-widget{position:relative;z-index:1;min-width:0;height:660px;background:#fff;transition:height .3s}
+.calbox__frame .calendly-inline-widget iframe{display:block;width:1px !important;min-width:100% !important} /* iPhone Safari: giữ lịch đúng bề ngang màn hình */
+.calbox.is-ready .calendly-inline-widget{margin-bottom:-60px} /* cắt phần trống Calendly chừa sẵn ở đáy */
+.calbox.is-ready .calbox__loading{display:none}
 .calbox__loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--sea-600);font-size:.92rem}
 .calbox__alt{margin:8px 0 4px !important;text-align:center;font-size:.85rem;color:var(--ink-mute)}
 .askcall.is-open{border-radius:30px 30px 0 0;margin-bottom:0}
@@ -876,7 +879,10 @@ a{color:var(--sea-600)}
   .seat{margin-top:4px}
   .seat__box{min-width:40px;height:40px}
   .seat__num{font-size:1.3rem}
-  .calbox{padding:6px}
+  /* Calendly cần khung rộng tối thiểu ~320px, nên trên điện thoại cho khung lịch tràn ra sát mép thư */
+  .calbox{padding:0;margin-left:-22px;margin-right:-22px;border-radius:0 0 24px 24px}
+  .calbox__frame{border-radius:0 0 22px 22px}
+  .askcall.is-open{margin-left:-22px;margin-right:-22px;border-radius:24px 24px 0 0;padding-left:28px;padding-right:28px}
   .askcall{flex-direction:column;gap:12px;padding:22px 18px}
   .askcall__icon{width:44px;height:44px}
   .btn-line{white-space:normal;text-align:center}
@@ -1505,6 +1511,7 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
       var w = document.createElement('div');
       w.className = 'calendly-inline-widget';
       w.setAttribute('data-url', CAL_URL + '?hide_gdpr_banner=1&primary_color=2f80b5&text_color=1d3a55');
+      w.setAttribute('data-resize', 'true');   // khung tự co giãn theo nội dung lịch
       box.querySelector('.calbox__frame').appendChild(w);
       var sc = document.createElement('script');
       sc.src = 'https://assets.calendly.com/assets/external/widget.js'; sc.async = true;
@@ -1532,7 +1539,14 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
     window.addEventListener('hashchange', function(){ if (location.hash === '#dat-lich') open(true); });
     /* Khách đặt lịch xong → ghi nhận Schedule trên Pixel */
     window.addEventListener('message', function(e){
-      if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled' && window.fbq) fbq('track', 'Schedule');
+      if (e.origin !== 'https://calendly.com' || !e.data || !e.data.event) return;
+      box.classList.add('is-ready');            // lịch đã hiện → ẩn chữ "Đang mở lịch…"
+      var w = box.querySelector('.calendly-inline-widget');
+      if (e.data.event === 'calendly.page_height' && w && e.data.payload && e.data.payload.height){
+        var h = parseInt(e.data.payload.height, 10);
+        if (h > 200) w.style.height = (h + 4) + 'px';   // vừa khít nội dung, không thừa khoảng trắng
+      }
+      if (e.data.event === 'calendly.event_scheduled' && window.fbq) fbq('track', 'Schedule');
     });
   })();
 
