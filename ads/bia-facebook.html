@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ảnh bìa Facebook · Team Lead</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sea-400:#7dbde0;--sea-600:#2f80b5;--ink:#1d3a55;
+  --gold:#e3b23c;--gold-soft:#f6dc8e;--gold-glow:rgba(240,196,80,.55);
+  --serif:'Lora',Georgia,serif;--hand:'Dancing Script',cursive;
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:820px;height:312px;overflow:hidden;background:#cde7f6}
+body{-webkit-font-smoothing:antialiased}
+.cover{position:relative;width:820px;height:312px;overflow:hidden}
+.photo{position:absolute;left:-30px;top:-70px;width:900px;height:auto}
+/* làm dịu vùng trời bên phải để chữ nổi */
+.veil{position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 52% 80% at 80% 50%, rgba(255,253,245,.86) 0%, rgba(245,251,255,.62) 55%, transparent 85%),
+    linear-gradient(90deg, transparent 42%, rgba(245,251,255,.35) 60%, rgba(245,251,255,.5) 100%)}
+.glow{position:absolute;left:640px;top:156px;width:340px;height:240px;margin:-120px 0 0 -170px;border-radius:50%;
+  background:radial-gradient(ellipse, rgba(255,246,210,.75), rgba(246,220,142,.25) 45%, transparent 70%)}
+
+.text{position:absolute;right:42px;top:0;bottom:0;width:340px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.lead{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:36px;line-height:1.1;letter-spacing:-.01em}
+.lead .mark{padding:0 .1em;background:linear-gradient(180deg,transparent 60%,rgba(246,220,142,.95) 60%,rgba(246,220,142,.95) 92%,transparent 92%)}
+.trio{margin-top:14px;display:flex;flex-direction:column;align-items:center;gap:0}
+.trio b{font-family:var(--serif);font-style:italic;font-weight:700;font-size:44px;line-height:1.12;padding:0 6px 2px 0;
+  background:linear-gradient(180deg,#c99420 0%,#a8740c 55%,#8a5a06 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1.5px 0 rgba(255,255,255,.95)) drop-shadow(0 4px 8px rgba(138,90,6,.2))}
+.trio i{width:12px;height:12px;display:block;clip-path:var(--star);background:linear-gradient(135deg,var(--sea-400),var(--sea-600));margin:1px 0}
+
+.spk{position:absolute;background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:var(--star);filter:drop-shadow(0 0 4px var(--gold-glow))}
+</style>
+</head>
+<body>
+<div class="cover">
+  <img class="photo" src="../assets/images/og-workshop-record.jpg" alt="">
+  <div class="veil"></div>
+  <div class="glow"></div>
+  <span class="spk" style="left:785px;top:30px;width:16px;height:16px"></span>
+  <span class="spk" style="left:790px;top:250px;width:20px;height:20px"></span>
+  <div class="text">
+    <div class="lead">Giúp <span class="mark">Team Lead</span></div>
+    <div class="trio"><b>Dễ dàng</b><i></i><b>Hiệu quả</b><i></i><b>Sống động</b></div>
+  </div>
+</div>
+</body>
+</html>

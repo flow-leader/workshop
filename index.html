@@ -505,6 +505,36 @@ a{color:var(--sea-600)}
 }
 .seat__num.tick{transform:translateY(-3px) scale(1.12)}
 .seat.is-full{font-size:.88rem;color:var(--sea-600);font-family:var(--serif);font-style:italic}
+.askcall{
+  display:flex;gap:18px;align-items:flex-start;
+  margin:22px 0 10px;padding:24px 26px;
+  border-radius:30px 30px 30px 10px;
+  background:linear-gradient(135deg,#fff,var(--sky-50));
+  border:1.5px solid var(--sky-200);box-shadow:0 16px 40px -28px rgba(47,128,181,.5);
+}
+.askcall__icon{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:var(--sea-600);background:var(--sky-100)}
+.askcall__text{margin:0 0 14px !important;font-family:var(--serif);font-size:1.08rem;line-height:1.65;color:var(--ink)}
+.askcall__text strong{color:var(--sea-600)}
+.btn-line{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--serif);font-weight:600;font-size:1rem;color:var(--sea-600);text-decoration:none;
+  padding:11px 22px;border-radius:999px;border:1.5px solid var(--sea-500);background:#fff;
+  transition:background .25s,color .25s,transform .25s;
+}
+.btn-line__arrow{display:inline-block;transition:transform .3s}
+.btn-line[aria-expanded="true"] .btn-line__arrow{transform:rotate(180deg)}
+.calbox{
+  margin:-4px 0 10px;padding:10px;border-radius:0 0 30px 30px;
+  background:#fff;border:1.5px solid var(--sky-200);border-top:none;
+  box-shadow:0 16px 40px -28px rgba(47,128,181,.5);
+  animation:rise .6s ease both;
+}
+.calbox__frame{position:relative;min-height:1060px;border-radius:22px;overflow:hidden}
+.calbox__frame .calendly-inline-widget{position:relative;z-index:1;min-width:280px;height:1060px}
+.calbox__loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--sea-600);font-size:.92rem}
+.calbox__alt{margin:8px 0 4px !important;text-align:center;font-size:.85rem;color:var(--ink-mute)}
+.askcall.is-open{border-radius:30px 30px 0 0;margin-bottom:0}
+.btn-line:hover{background:var(--sea-600);color:#fff;transform:translateY(-2px)}
 .sched__notes{list-style:none;margin:16px 0 6px;display:grid;gap:8px;font-size:.95rem;line-height:1.65}
 .sched__notes li{position:relative;padding-left:22px}
 .sched__notes li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold);font-size:.9rem}
@@ -846,6 +876,10 @@ a{color:var(--sea-600)}
   .seat{margin-top:4px}
   .seat__box{min-width:40px;height:40px}
   .seat__num{font-size:1.3rem}
+  .calbox{padding:6px}
+  .askcall{flex-direction:column;gap:12px;padding:22px 18px}
+  .askcall__icon{width:44px;height:44px}
+  .btn-line{white-space:normal;text-align:center}
   .sched .btn{padding:14px 18px 15px;font-size:.98rem;white-space:nowrap}
   .ways{grid-template-columns:1fr}
   .two__item{padding:18px 18px;gap:14px}
@@ -1145,6 +1179,18 @@ a{color:var(--sea-600)}
         <li>Các buổi học đều có <strong>ghi hình</strong> để bạn có thể xem lại, ôn bài.</li>
       </ul>
       <div class="sched__cta"><button type="button" class="btn" data-open-reg>Giữ chỗ tham gia khoá học →</button></div>
+    </div>
+
+    <div class="askcall reveal" id="dat-lich">
+      <div class="askcall__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+      <div class="askcall__body">
+        <p class="askcall__text">Nếu bạn chưa biết mình phù hợp <strong>khoá học 1</strong> hay <strong>khoá học 2</strong>, hãy đặt <span class="mark">cuộc gọi 20 phút cùng Sora</span>, giúp bạn nhìn rõ hơn vấn đề và hướng giải quyết hiệu quả nhé.</p>
+        <a class="btn-line" href="#dat-lich" data-call aria-expanded="false" aria-controls="calBox">Đặt cuộc gọi 20 phút <span class="btn-line__arrow">↓</span></a>
+      </div>
+    </div>
+    <div class="calbox" id="calBox" hidden>
+      <div class="calbox__frame"><div class="calbox__loading"><span class="spinner"></span>Đang mở lịch của Sora…</div></div>
+      <p class="calbox__alt">Lịch không hiện? <a href="https://calendly.com/sora-flowleader/cuoc-goi" target="_blank" rel="noopener">Mở lịch trong tab mới →</a></p>
     </div>
 
     <!-- ─── Về Sora ─── -->
@@ -1447,6 +1493,49 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
     document.body.style.overflow = '';
     if (lastFocus) lastFocus.focus({preventScroll:true});
   }
+  /* Đặt cuộc gọi: mở lịch Calendly nhúng ngay bên dưới.
+     Link gửi khách để mở sẵn lịch: https://www.flowleader.vn/#dat-lich */
+  (function(){
+    var CAL_URL = 'https://calendly.com/sora-flowleader/cuoc-goi';
+    var card = document.getElementById('dat-lich'), box = document.getElementById('calBox');
+    var btn = document.querySelector('[data-call]'), loaded = false;
+    if (!card || !box || !btn) return;
+    function load(){
+      if (loaded) return; loaded = true;
+      var w = document.createElement('div');
+      w.className = 'calendly-inline-widget';
+      w.setAttribute('data-url', CAL_URL + '?hide_gdpr_banner=1&primary_color=2f80b5&text_color=1d3a55');
+      box.querySelector('.calbox__frame').appendChild(w);
+      var sc = document.createElement('script');
+      sc.src = 'https://assets.calendly.com/assets/external/widget.js'; sc.async = true;
+      document.body.appendChild(sc);
+    }
+    function open(scroll){
+      load();
+      box.hidden = false; card.classList.add('is-open', 'in');
+      btn.setAttribute('aria-expanded', 'true');
+      if (scroll) setTimeout(function(){
+        window.scrollTo({ top: card.getBoundingClientRect().top + window.pageYOffset - 20, behavior: 'smooth' });
+      }, 60);
+    }
+    function close(){
+      box.hidden = true; card.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      if (box.hidden){ open(false); if (window.fbq) fbq('trackCustom', 'BookCallClick'); }
+      else close();
+    });
+    /* Mở từ link #dat-lich */
+    if (location.hash === '#dat-lich') open(true);
+    window.addEventListener('hashchange', function(){ if (location.hash === '#dat-lich') open(true); });
+    /* Khách đặt lịch xong → ghi nhận Schedule trên Pixel */
+    window.addEventListener('message', function(e){
+      if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled' && window.fbq) fbq('track', 'Schedule');
+    });
+  })();
+
   document.querySelectorAll('[data-open-reg]').forEach(function(b){
     b.addEventListener('click', function(){ openModal(b.getAttribute('data-pkg')); });
   });

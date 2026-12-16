@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ảnh quảng cáo vuông · Giảm giá 69%</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-50:#f5fbff;--sky-100:#e8f4fb;--sky-200:#d3eaf7;--sky-300:#b3daf0;
+  --sea-400:#7dbde0;--sea-500:#4a9fd0;--sea-600:#2f80b5;
+  --ink:#1d3a55;--ink-soft:#4d6680;
+  --gold:#e3b23c;--gold-soft:#f6dc8e;--gold-ink:#b5851a;--gold-glow:rgba(240,196,80,.55);
+  --serif:'Lora',Georgia,serif;--sans:'Be Vietnam Pro',system-ui,sans-serif;--hand:'Dancing Script',cursive;
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:1200px;overflow:hidden;background:#cde7f6}
+body{-webkit-font-smoothing:antialiased}
+
+.ad{
+  position:relative;width:1200px;height:1200px;overflow:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  background:
+    radial-gradient(ellipse 40% 45% at 10% 10%, rgba(255,255,255,.95), transparent 70%),
+    radial-gradient(ellipse 35% 40% at 92% 88%, rgba(125,189,224,.35), transparent 70%),
+    linear-gradient(175deg,#f7fcff 0%,#e3f2fb 50%,#cde7f6 100%);
+}
+/* nắng toả sau chữ */
+.rays{position:absolute;left:50%;top:48%;width:2200px;height:2200px;margin:-1100px 0 0 -1100px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,240,190,.34) 0deg 4deg, transparent 4deg 12deg);
+  -webkit-mask:radial-gradient(circle, #000 0, rgba(0,0,0,.55) 20%, transparent 42%);
+          mask:radial-gradient(circle, #000 0, rgba(0,0,0,.55) 20%, transparent 42%)}
+.sun{position:absolute;left:50%;top:48%;width:1000px;height:760px;margin:-380px 0 0 -500px;border-radius:50%;
+  background:radial-gradient(ellipse, rgba(255,250,225,.95) 0%, rgba(246,220,142,.45) 40%, transparent 70%)}
+
+.spk{position:absolute;background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:var(--star);filter:drop-shadow(0 0 6px var(--gold-glow))}
+.spk--solid{background:linear-gradient(135deg,#fbe7a6,var(--gold))}
+
+.inner{position:relative;z-index:4;margin-top:-40px}
+
+.brand{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-weight:700;
+  letter-spacing:.24em;font-size:24px;color:var(--gold-ink);margin-bottom:30px}
+.brand__mark{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;letter-spacing:0;
+  font-size:27px;color:#fff;background:linear-gradient(135deg,#f6dc8e,var(--gold) 60%,#c99420);
+  box-shadow:0 0 0 7px rgba(246,220,142,.3),0 0 30px var(--gold-glow)}
+
+/* dòng 1 */
+.l1{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:100px;line-height:1.1;letter-spacing:-.01em}
+.l1 .name{font-style:italic;color:var(--sea-600)}
+/* dòng 2 — điểm nhấn */
+.l2{position:relative;margin-top:40px;display:inline-flex;flex-direction:column;align-items:center;gap:0;
+  padding:30px 96px 26px;border-radius:64px;
+  background:linear-gradient(180deg,rgba(255,253,248,.95),rgba(255,248,226,.92));
+  box-shadow:0 40px 80px -40px rgba(181,133,26,.6),0 0 0 3px rgba(246,220,142,.95),0 0 0 16px rgba(246,220,142,.25),0 0 110px rgba(246,220,142,.55)}
+.l2 .txt{font-family:var(--serif);font-weight:700;font-size:100px;line-height:1;color:var(--ink);padding-bottom:0}
+.l2 .pct{font-family:var(--serif);font-weight:700;font-style:italic;font-size:270px;line-height:.9;letter-spacing:-.02em;padding:0 18px 14px 0;
+  background:linear-gradient(180deg,#c99420 0%,#a8740c 55%,#8a5a06 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(255,255,255,.9)) drop-shadow(0 10px 16px rgba(138,90,6,.28))}
+.l2 .pct small{font-size:190px}
+/* dòng 3 */
+.l3{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:92px;line-height:1.2;margin-top:40px}
+.l3 .mark{padding:0 .12em;background:linear-gradient(180deg,transparent 60%,rgba(179,218,240,.95) 60%,rgba(179,218,240,.95) 92%,transparent 92%)}
+.l3 .q{color:var(--gold-ink);font-style:italic}
+.waves{position:absolute;left:0;right:0;bottom:0;height:110px;z-index:3}
+.waves svg{position:absolute;bottom:0;left:0;width:100%;height:100%}
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="rays"></div>
+  <div class="sun"></div>
+
+  <span class="spk" style="left:90px;top:150px;width:42px;height:42px"></span>
+  <span class="spk spk--solid" style="left:60px;top:400px;width:18px;height:18px"></span>
+  <span class="spk" style="left:1060px;top:120px;width:48px;height:48px"></span>
+  <span class="spk spk--solid" style="left:1120px;top:330px;width:20px;height:20px"></span>
+  <span class="spk" style="left:70px;top:760px;width:30px;height:30px"></span>
+  <span class="spk" style="left:1100px;top:720px;width:34px;height:34px"></span>
+  <span class="spk spk--solid" style="left:880px;top:60px;width:14px;height:14px"></span>
+  <span class="spk spk--solid" style="left:300px;top:70px;width:14px;height:14px"></span>
+
+  <div class="inner">
+    <div class="brand"><span class="brand__mark">F</span>FLOW LEADER™</div>
+    <div class="l1">Tại sao <span class="name">Sora</span></div>
+    <div class="l2"><span class="txt">giảm giá</span><span class="pct">69<small>%</small></span></div>
+    <div class="l3">cho khoá học<br><span class="mark">Team Lead</span><span class="q">?</span></div>
+  </div>
+
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 1920 150" preserveAspectRatio="none"><path fill="rgba(255,255,255,.55)" d="M0 80 C 320 20 640 140 960 80 S 1600 20 1920 80 V150 H0Z"/></svg>
+    <svg viewBox="0 0 1920 150" preserveAspectRatio="none"><path fill="rgba(245,251,255,.85)" d="M0 110 C 380 60 560 150 960 105 S 1540 60 1920 110 V150 H0Z"/></svg>
+  </div>
+</div>
+</body>
+</html>

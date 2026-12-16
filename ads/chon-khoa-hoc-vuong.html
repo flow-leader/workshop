@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ảnh quảng cáo vuông · Nên chọn khoá học nào?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-50:#f5fbff;--sky-100:#e8f4fb;--sky-200:#d3eaf7;--sky-300:#b3daf0;
+  --sea-400:#7dbde0;--sea-500:#4a9fd0;--sea-600:#2f80b5;
+  --ink:#1d3a55;--ink-soft:#4d6680;
+  --gold:#e3b23c;--gold-soft:#f6dc8e;--gold-ink:#b5851a;--gold-glow:rgba(240,196,80,.55);
+  --serif:'Lora',Georgia,serif;--sans:'Be Vietnam Pro',system-ui,sans-serif;--hand:'Dancing Script',cursive;
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:1200px;overflow:hidden;background:#cde7f6}
+body{-webkit-font-smoothing:antialiased}
+
+.ad{
+  position:relative;width:1200px;height:1200px;overflow:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  background:
+    radial-gradient(ellipse 40% 45% at 10% 10%, rgba(255,255,255,.95), transparent 70%),
+    radial-gradient(ellipse 35% 40% at 92% 88%, rgba(125,189,224,.35), transparent 70%),
+    linear-gradient(175deg,#f7fcff 0%,#e3f2fb 50%,#cde7f6 100%);
+}
+/* nắng toả sau chữ */
+.rays{position:absolute;left:50%;top:48%;width:2200px;height:2200px;margin:-1100px 0 0 -1100px;
+  background:repeating-conic-gradient(from 0deg, rgba(255,240,190,.34) 0deg 4deg, transparent 4deg 12deg);
+  -webkit-mask:radial-gradient(circle, #000 0, rgba(0,0,0,.55) 20%, transparent 42%);
+          mask:radial-gradient(circle, #000 0, rgba(0,0,0,.55) 20%, transparent 42%)}
+.sun{position:absolute;left:50%;top:48%;width:1000px;height:760px;margin:-380px 0 0 -500px;border-radius:50%;
+  background:radial-gradient(ellipse, rgba(255,250,225,.95) 0%, rgba(246,220,142,.45) 40%, transparent 70%)}
+
+.spk{position:absolute;background:radial-gradient(circle,#fff8d6 0%,var(--gold) 40%,transparent 70%);
+  clip-path:var(--star);filter:drop-shadow(0 0 6px var(--gold-glow))}
+.spk--solid{background:linear-gradient(135deg,#fbe7a6,var(--gold))}
+
+.inner{position:relative;z-index:4;margin-top:-40px}
+
+.brand{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-weight:700;
+  letter-spacing:.24em;font-size:24px;color:var(--gold-ink);margin-bottom:30px}
+.brand__mark{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;letter-spacing:0;
+  font-size:27px;color:#fff;background:linear-gradient(135deg,#f6dc8e,var(--gold) 60%,#c99420);
+  box-shadow:0 0 0 7px rgba(246,220,142,.3),0 0 30px var(--gold-glow)}
+
+.title{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:104px;line-height:1.12;letter-spacing:-.01em}
+.title .gold{font-style:italic;padding-right:10px;
+  background:linear-gradient(180deg,#c99420 0%,#a8740c 55%,#8a5a06 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(255,255,255,.9)) drop-shadow(0 8px 14px rgba(138,90,6,.25))}
+
+.choices{position:relative;margin-top:54px;display:flex;flex-direction:column;align-items:center;gap:34px}
+.card{position:relative;width:960px;display:flex;align-items:center;gap:36px;text-align:left;
+  padding:34px 46px 36px 40px;border-radius:52px 52px 52px 16px;
+  background:linear-gradient(180deg,rgba(255,253,248,.97),rgba(255,250,236,.94));
+  box-shadow:0 36px 70px -36px rgba(29,58,85,.5),0 0 0 2px rgba(211,234,247,.95)}
+.card--2{box-shadow:0 36px 70px -36px rgba(181,133,26,.6),0 0 0 2px rgba(246,220,142,.95),0 0 60px rgba(246,220,142,.35)}
+.card__icon{flex:0 0 150px;height:150px;border-radius:40px 40px 40px 12px;display:grid;place-items:center;
+  background:linear-gradient(160deg,var(--sky-50),var(--sky-100));box-shadow:inset 0 0 0 1px var(--sky-200)}
+.card__tag{display:inline-block;font-family:var(--hand);font-weight:700;font-size:44px;line-height:1.1;color:#fff;
+  padding:2px 28px 8px;border-radius:999px;background:linear-gradient(135deg,var(--sea-400),var(--sea-600));
+  box-shadow:0 12px 24px -12px rgba(47,128,181,.8)}
+.card--2 .card__tag{background:linear-gradient(135deg,#f6dc8e,var(--gold) 60%,#c99420);color:#5a3c00;box-shadow:0 12px 24px -12px rgba(181,133,26,.8)}
+.card__name{font-family:var(--serif);font-weight:700;font-size:58px;line-height:1.16;color:var(--ink);margin-top:14px}
+.card__name em{font-style:italic;color:var(--sea-600)}
+.card--2 .card__name em{color:var(--gold-ink)}
+
+.or{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;z-index:3;border-radius:50%;
+  display:grid;place-items:center;font-family:var(--hand);font-weight:700;font-size:44px;color:var(--sea-600);
+  background:#fff;box-shadow:0 0 0 6px rgba(211,234,247,.9),0 14px 30px -12px rgba(47,128,181,.6)}
+
+.waves{position:absolute;left:0;right:0;bottom:0;height:110px;z-index:3}
+.waves svg{position:absolute;bottom:0;left:0;width:100%;height:100%}
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="rays"></div>
+  <div class="sun"></div>
+
+  <span class="spk" style="left:90px;top:150px;width:42px;height:42px"></span>
+  <span class="spk spk--solid" style="left:60px;top:400px;width:18px;height:18px"></span>
+  <span class="spk" style="left:1060px;top:120px;width:48px;height:48px"></span>
+  <span class="spk spk--solid" style="left:1120px;top:330px;width:20px;height:20px"></span>
+  <span class="spk" style="left:70px;top:760px;width:30px;height:30px"></span>
+  <span class="spk" style="left:1100px;top:720px;width:34px;height:34px"></span>
+  <span class="spk spk--solid" style="left:880px;top:60px;width:14px;height:14px"></span>
+  <span class="spk spk--solid" style="left:300px;top:70px;width:14px;height:14px"></span>
+
+  <div class="inner">
+    <div class="brand"><span class="brand__mark">F</span>FLOW LEADER™</div>
+    <div class="title">Nên chọn<br>Khoá học <span class="gold">nào?</span></div>
+
+    <div class="choices">
+      <div class="card card--1">
+        <div class="card__icon">
+          <svg width="112" height="112" viewBox="0 0 120 120" fill="none">
+            <path d="M22 92 L50 64 L74 72 L100 30" stroke="#b3daf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 92 L50 64 L74 72 L100 30" stroke="#2f80b5" stroke-width="3.5" stroke-dasharray="5 7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="22" cy="92" r="13" fill="#7dbde0"/><text x="22" y="98" text-anchor="middle" font-family="Lora" font-weight="700" font-size="16" fill="#fff">A</text>
+            <circle cx="50" cy="64" r="13" fill="#4a9fd0"/><text x="50" y="70" text-anchor="middle" font-family="Lora" font-weight="700" font-size="16" fill="#fff">B</text>
+            <circle cx="74" cy="72" r="13" fill="#2f80b5"/><text x="74" y="78" text-anchor="middle" font-family="Lora" font-weight="700" font-size="16" fill="#fff">C</text>
+            <circle cx="100" cy="30" r="18" fill="#e3b23c"/><path d="M91 30 l6 6 l12 -12" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="card__tag">Khoá 1</span>
+          <div class="card__name">Xây dựng đội nhóm<br><em>chạy chủ động</em></div>
+        </div>
+      </div>
+
+      <div class="card card--2">
+        <div class="card__icon">
+          <svg width="118" height="118" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="56" r="48" stroke="#d3eaf7" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/>
+            <circle cx="60" cy="56" r="34" fill="#d3eaf7"/>
+            <path d="M60 76 C 40 62 36 52 42 44 C 48 37 56 40 60 46 C 64 40 72 37 78 44 C 84 52 80 62 60 76Z" fill="#e3b23c"/>
+            <path d="M48 47 q3 -4 7 -3" stroke="#fff3c8" stroke-width="3" stroke-linecap="round"/>
+            <path d="M18 92 q14 -8 28 0 t28 0 t28 0" stroke="#7dbde0" stroke-width="4" stroke-linecap="round"/>
+            <path d="M30 102 q10 -6 20 0 t20 0 t20 0" stroke="#b3daf0" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="card__tag">Khoá 2</span>
+          <div class="card__name">Dẫn dắt con người<br><em>bằng Nội Tâm</em></div>
+        </div>
+      </div>
+
+      <div class="or">hay</div>
+    </div>
+  </div>
+
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 1920 150" preserveAspectRatio="none"><path fill="rgba(255,255,255,.55)" d="M0 80 C 320 20 640 140 960 80 S 1600 20 1920 80 V150 H0Z"/></svg>
+    <svg viewBox="0 0 1920 150" preserveAspectRatio="none"><path fill="rgba(245,251,255,.85)" d="M0 110 C 380 60 560 150 960 105 S 1540 60 1920 110 V150 H0Z"/></svg>
+  </div>
+</div>
+</body>
+</html>
