@@ -483,8 +483,28 @@ a{color:var(--sea-600)}
 }
 .sched__course{font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1.4}
 .sched__course span{display:block;font-family:var(--hand);font-weight:600;font-size:1.15rem;color:#b5851a}
-.sched__date{text-align:right;font-size:.9rem;color:var(--ink-mute);white-space:nowrap;line-height:1.3}
-.sched__date b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--sea-600)}
+.sched__when{display:block;font-family:var(--sans);font-style:normal;font-weight:400;font-size:.9rem;color:var(--ink-mute);margin-top:4px}
+.sched__row .sched__course{flex:1;min-width:0}
+.seat{flex:none;display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--ink-soft);white-space:nowrap}
+.seat__box{
+  position:relative;overflow:hidden;display:inline-grid;place-items:center;
+  min-width:44px;height:44px;padding:0 10px;border-radius:13px;
+  background:linear-gradient(135deg,#fffdf5,#fff0c8);
+  border:1px solid rgba(227,178,60,.55);
+  box-shadow:0 6px 16px -10px rgba(181,133,26,.6);
+}
+.seat__box::after{ /* ánh sáng lướt qua */
+  content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.95),transparent);
+  transform:skewX(-20deg);animation:sweep 3.8s ease-in-out infinite;
+}
+.seat__num{
+  position:relative;z-index:1;
+  font-family:var(--serif);font-weight:700;font-size:1.45rem;line-height:1;
+  color:#b5851a;font-variant-numeric:tabular-nums;transition:transform .25s;
+}
+.seat__num.tick{transform:translateY(-3px) scale(1.12)}
+.seat.is-full{font-size:.88rem;color:var(--sea-600);font-family:var(--serif);font-style:italic}
 .sched__notes{list-style:none;margin:16px 0 6px;display:grid;gap:8px;font-size:.95rem;line-height:1.65}
 .sched__notes li{position:relative;padding-left:22px}
 .sched__notes li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold);font-size:.9rem}
@@ -823,8 +843,9 @@ a{color:var(--sea-600)}
   .sched{padding:22px 16px 18px;border-radius:24px}
   .sched__title{font-size:1.15rem}
   .sched__row{flex-direction:column;align-items:flex-start;gap:6px}
-  .sched__date{text-align:left;display:flex;align-items:baseline;gap:8px}
-  .sched__date b{display:inline}
+  .seat{margin-top:4px}
+  .seat__box{min-width:40px;height:40px}
+  .seat__num{font-size:1.3rem}
   .sched .btn{padding:14px 18px 15px;font-size:.98rem;white-space:nowrap}
   .ways{grid-template-columns:1fr}
   .two__item{padding:18px 18px;gap:14px}
@@ -1110,14 +1131,15 @@ a{color:var(--sea-600)}
     <div class="sched reveal">
       <p class="sched__title"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Lịch khai giảng gần nhất</p>
       <div class="sched__row">
-        <div class="sched__course"><span>Khoá học 1</span>Xây dựng hệ thống chạy chủ động</div>
-        <div class="sched__date">Tối thứ 5<b>24/12/2026</b></div>
+        <div class="sched__course"><span>Khoá học 1</span>Xây dựng hệ thống chạy chủ động<em class="sched__when">Tối thứ 5, 24/12/2026</em></div>
+        <div class="seat" data-seat="k1" aria-live="polite">Chỉ có <span class="seat__box"><span class="seat__num">9</span></span> chỗ</div>
       </div>
       <div class="sched__row">
-        <div class="sched__course"><span>Khoá học 2</span>Dẫn dắt con người bằng Nội tâm</div>
-        <div class="sched__date">Tối thứ 7<b>26/12/2026</b></div>
+        <div class="sched__course"><span>Khoá học 2</span>Dẫn dắt con người bằng Nội tâm<em class="sched__when">Tối thứ 7, 26/12/2026</em></div>
+        <div class="seat" data-seat="k2" aria-live="polite">Chỉ có <span class="seat__box"><span class="seat__num">9</span></span> chỗ</div>
       </div>
       <ul class="sched__notes">
+        <li>Mỗi lớp chỉ nhận <strong>10 học viên</strong>, để Sora có thể lắng nghe và đồng hành sát với từng bạn.</li>
         <li>Khi bạn đăng ký <strong>Combo 2 khoá</strong>, bạn sẽ học lần lượt từng khoá và được tự chọn học khoá nào trước theo nhu cầu.</li>
         <li>Khi bạn đăng ký <strong>Combo 2 khoá + 3 buổi coaching riêng 1-1</strong>, Sora sẽ gửi lịch với các khung giờ để bạn chủ động đăng ký theo thời gian của bạn.</li>
         <li>Các buổi học đều có <strong>ghi hình</strong> để bạn có thể xem lại, ôn bài.</li>
@@ -1343,6 +1365,37 @@ var VIDEO_TESTIMONIAL = '';   // Link YouTube video chia sẻ của Lan Phương
       box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&iv_load_policy=3" title="Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
     });
   });
+
+  /* Số chỗ còn lại — đếm từ đơn "Đã thanh toán" trong Sheet */
+  (function(){
+    var boxes = document.querySelectorAll('[data-seat]');
+    if (!boxes.length) return;
+    function show(box, left, total){
+      var num = box.querySelector('.seat__num');
+      if (left <= 0){
+        box.classList.add('is-full');
+        box.textContent = 'Đã đủ chỗ — hẹn bạn lớp sau nhé';
+        return;
+      }
+      var n = total, step = function(){       // đếm lùi nhẹ từ 9 xuống số thật
+        num.textContent = n;
+        num.classList.add('tick'); setTimeout(function(){ num.classList.remove('tick'); }, 180);
+        if (n > left){ n--; setTimeout(step, 160); }
+      };
+      step();
+    }
+    function load(){
+      fetch(GAS_URL + '?action=getSeats').then(function(r){ return r.json(); }).then(function(d){
+        if (!d || !d.success) return;
+        boxes.forEach(function(b){ var k = b.getAttribute('data-seat'); if (typeof d[k] === 'number') show(b, d[k], d.total || 9); });
+      }).catch(function(){});
+    }
+    var sched = document.querySelector('.sched');
+    if ('IntersectionObserver' in window && sched){
+      var seen = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ seen.disconnect(); load(); } }, { rootMargin:'200px' });
+      seen.observe(sched);
+    } else load();
+  })();
 
   /* Lấp lánh ở hero */
   var box = document.getElementById('sparkles');
